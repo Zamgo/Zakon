@@ -1,6 +1,6 @@
 # Struktura webu
 
-Hrubý placeholder pro budoucí webovou znalostní bázi. Webový obsah má vycházet z Markdown modulů v `01_obsah/`.
+Hrubý placeholder pro budoucí webovou znalostní bázi. Webový obsah má vycházet z Markdown modulů v `01_obsah/`. Sekce „Detail pro web“ (§11 u diagnostických modulů) zatím není doplněna u většiny modulů.
 
 ## Hlavní sekce
 

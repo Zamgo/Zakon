@@ -31,36 +31,57 @@ status: draft
 
 [Co zákon nebo praxe vyžaduje a proč je oblast důležitá pro splnění zákona a řízení projektu.]
 
-## 4. Právní opora
+## 4. Příklad z praxe
+
+### Typická situace
+
+[3–5 vět: anti-vzor srozumitelný i pro laika; univerzální veřejný zadavatel; bez reálných názvů klientů.]
+
+### Jak to vypadá, když je to lépe
+
+- [2–4 odrážky: pozorovatelné znaky dobré praxe.]
+
+### Otázka pro diskusi
+
+[Jedna otázka navazující na vlastní organizaci účastníků.]
+
+### Zdroj a doplnění
+
+- Interpretace podle [zdroj z `Podklady/` nebo katalog BIM].
+- TODO: doplnit příklad z praxe Controlis.
+
+## 5. Právní opora
 
 [Přímé Obsidian odkazy do zákona a případně důvodové zprávy. Rozliš právní tvrzení a interpretaci.]
 
-## 5. Co musí mít organizace zajištěno
+## 6. Co musí mít organizace zajištěno
 
 [Praktické schopnosti, pravidla, role, procesy nebo podklady.]
 
-## 6. Jak se pozná připravenost
+## 7. Jak se pozná připravenost
 
 [Pozorovatelné znaky, že organizace oblast zvládá.]
 
-## 7. Typická rizika
+## 8. Typická rizika
 
-[Co se v této oblasti často pokazí.]
+[Co se v této oblasti často pokazí — stručný seznam, ne kopie §4.]
 
-## 8. Kontrolní otázky pro workshop
+## 9. Kontrolní otázky pro workshop
 
 [Otázky pro řízenou diskusi a sebehodnocení účastníků.]
 
-## 9. Semaforové hodnocení
+## 10. Semaforové hodnocení
 
 - Zelená: [kritérium připravenosti]
 - Oranžová: [kritérium částečné připravenosti]
 - Červená: [kritérium zásadní mezery]
 
-## 10. Poznámky pro řečníka
+## 11. Poznámky pro řečníka
 
 [Pokyny pro facilitaci bez dojmu detailního auditu.]
 
-## 11. Slide verze
+## 12. Slide verze
 
-## 12. Detail pro web
+[Nadpis oblasti + „Příklad z praxe“; 2–3 odrážky typické situace; 1 odrážka zlepšení; 1 otázka pro účastníky.]
+
+## 13. Detail pro web

@@ -35,7 +35,7 @@ Projdeme osm oblastí připravenosti organizace. U každé platí stejný postup
 
 1. Co musí být zajištěno.
 2. Proč je to důležité a jaké jsou konkrétní přínosy.
-3. Příklad z praxe.
+3. Příklad z praxe (vyplněno v `## 4` každého modulu `08`–`15`).
 4. Jak se pozná připravenost.
 5. Typické riziko.
 6. Kontrolní otázka pro účastníky.
@@ -96,8 +96,35 @@ Tento úvodní modul nehodnotí samostatnou oblast. Semafor se použije u každ�
 
 ## 10. Poznámky pro řečníka
 
-Zdůraznit, že cílem není organizaci „soudit“, ale společně zmapovat stav. Držet tempo — u každé oblasti nezabíhat do detailů.
+Zdůraznit, že cílem není organizaci „soudit", ale společně zmapovat stav. Držet tempo — u každé oblasti nezabíhat do detailů.
 
-## 11. Slide verze
+## 11. Snímky prezentace
+
+### Snímek 1 – Teď přecházíme z výkladu na diagnostiku
+- V první části jsme si vysvětlili zákon — koho se týká, co vyžaduje a kdy
+- Nyní projdeme osm oblastí připravenosti vaší organizace
+- Nejde o audit — jde o rychlé zorientování a základ pro priority
+
+#### Poznámky
+
+- Tímto snímkem explicitně přepínáme mód. Část A byl výklad — teď jde o vaši organizaci konkrétně.
+- Zdůraznit: nejde o to organizaci „odsoudit". Cílem je zjistit, kde je silná a kde potřebuje posílit.
+- Výsledky diagnostiky jsou podkladem pro roadmapu a další kroky — ne pro veřejné hodnocení.
+- Zeptat se: „Máme přítomné zástupce z investic, provozu, právního útvaru a vedení? Kdo tu dnes ještě chybí?"
+- *Čas: ~2 min | Povinný*
+
+### Snímek 2 – Jak diagnostika funguje: 8 oblastí, 1 otázka za každou
+- **8 oblastí:** evidence, role, požadavky, pravidla, CDE, smlouvy, provoz, kapacity
+- U každé oblasti: krátký příklad → kontrolní otázka → hodnocení zelená / oranžová / červená
+- Hodnotíme organizaci jako celek, ne jeden projekt nebo konkrétní software
+- Výstup: základní profil připravenosti a první priority
+
+#### Poznámky
+
+- Vysvětlit metodu semaforu: zelená = máme a funguje, oranžová = částečně nebo bez odpovědnosti, červená = chybí nebo nevíme.
+- Diagnostika probíhá jako řízená diskuse — facilitátor klade otázku, skupina se vyjádří, semafor se zapíše.
+- Netrvat na detailní shodě — jde o první orientaci, ne o přesný audit.
+- U každé oblasti bude zmíněn příklad z praxe, který pomůže výchozí polohu uchopit.
+- *Čas: ~3 min | Povinný*
 
 ## 12. Detail pro web

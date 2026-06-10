@@ -63,6 +63,32 @@ Detail: [[casova-os-a-ucinnost-referencni|referenční příloha časové osy]].
 
 Ukončit prakticky: kdo, co, do kdy. Nezahlcovat obchodní nabídkou — nejdřív priority organizace.
 
-## 8. Slide verze
+## 8. Snímky prezentace
+
+### Snímek 1 – Co jsme dnes prošli a co z toho plyne
+- **Zákon:** co vyžaduje, koho se týká, které stavby a kdy (bloky 0–4)
+- **Diagnostika:** osm oblastí připravenosti, profil a priority (blok 5)
+- **Roadmapa:** šest fází přípravy do roku 2027 (blok 6)
+- Termíny: zákon platí od 9. 9. 2025 · hlavní povinnosti od **1. 1. 2027** · § 7 písm. e) a odst. 3 od **1. 1. 2032**
+
+#### Poznámky
+
+- Závěrečný snímek shrnutí. Rychle projít bez opakování detailů.
+- Zdůraznit: zákon je platný. Příprava má smysl teď, před lednem 2027.
+- Připomenout, že detailní přehled termínů a účinnosti je v referenční příloze [[casova-os-a-ucinnost-referencni|časové osy]], která je součástí podkladů.
+- *Čas: ~3 min | Povinný*
+
+### Snímek 2 – Vaše tři kroky do 90 dnů
+- Ze dnešní diagnostiky máme profil a 3–5 priorit
+- Pro každou prioritu: vlastník + první krok + termín
+- Kde začít: nejsilnější „červená" nebo „oranžová" oblast z profilu
+
+#### Poznámky
+
+- Ukončit workshopu prakticky: kdo, co, do kdy.
+- Nechat skupinu nebo vedení potvrdit, kdo vezme první prioritu.
+- Nabídnout navazující podpůrné kroky (bez nátlaku) — checklist, detailní analýza, CDE workshop apod.
+- Zeptat se: „Co je váš první konkrétní krok po dnešku?"
+- *Čas: ~4 min | Povinný*
 
 ## 9. Detail pro web

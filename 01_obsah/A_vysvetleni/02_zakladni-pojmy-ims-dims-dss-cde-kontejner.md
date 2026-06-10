@@ -122,10 +122,85 @@ Dobře funguje opakovat větu: „Model je jen jedna možná podoba informace. P
 
 Pokud účastníci začnou řešit konkrétní CDE produkty, vrátit se k otázkám: kdo má jakou roli, jak probíhá schvalování, jak se sledují verze, jak se informace přebírají a zda jsou použitelné pro provoz.
 
-## 11. Slide verze
+## 11. Snímky prezentace
 
-- Povinná osoba pořizuje a udržuje informační model stavby ve společném datovém prostředí.
-- IMS ≠ 3D model; CDE ≠ sdílený disk — jde o řízenou správu informací po celý životní cyklus.
-- DiMS, DSS a informační kontejner jsou nástroje k naplnění této povinnosti, ne samostatný cíl.
+### Snímek 1 – Co zákon požaduje: pořizovat IMS ve CDE
+- [[Zákon o správě informací o stavbě a vystavěném prostředí a o změně některých dalších zákonů#(2) Povinná osoba pořizuje a udržuje informační model stavby ve společném datovém prostředí, pokud tento zákon dále nestanoví jinak.|Povinná osoba pořizuje a udržuje informační model stavby ve společném datovém prostředí]] — to je jádro povinnosti
+- Zákon neurčuje konkrétní software — určuje povinnost řízeně spravovat informace o stavbě
+- IMS musí být aktuální: stavebně-technické řešení, požadavky na užívání a údržbu ([[Zákon o správě informací o stavbě a vystavěném prostředí a o změně některých dalších zákonů#(3) Povinná osoba udržuje informační model stavby tak, aby obsahoval aktuální informace alespoň o stavebně-technickém a požárně-bezpečnostním řešení stavby a aktuální informace vyplývající z požadavků kladených na stavbu, její užívání nebo údržbu podle jiného právního předpisu|§ 4 odst. 3]])
+- Platí od 1. 1. 2027 ([[Zákon o správě informací o stavbě a vystavěném prostředí a o změně některých dalších zákonů#§ 34|§ 34]])
+
+#### Poznámky
+
+- Vycházíme z předchozího modulu — co zákon vůbec přikazuje. Zákon říká: povinná osoba pořizuje a udržuje informační model stavby ve společném datovém prostředí.
+- Zdůraznit slovo „udržuje" — nestačí IMS jednou vytvořit a odložit. Musí být aktuální po celý životní cyklus, minimálně co se týká stavebně-technického řešení a požadavků na provoz.
+- Zákon neurčuje konkrétní produkt ani platformu — určuje povinnost. Volba nástroje je věc organizace; splnění povinnosti závisí na tom, zda nástroj naplňuje požadavky § 9.
+- *Čas: ~3 min | Povinný*
+
+### Snímek 2 – IMS: víc než 3D model
+- [[Zákon o správě informací o stavbě a vystavěném prostředí a o změně některých dalších zákonů#b) informačním modelem stavby digitální reprezentace fyzických a funkčních charakteristik stavby a dalších informací spojených s celým životním cyklem stavby,|Informační model stavby]] = digitální reprezentace fyzických a funkčních charakteristik stavby + informace po celý životní cyklus
+- Zahrnuje: digitální model stavby (DiMS), harmonogram, náklady, dokumentaci, záznamy o správních úkonech, požadavky pro provoz ([[Zákon o správě informací o stavbě a vystavěném prostředí a o změně některých dalších zákonů#(1) Informační model stavby obsahuje v závislosti na fázi životního cyklu stavby alespoň|§ 6 odst. 1]])
+- DiMS je jen prostorová část IMS — IMS je širší celek
+
+#### Poznámky
+
+- Nejčastější nedorozumění: „IMS = 3D model". Ve skutečnosti je DiMS jen jedna složka IMS.
+- IMS obsahuje podle § 6 také: harmonogram, informace o povolení, o investičních nákladech, o užívání a údržbě, dokumentaci stavby a záznamy o správních úkonech. Prostorový model je jen část.
+- Praktická otázka do sálu: „Která z těchto informací dnes ve vaší organizaci chybí nebo se nedohledá?"
+- Zeptat se: „Co si myslíte, že je v IMS jinak než v projektové dokumentaci, na kterou jste zvyklí?"
+- *Čas: ~3 min | Povinný*
+
+### Snímek 3 – CDE: ne jen sdílený disk
+- [[Zákon o správě informací o stavbě a vystavěném prostředí a o změně některých dalších zákonů#e) společným datovým prostředím soubor nástrojů a požadavků, prostřednictvím kterých se uchovává, spravuje a sdílí obsah informačního modelu stavby nebo jeho části.|Společné datové prostředí]] = soubor nástrojů a požadavků pro uchovávání, správu a sdílení IMS
+- CDE musí umožňovat: transakční protokoly, řízené sdílení, předání IMS nebo jeho části ([[Zákon o správě informací o stavbě a vystavěném prostředí a o změně některých dalších zákonů#(2) Společné datové prostředí musí umožňovat|§ 9 odst. 2]])
+- Sdílená složka na síti nebo e-mail požadavky na CDE nesplňují
+
+#### Poznámky
+
+- CDE se v praxi zaměňuje se sdíleným diskem, SharePointem nebo e-mailovou komunikací. To nestačí.
+- Zákon vyžaduje, aby CDE umožňoval transakční protokoly — tj. dohledatelnou historii, kdo co kdy schválil nebo předal. Jen „máme složku" nestačí.
+- Klíčový rozdíl: v CDE probíhá řízená správa informací — s verzemi, kontrolami, přístupy a protokoly. Sdílená složka je jen úložiště.
+- Zeptat se: „Kde dnes ve vaší organizaci probíhá předání dokumentace mezi projektantem a investicí? Je to dohledatelné?"
+- *Čas: ~3 min | Povinný*
+
+### Snímek 4 – Datový standard stavby (DSS)
+- [[Zákon o správě informací o stavbě a vystavěném prostředí a o změně některých dalších zákonů#d) datovým standardem stavby specifikace požadavků na informace o stavbě vyplývajících z potřeb přípravy, provádění, užívání, údržby, provádění změn a odstraňování stavby,|Datový standard stavby]] = specifikace požadavků na informace — jak mají být strukturovány a v jakém formátu
+- Digitální model stavby se pořizuje v otevřeném strojově čitelném formátu ([[Zákon o správě informací o stavbě a vystavěném prostředí a o změně některých dalších zákonů#(1) Digitální model stavby se pořizuje elektronicky v otevřeném strojově čitelném formátu v jednotném datovém standardu stavby. Datový standard stavby zveřejňuje Úřad pro technickou normalizaci, metrologii a státní zkušebnictví na internetových stránkách. Požadavky na obsah a tvorbu datového standardu stavby stanoví prováděcí právní předpis.|§ 8 odst. 1]])
+- DSS zveřejňuje ÚNMZ; detail doplní prováděcí předpis
+
+#### Poznámky
+
+- DSS je standard, který říká: takto mají data vypadat, aby je šlo sdílet, kontrolovat a používat. Zákon o tom mluví z pohledu povinnosti pořizovat DiMS v otevřeném formátu.
+- Konkrétní obsah DSS upřesní prováděcí předpis — v době workshopu je třeba s touto nejistotou počítat.
+- Pro zadavatele je praktický dopad: požadavky na formát dat budou muset být součástí zadávací dokumentace.
+- *Čas: ~2 min | Povinný*
+
+### Snímek 5 – Informační kontejner: balíček pro konkrétní milník
+- Z IMS se pořizují [[Zákon o správě informací o stavbě a vystavěném prostředí a o změně některých dalších zákonů#(1) Informační model stavby obsahuje informace, ze kterých se pořizují vybrané sady informací, které tvoří jeho ucelené části (dále jen „informační kontejner").|informační kontejnery]] — ucelené části IMS pro konkrétní účel ([[Zákon o správě informací o stavbě a vystavěném prostředí a o změně některých dalších zákonů#§ 7 Vybrané sady informací|§ 7]])
+- Kontejner = dokument, model, datový soubor nebo jiný soubor informací, se kterým lze nakládat, kontrolovat ho a předávat
+- Každý milník (povolení, provádění, kolaudace, převzetí) → příslušný kontejner
+
+#### Poznámky
+
+- Informační kontejner je klíčový pojem pro pochopení informačních milníků, které uvidíme v modulu 5.
+- Jednoduše: zákon říká, že v určitých momentech (povolení, zadání VZ, kolaudace, převzetí) musíte mít připraven balíček informací — kontejner — pro daný účel.
+- Kontejner může být model, dokument, kombinace. Zákon ho definuje jako ucelenou část IMS.
+- Připomenout: obsah a strukturu kontejnerů pro jednotlivé milníky doplní prováděcí předpis (§ 7 odst. 5).
+- *Čas: ~2 min | Povinný*
+
+### Snímek 6 – Pět pojmů jako nástroje (souhrn)
+- **Správa informací o stavbě** — proces, který organizace nastavuje a řídí
+- **IMS** — co se pořizuje a udržuje (víc než 3D model)
+- **CDE** — kde a jak (víc než sdílený disk)
+- **DSS** — pravidla pro strukturu a formát dat
+- **Informační kontejner** — balíček informací pro konkrétní milník a účel
+
+#### Poznámky
+
+- Snímek slouží jako krátké zopakování. Pojmy nejsou cíl — jsou nástroj k pochopení povinnosti.
+- Klíčová věta ke zopakování: „Zákon říká: pořizuj a udržuj IMS ve CDE. Ostatní pojmy vysvětlují, co IMS obsahuje, jak má CDE fungovat, v jaké struktuře data vznikají a jak se informace předávají v jednotlivých milnících."
+- Zeptat se: „Který z těchto pojmů vám dělal největší problém? Kde si nejste jistí?"
+- Připomenout, že kdo a které stavby: to přijde v dalším modulu.
+- *Čas: ~2 min | Povinný*
 
 ## 12. Detail pro web

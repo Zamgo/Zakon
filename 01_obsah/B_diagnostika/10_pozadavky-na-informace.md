@@ -41,7 +41,28 @@ Výklad pojmů IMS, DSS a informačního kontejneru je v modulu [[02_zakladni-po
 
 Zákon vymezuje obsah IMS podle fáze životního cyklu a vyžaduje pořízení [[Zákon o správě informací o stavbě a vystavěném prostředí a o změně některých dalších zákonů#§ 7 Vybrané sady informací|informačních kontejnerů]] v konkrétních termínech. Organizace musí být schopna tyto požadavky formulovat dříve, než začne zadávání — jinak dodavatel předá „něco“, ale organizace neumí posoudit úplnost a použitelnost.
 
-## 4. Právní opora
+## 4. Příklad z praxe
+
+### Typická situace
+
+Veřejná organizace připravuje rekonstrukci školského objektu. Ve zadávací dokumentaci je uvedeno „využití BIM“. Nikdo nepopíše, jaké informace má organizace potřebovat — pro povolení stavby, pro provoz nebo pro údržbu. Provozní útvar se ozve až při předání stavby a požaduje seznam zařízení a revizí, které už nejde spolehlivě doplnit. V projektové dokumentaci se navíc objeví rozdílné údaje ve výkresech, v technické zprávě a v soupisu prací.
+
+### Jak to vypadá, když je to lépe
+
+- Před zahájením výběru dodavatele je sepsáno, jaké informace k jakému účelu potřebujeme.
+- Provoz a investice se na požadavcích shodly dříve, než začne zadávání.
+- Víme, čím ověříme, že dodavatel požadavky splnil — ne jen že „něco předal“.
+
+### Otázka pro diskusi
+
+Umíme pro náš poslední projekt jmenovitě říct, jaké informace jsme chtěli a proč?
+
+### Zdroj a doplnění
+
+- Interpretace podle katalogu BIM (cíl B1 — chyby a protichůdné informace; krok 1 — požadavky podle účelu užití).
+- TODO: doplnit příklad z praxe Controlis.
+
+## 5. Právní opora
 
 - [[Zákon o správě informací o stavbě a vystavěném prostředí a o změně některých dalších zákonů#(1) Informační model stavby obsahuje v závislosti na fázi životního cyklu stavby alespoň|§ 6 odst. 1]] — demonstrativní obsah IMS podle fáze životního cyklu.
 - [[Zákon o správě informací o stavbě a vystavěném prostředí a o změně některých dalších zákonů#§ 7 Vybrané sady informací|§ 7]] — informační kontejnery a termíny pro povolení, provádění, kolaudaci, převzetí.
@@ -51,7 +72,7 @@ Zákon vymezuje obsah IMS podle fáze životního cyklu a vyžaduje pořízení 
 - Nejistota: Obsah a struktura kontejnerů doplní prováděcí předpis podle [[Zákon o správě informací o stavbě a vystavěném prostředí a o změně některých dalších zákonů#(5) Obsah, rozsah a strukturu informačního kontejneru pro jednotlivé účely podle odstavců 2 a 3 stanoví prováděcí právní předpis.|§ 7 odst. 5]].
 - Interpretace / doporučení: Členění požadavků na organizační, provozní a projektové úrovni (OIR, AIR, PIR, EIR) podle katalogu BIM — viz `Podklady/SC_5_6_Katalog_cílů_metody_BIM.pdf`, krok 1.
 
-## 5. Co musí mít organizace zajištěno
+## 6. Co musí mít organizace zajištěno
 
 - požadavky na informace podle fáze životního cyklu a informačních milníků;
 - vazbu na povolení, provádění, kolaudaci, převzetí a provoz;
@@ -61,7 +82,7 @@ Zákon vymezuje obsah IMS podle fáze životního cyklu a vyžaduje pořízení 
 - přiměřenou úroveň informačních potřeb — ne vše najednou, ale to, co je pro daný projekt nutné;
 - kontrolovatelnost požadavků — aby šlo ověřit splnění, ne jen deklarovat „BIM ano“.
 
-## 6. Jak se pozná připravenost
+## 7. Jak se pozná připravenost
 
 - organizace umí formulovat požadavky před zadáním zakázky;
 - požadavky jsou konkrétní, měřitelné a kontrolovatelné;
@@ -70,7 +91,7 @@ Zákon vymezuje obsah IMS podle fáze životního cyklu a vyžaduje pořízení 
 - provoz a investice se na požadavcích shodly;
 - existuje vzor nebo šablona požadavků použitelná pro více projektů.
 
-## 7. Typická rizika
+## 8. Typická rizika
 
 - Dodavatel něco předá, ale organizace neumí vyhodnotit, zda je to úplné a použitelné.
 - Požadavky vznikají až po podpisu smlouvy.
@@ -78,7 +99,7 @@ Zákon vymezuje obsah IMS podle fáze životního cyklu a vyžaduje pořízení 
 - Požadavky provozu se řeší až při předání stavby.
 - Organizace čeká na vyhlášku a mezitím neformuluje nic — přitom základní milníky jsou ve zákonném textu již nyní.
 
-## 8. Kontrolní otázky pro workshop
+## 9. Kontrolní otázky pro workshop
 
 - Umíme pro konkrétní projekt říct, jaké informace chceme a proč?
 - Máme požadavky zapsané před zahájením zadávacího řízení?
@@ -86,16 +107,42 @@ Zákon vymezuje obsah IMS podle fáze životního cyklu a vyžaduje pořízení 
 - Jsou požadavky provozu součástí zadání?
 - Jakou úroveň detailu požadujeme — a je přiměřená danému projektu?
 
-## 9. Semaforové hodnocení
+## 10. Semaforové hodnocení
 
 - Zelená: Požadavky jsou definované, používané a kontrolovatelné napříč projekty.
 - Oranžová: Požadavky existují částečně, ale nejsou jednotné nebo nejsou včas ve zadání.
 - Červená: Požadavky neumíme jasně formulovat nebo je nikdo systematicky nekontroluje.
 
-## 10. Poznámky pro řečníka
+## 11. Poznámky pro řečníka
 
 Nechat účastníky popsat jeden reálný projekt: co by dnes požadovali a kdo by to schválil. Odkázat na [[05_zivotni-cyklus-a-informacni-milniky|milníky]] — požadavky nelze „dodělat“ až na konci. Katalog BIM uvést jako inspiraci pro účely užití, ne jako checklist povinností.
 
-## 11. Slide verze
+## 12. Snímky prezentace
 
-## 12. Detail pro web
+### Snímek 1 – Oblast 5.3: Požadavky na informace
+- Umíme říct, jaké informace potřebujeme — kdy, od koho a pro jaký účel?
+- Co musí být zajištěno: požadavky definované před zadáním VZ, provoz zapojen včas, požadavky kontrolovatelné a konkrétní
+- Kontrolní otázka: Máme požadavky zapsané před zahájením zadávacího řízení?
+
+#### Poznámky
+
+- Zákon v § 7 říká: kontejner pro provádění musí být připraven nejpozději při zahájení VZ. Požadavky musejí být tedy hotové před zadáním — ne po podpisu smlouvy.
+- Klíčový test: umíme pro poslední projekt jmenovitě říct, jaké informace jsme chtěli a proč?
+- Semafor: zelená = požadavky definovány, kontrolovatelné, ve VZ; oranžová = existují částečně; červená = neuvedeno nebo „BIM ano" bez obsahu.
+- Zeptat se: „Jak v zadávací dokumentaci popisujete požadavky na informace? Lze to ověřit při předání?"
+- *Čas: ~3 min | Povinný*
+
+### Snímek 2 – Příklad z praxe: požadavky na informace
+- Ve zadávací dokumentaci: „využití BIM" — bez specifikace, co organizace potřebuje
+- Provoz chce seznam zařízení a revizí až po dokončení stavby — nelze spolehlivě doplnit
+- Výkazy, výkresy a technická zpráva si odporují
+- **Lépe:** požadavky sepsány před VZ, provoz zapojen, splnění lze ověřit
+- **Otázka:** Co byste dnes požadovali u konkrétního projektu — a proč?
+
+#### Poznámky
+
+- Příklad ilustruje nejčastější chybu: obecná deklarace BIM bez konkrétních požadavků.
+- Zákon tuto situaci mění systémově: požadavky musejí být před zadáním, jinak dodavatel nemá povinnost dodat je ve správné kvalitě.
+- *Čas: ~2 min | Povinný*
+
+## 13. Detail pro web

@@ -42,7 +42,29 @@ Máme pravidla pro správu, kontrolu, schvalování, změny a předávání info
 
 Interní pravidla a metodiky převádějí zákonné požadavky a organizační požadavky na informace do opakovatelné praxe: jak pojmenováváme, schvalujeme, verzujeme, předáváme a archivujeme informace.
 
-## 4. Právní opora
+## 4. Příklad z praxe
+
+### Typická situace
+
+Každý projekt si nastaví vlastní způsob pojmenování souborů. Na síťové složce leží verze „final“, „final_oprava“ a „final_final2“. Schválení probíhá e-mailem a nikdo nedokáže dohledat, kdo kterou verzi odsouhlasil. Pravidla existují u dodavatele, ale organizace jako zadavatel nemá vlastní jednotný postup.
+
+### Jak to vypadá, když je to lépe
+
+- Jednotná pravidla pro pojmenování, verzování a schvalování platí pro více projektů.
+- Platná verze informace je jednoznačná a dohledatelná.
+- Pravidla jsou propojená se smlouvami a způsobem práce v digitálním prostředí.
+
+### Otázka pro diskusi
+
+Jak dnes u nás pojmenujeme a schválíme novou verzi důležitého dokumentu?
+
+### Zdroj a doplnění
+
+- Interpretace podle katalogu BIM, cíl A1 a B1 (pravidla pro tvorbu a sdílení informací).
+- `Podklady/Základy správy informací o stavbě včetně BIM.pdf` (extrakce: `04_assets/exports/pdf_zaklady_spravy_informaci_extract.txt`).
+- TODO: doplnit příklad z praxe Controlis.
+
+## 5. Právní opora
 
 - [[Zákon o správě informací o stavbě a vystavěném prostředí a o změně některých dalších zákonů#a) správou informací o stavbě standardizované postupy pořizování, poskytování, udržování, využívaní a uchovávání informačního modelu stavby,|§ 2 — správa informací o stavbě]].
 - [[Zákon o správě informací o stavbě a vystavěném prostředí a o změně některých dalších zákonů#(2) Povinná osoba vymezí podmínky a rozsah sdílení informačního modelu stavby.|§ 6 odst. 2]] — podmínky sdílení IMS.
@@ -53,7 +75,7 @@ Interní pravidla a metodiky převádějí zákonné požadavky a organizační 
 - Důvodová zpráva: [[Důvodová zpráva k části první - Zákon o správě informací o stavbě a vystavěném prostředí#K § 6 (Obsah informačního modelu stavby)|§ 6]] (neveřejnost IMS, standardy správy).
 - Interpretace / doporučení: Konkrétní interní metodiky (pojmenování, workflow, archivace) jsou způsob naplnění zákonných požadavků, dokud nebudou plně nahrazeny vyhláškou.
 
-## 5. Co musí mít organizace zajištěno
+## 6. Co musí mít organizace zajištěno
 
 - pravidla pro pojmenování souborů, složek a informačních kontejnerů;
 - pravidla pro metadata a klasifikaci;
@@ -65,7 +87,7 @@ Interní pravidla a metodiky převádějí zákonné požadavky a organizační 
 - pravidla pro sdílení a přístup k IMS včetně neveřejných částí;
 - propojení pravidel se smlouvami a CDE workflow.
 
-## 6. Jak se pozná připravenost
+## 7. Jak se pozná připravenost
 
 - pravidla nejsou jen v hlavách jednotlivců — jsou popsána a dostupná;
 - jsou použitelná pro více projektů, ne jen pro jeden pilot;
@@ -73,7 +95,7 @@ Interní pravidla a metodiky převádějí zákonné požadavky a organizační 
 - lidé vědí, jak podle nich pracovat;
 - pravidla se průběžně aktualizují podle zkušeností z projektů.
 
-## 7. Typická rizika
+## 8. Typická rizika
 
 - Každý projekt si pravidla nastavuje jinak a organizace nemá jednotný systém.
 - Pravidla existují na papíře, ale v praxi se používají e-maily a sdílené disky.
@@ -81,7 +103,7 @@ Interní pravidla a metodiky převádějí zákonné požadavky a organizační 
 - Nikdo neodpovídá za aktualizaci metodik po změně zákona nebo vyhlášky.
 - Pravidla jsou příliš obecná — neumožňují kontrolu kvality.
 
-## 8. Kontrolní otázky pro workshop
+## 9. Kontrolní otázky pro workshop
 
 - Máme popsána pravidla pro správu informací — a kde je najdeme?
 - Používají se stejná pravidla na více projektech?
@@ -89,16 +111,42 @@ Interní pravidla a metodiky převádějí zákonné požadavky a organizační 
 - Jak předáváme informace z investice do provozu?
 - Kdo aktualizuje pravidla, když se něco na projektu ukáže jako nefunkční?
 
-## 9. Semaforové hodnocení
+## 10. Semaforové hodnocení
 
 - Zelená: Existují jednotná pravidla, používají se a jsou provázaná se smlouvami a CDE.
 - Oranžová: Pravidla existují částečně nebo jen na úrovni jednotlivých projektů.
 - Červená: Jednotná pravidla neexistují nebo nejsou dodržována.
 
-## 10. Poznámky pro řečníka
+## 11. Poznámky pro řečníka
 
 Rozlišit „máme metodiku od dodavatele“ a „máme naše pravidla jako zadavatel“. Ptát se po konkrétním příkladu: jak dnes pojmenujeme a schválíme novou verzi dokumentu? Nepřepisovat ISO 19650 — účastníci potřebují vědět, že pravidla existují a fungují.
 
-## 11. Slide verze
+## 12. Snímky prezentace
 
-## 12. Detail pro web
+### Snímek 1 – Oblast 5.4: Interní pravidla a metodiky
+- Máme pravidla pro správu, schvalování, verzování a předávání informací — a platí pro více projektů?
+- Co musí být zajištěno: jednotná pravidla pro pojmenování, metadata, schvalování, verzování a archivaci; propojení se smlouvami a CDE
+- Kontrolní otázka: Kde jsou naše pravidla a používají se na více projektech?
+
+#### Poznámky
+
+- Správa informací o stavbě znamená standardizované postupy — ne náhodné zvyklosti na každém projektu.
+- Klíčový test: dokážeme prokázat, kdo a kdy schválil platnou verzi konkrétního dokumentu?
+- Semafor: zelená = pravidla existují, jsou používána a provázaná se smlouvami; oranžová = existují částečně; červená = každý projekt jinak nebo pravidla jen na papíře.
+- Zeptat se: „Jak dnes pojmenujeme a schválíme novou verzi důležitého dokumentu? Je to dohledatelné?"
+- *Čas: ~3 min | Povinný*
+
+### Snímek 2 – Příklad z praxe: interní pravidla
+- Každý projekt jinak pojmenovává soubory — na disku leží „final", „final_oprava", „final_final2"
+- Schválení probíhá e-mailem — nikdo nedohledá, kdo a co odsouhlasil
+- Pravidla existují u dodavatele, zadavatel vlastní postupy nemá
+- **Lépe:** jednotná pravidla pro více projektů, platná verze jednoznačná, propojeno se smlouvami
+- **Otázka:** Jak dnes pojmenujete a schválíte novou verzi důležitého dokumentu?
+
+#### Poznámky
+
+- Rozlišit: „máme metodiku od dodavatele" (tj. dodavatel má svá pravidla) vs. „máme naše pravidla jako zadavatel".
+- Zákon v § 6 odst. 4 a § 9 odst. 4 předpokládá, že pravidla CDE a tvorby IMS doplní vyhláška — ale základní pravidla zadavatel potřebuje hned.
+- *Čas: ~2 min | Povinný*
+
+## 13. Detail pro web

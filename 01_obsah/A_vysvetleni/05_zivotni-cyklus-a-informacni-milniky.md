@@ -25,7 +25,7 @@ status: draft
 ## 1. Hlavní sdělení
 
 - Informace pro převzetí a provoz nelze kvalitně vytvořit až na konci stavby — zákon to řeší informačními milníky podle [[Zákon o správě informací o stavbě a vystavěném prostředí a o změně některých dalších zákonů#§ 7 Vybrané sady informací|§ 7]].
-- V milnících se z [[Zákon o správě informací o stavbě a vystavěném prostředí a o změně některých dalších zákonů#b) informačním modelem stavby digitální reprezentace fyzických a funkčních charakteristik stavby a dalších informací spojených s celým životním cyklem stavby,|informačního modelu stavby]] pořizují [[Zákon o správě informací o stavbě a vystavěném prostředí a o změně některých dalších zákonů#(1) Informační model stavby obsahuje informace, ze kterých se pořizují vybrané sady informací, které tvoří jeho ucelené části (dále jen „informační kontejner“).|informační kontejnery]] pro konkrétní účely — jak jsme naznačili v modulu [[02_zakladni-pojmy-ims-dims-dss-cde-kontejner|základní pojmy]].
+- V milnících se z [[Zákon o správě informací o stavbě a vystavěném prostředí a o změně některých dalších zákonů#b) informačním modelem stavby digitální reprezentace fyzických a funkčních charakteristik stavby a dalších informací spojených s celým životním cyklem stavby,|informačního modelu stavby]] pořizují [[Zákon o správě informací o stavbě a vystavěném prostředí a o změně některých dalších zákonů#(1) Informační model stavby obsahuje informace, ze kterých se pořizují vybrané sady informací, které tvoří jeho ucelené části (dále jen „informační kontejner").|informační kontejnery]] pro konkrétní účely — jak jsme naznačili v modulu [[02_zakladni-pojmy-ims-dims-dss-cde-kontejner|základní pojmy]].
 
 ## 2. Praktická otázka
 
@@ -84,11 +84,11 @@ Pokud předpokládané investiční náklady stavby přesáhnou finanční limit
 
 ## 5. Od kdy to platí
 
-Účinnost rozlišujeme od lhůty splnění: **účinnost** = od kdy ustanovení závazně platí; **lhůta** = do kdy musí být konkrétní kontejner pořízen (termín „nejpozději“ v § 7 odst. 2). Autoritativní přehled je v [[casova-os-a-ucinnost-referencni|referenční příloze časové osy]]; níže shrnutí pro milníky.
+Účinnost rozlišujeme od lhůty splnění: **účinnost** = od kdy ustanovení závazně platí; **lhůta** = do kdy musí být konkrétní kontejner pořízen (termín „nejpozději" v § 7 odst. 2). Autoritativní přehled je v [[casova-os-a-ucinnost-referencni|referenční příloze časové osy]]; níže shrnutí pro milníky.
 
 | Milník / ustanovení | Účinnost ustanovení | Lhůta splnění (obsahová povinnost) |
 | --- | --- | --- |
-| Definice informačního kontejneru — [[Zákon o správě informací o stavbě a vystavěném prostředí a o změně některých dalších zákonů#(1) Informační model stavby obsahuje informace, ze kterých se pořizují vybrané sady informací, které tvoří jeho ucelené části (dále jen „informační kontejner“).|§ 7 odst. 1]] | **1. 1. 2027** | — |
+| Definice informačního kontejneru — [[Zákon o správě informací o stavbě a vystavěném prostředí a o změně některých dalších zákonů#(1) Informační model stavby obsahuje informace, ze kterých se pořizují vybrané sady informací, které tvoří jeho ucelené části (dále jen „informační kontejner").|§ 7 odst. 1]] | **1. 1. 2027** | — |
 | Povolení stavby — písm. a) | **1. 1. 2027** | Nejpozději s podáním žádosti o povolení záměru |
 | Provádění stavby — písm. b) | **1. 1. 2027** | Nejpozději při zahájení VZ nebo provádění (viz výše) |
 | Kolaudace — písm. c) | **1. 1. 2027** | Nejpozději s podáním žádosti o kolaudační rozhodnutí |
@@ -111,7 +111,7 @@ Pokud předpokládané investiční náklady stavby přesáhnou finanční limit
 ## 7. Častá nedorozumění
 
 - Míchá se **účinnost ustanovení** (2027 vs. 2032) s **lhůtou splnění** (např. 2 roky od nabytí u písm. e)).
-- Provozní data lze „dodělat“ až při kolaudaci nebo převzetí.
+- Provozní data lze „dodělat" až při kolaudaci nebo převzetí.
 - Informační milníky se týkají jen projekční fáze, ne provozu.
 - § 7 se chápe jen jako povinnost modelu, ne jako milníky pro různé účely užití informací.
 - Milník provádění stavby se nepromítne do zadávací dokumentace — požadavky na informace se řeší až po uzavření smlouvy.
@@ -132,7 +132,7 @@ Schopnost formulovat a kontrolovat požadavky podle milníků — zejména pro p
 
 Modul navázat na [[02_zakladni-pojmy-ims-dims-dss-cde-kontejner|základní pojmy]]: účastníci už znají IMS, kontejner a CDE — nyní vidí, kdy a proč se kontejnery pořizují.
 
-Dobře funguje časová osa životního cyklu na tabuli nebo slidu: příprava → povolení → VZ / provádění → kolaudace → převzetí → provoz. Ke každé fázi přiřadit příslušný milník, termín „nejpozději“ a účinnost (2027 vs. 2032 u písm. e) a odst. 3).
+Dobře funguje časová osa životního cyklu na tabuli nebo slidu: příprava → povolení → VZ / provádění → kolaudace → převzetí → provoz. Ke každé fázi přiřadit příslušný milník, termín „nejpozději" a účinnost (2027 vs. 2032 u písm. e) a odst. 3).
 
 U krajů zdůraznit milník b) — požadavky na informace musí být v zadávací dokumentaci, ne až v předávacím protokolu. U provozu zdůraznit milník d) — informace o skutečném provedení.
 
@@ -140,10 +140,62 @@ Milníky 2032 (písm. e), odst. 3) zmínit stručně; workshop se na ně do hlou
 
 Připomenout, že konkrétní obsah kontejnerů doplní prováděcí předpis — workshop vysvětluje logiku milníků, ne finální obsah vyhlášky.
 
-## 11. Slide verze
+## 11. Snímky prezentace
 
-- Zákon stanoví informační milníky: informace musí být připraveny pro povolení, provádění, kolaudaci, převzetí a provoz.
-- Požadavky na informace pro provoz musí být známy před zadáním zakázky, ne až při předání stavby.
-- Informační kontejner je balíček informací z IMS pro konkrétní účel v daném milníku.
+### Snímek 1 – Informace musí vznikat průběžně, ne až na konci
+- Informace pro provoz a správu majetku nelze kvalitně vytvořit až při předání stavby
+- Zákon proto zavádí informační milníky: v klíčových fázích životního cyklu se z IMS pořizuje informační kontejner pro daný účel ([[Zákon o správě informací o stavbě a vystavěném prostředí a o změně některých dalších zákonů#§ 7 Vybrané sady informací|§ 7]])
+- Životní cyklus: příprava → povolení → zadání VZ → realizace → kolaudace → převzetí → provoz
+
+#### Poznámky
+
+- Navázat na předchozí moduly: víme, co je IMS a kdo ho musí pořizovat. Teď zjišťujeme, kdy.
+- Zákon říká: v určitých fázích životního cyklu musíš mít připraven balíček informací — informační kontejner — pro konkrétní účel. Ne až na konci, ale průběžně.
+- Proč to prakticky dává smysl? Provozní požadavky musíte definovat ještě před zadáním zakázky, jinak je projektant a dodavatel nezahrnou do návrhu.
+- Zeptat se: „Jak to je u vás dnes? Kdy se řeší, co provoz od stavby potřebuje — při přípravě projektu, nebo až při předání?"
+- *Čas: ~3 min | Povinný*
+
+### Snímek 2 – Pět informačních milníků (§ 7 odst. 2)
+- **a) Povolení** — nejpozději s podáním žádosti o povolení záměru (od 1. 1. 2027)
+- **b) Provádění** — nejpozději při zahájení VZ na stavební práce (od 1. 1. 2027) — **klíčový pro zadávání**
+- **c) Kolaudace** — nejpozději s žádostí o kolaudační rozhodnutí (od 1. 1. 2027)
+- **d) Převzetí** — nejpozději ke dni převzetí stavby, vč. skutečného provedení (od 1. 1. 2027)
+- **e) Stavby nabyté jinak** — nejpozději do 2 let od nabytí (od 1. 1. 2032)
+
+#### Poznámky
+
+- Přečíst seznam stručně — nerozebírat každý bod do hloubky. Klíčové jsou milníky b) a d).
+- Milník b) je pro kraje kritický: v okamžiku zahájení VZ na stavební práce musí být připraven kontejner pro provádění. To znamená: požadavky na informace musí být v zadávací dokumentaci, ne dohodnuty po uzavření smlouvy.
+- Milník d) je klíčový pro provoz: informace o skutečném provedení musejí být předány při převzetí stavby, ne „někdy potom".
+- Milník e) a odst. 3 (změny bez IMS) platí až od 2032 — jen zmínit, do hloubky nevysvětlovat.
+- *Čas: ~4 min | Povinný*
+
+### Snímek 3 – Milník provádění: požadavky musejí být v zadávací dokumentaci
+- Kontejner pro provádění musí být připraven nejpozději při zahájení VZ ([[Zákon o správě informací o stavbě a vystavěném prostředí a o změně některých dalších zákonů#b) provádění stavby nejpozději k okamžiku|§ 7 odst. 2 písm. b)]])
+- Požadavky na informace a formáty musejí být součástí zadávací dokumentace
+- „Dohodneme se s dodavatelem co dodat" — tento přístup přestane fungovat od 1. 1. 2027
+
+#### Poznámky
+
+- Toto je jeden z nejpraktičtějších dopadů zákona na práci zadávacího týmu.
+- Zákon říká: příprava kontejneru pro provádění musí proběhnout před zahájením zadávacího řízení. Pokud tohle nenastavíte do zadávací dokumentace, dodavatel nemá povinnost informace dodat ve správné struktuře a kvalitě.
+- Typická situace dnes: projekt zadán, smlouva podepsána, pak se zjišťuje, že dodavatel dodal jiný formát nebo jiná data, než provoz potřebuje.
+- Zákon tuto situaci mění systémově — požadavky musejí být předem.
+- Zeptat se: „Kdo ve vaší organizaci formuluje požadavky na informace do zadávací dokumentace? Je to provoz nebo investice?"
+- *Čas: ~3 min | Povinný*
+
+### Snímek 4 – Přechodný režim a termíny (souhrn)
+- Milníky a–d platí od **1. 1. 2027** (nové projekty)
+- Milník e) a změny staveb bez IMS (odst. 3) od **1. 1. 2032**
+- Přechodný režim (§ 18): projekty s dokumentací před 2027 + VZ zahájena do 5 let → milníky a–c odpadají, milník d zůstává
+- Konkrétní obsah kontejnerů: doplní prováděcí předpis
+
+#### Poznámky
+
+- Shrnutí termínů — rychle projít, nekopat do detailů.
+- Klíčové sdělení: od 1. 1. 2027 se na nové projekty vztahují milníky a–d. U starých projektů (přechodný režim) jde hlavně o milník d — převzetí.
+- Připomenout, že konkrétní obsah kontejnerů (co přesně v nich má být) stanoví prováděcí předpis, který ještě vzniká.
+- Autoritativní přehled termínů: [[casova-os-a-ucinnost-referencni|referenční příloha časové osy]].
+- *Čas: ~2 min | Povinný*
 
 ## 12. Detail pro web

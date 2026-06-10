@@ -58,6 +58,48 @@ TODO: Doplnit konkrétní doporučení podle typických mezer z diagnostiky (evi
 
 Nepůsobit, že organizace musí projít všemi fázemi najednou. Přizpůsobit roadmapu výsledkům diagnostiky a kapacitám organizace.
 
-## 8. Slide verze
+## 8. Snímky prezentace
+
+### Snímek 1 – Šest fází přípravy do roku 2027
+- Příprava nezačíná nákupem nástroje — začíná pochopením dopadu a ověřením připravenosti
+- Generická roadmapa (doporučení, ne nové povinnosti):
+  1. Zmapovat dopad (povinná osoba, stavby, výjimky, přechodné režimy)
+  2. Ověřit připravenost (pravidla, systémy, role, smlouvy, kapacity)
+  3. Doplnit chybějící pravidla a požadavky
+  4. Nastavit CDE (role, workflow, auditní stopa)
+  5. Ověřit na pilotních projektech
+  6. Připravit rutinní provoz
+
+#### Poznámky
+
+- Roadmapa je generická — přizpůsobit výsledkům diagnostiky konkrétní organizace.
+- Zdůraznit: fáze 1 a 2 by měly být hotovy co nejdřív. Fáze 3–5 ideálně do konce roku 2025/2026, aby byl čas na piloty před 1. 1. 2027.
+- Nepůsobit, že všechny fáze musí proběhnout najednou. Realistický postup krok za krokem je lepší než ambiciózní plán bez realizace.
+- Zeptat se: „Kde v těchto šesti fázích se vaše organizace dnes nachází?"
+- *Čas: ~4 min | Povinný*
+
+### Snímek 2 – Vaše priority z diagnostiky → první kroky
+- Výsledky diagnostiky určují, kde začít: červená a oranžová oblast = priorita
+- Tři otázky pro příští 90 dní: Kdo? Co? Do kdy?
+- Termín: hlavní povinnosti od 1. 1. 2027 — příprava musí probíhat teď
+
+#### Poznámky
+
+- Propojit s výsledky ze shrnutí diagnostiky (modul 16): které oblasti měly červenou / oranžovou.
+- Klíčová zpráva: roadmapa není abstraktní — pro vaši organizaci to znamená konkrétní kroky vycházející z profilu připravenosti.
+- Připomenout termín: 1. 1. 2027 je hlavní účinnost. Do té doby je třeba mít připravena pravidla, zadávací dokumentaci a CDE.
+- *Čas: ~3 min | Povinný*
+
+### Snímek 3 – Kde vám může pomoci externí podpora (Volitelný)
+- Detailní analýza dopadů zákona na vaše portfolio
+- Nastavení pravidel, BIM protokolu, zadávacích příloh a smluv
+- Výběr a nastavení CDE, pilotní projekt
+- Školení a metodická podpora týmu
+
+#### Poznámky
+
+- Prezentovat nabídku stručně a prakticky — nejdřív priorita organizace, pak co Controlis umí pomoci.
+- Nenutit do všeho najednou — nabídnout nejdřív tam, kde organizace vidí největší mezery.
+- *Čas: ~2 min | Volitelný*
 
 ## 9. Detail pro web

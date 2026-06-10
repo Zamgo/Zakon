@@ -9,8 +9,8 @@ Typ modulu určuje složka (`A_vysvetleni/`, `B_diagnostika/`, `C_akce_a_zaver/`
 | Soubor | Workshop blok | Účel | Stav |
 | --- | --- | --- | --- |
 | `A_vysvetleni/01_uvod-a-smysl-zakona.md` | 0–1 | Rámec workshopu a smysl zákona. | pilot-draft |
-| `A_vysvetleni/02_zakladni-pojmy-ims-dims-dss-cde-kontejner.md` | 2 | Co zákon požaduje, pojmy a nástroje (IMS, CDE, DSS, kontejner). | pilot-draft |
-| `A_vysvetleni/03_povinne-osoby.md` | 3 | Právní vysvětlení povinných osob. | pilot-draft |
+| `A_vysvetleni/02_zakladni-pojmy-ims-dims-dss-cde-kontejner.md` | 2 | Co zákon požaduje, pojmy a nástroje (IMS, CDE, DSS, kontejner). | draft |
+| `A_vysvetleni/03_povinne-osoby.md` | 3 | Právní vysvětlení povinných osob. | draft |
 | `A_vysvetleni/04_dotcene-stavby-vyjimky-prechodna-ustanoveni.md` | 3 | Stavby, výjimky, přechodná ustanovení. | draft |
 | `A_vysvetleni/05_zivotni-cyklus-a-informacni-milniky.md` | 4 | Informační milníky životního cyklu. | draft |
 
@@ -24,7 +24,7 @@ Typ modulu určuje složka (`A_vysvetleni/`, `B_diagnostika/`, `C_akce_a_zaver/`
 | `B_diagnostika/10_pozadavky-na-informace.md` | 5.3 | Požadavky na informace. | ano | draft |
 | `B_diagnostika/11_interni-pravidla-a-metodiky.md` | 5.4 | Interní pravidla. | ano | draft |
 | `B_diagnostika/12_spolecne-datove-prostredi-technologie.md` | 5.5 | CDE a technologie. | ano | draft |
-| `B_diagnostika/13_smlouvy-zadavani-fidic-spravce-stavby.md` | 5.6 | Smlouvy a zadávací dokumentace. | ano | draft |
+| `B_diagnostika/13_smlouvy-zadavani-spravce-stavby.md` | 5.6 | Smlouvy a zadávací dokumentace (FIDIC vynechán v základní verzi). | ano | draft |
 | `B_diagnostika/14_prevzeti-provoz-a-sprava-majetku.md` | 5.7 | Převzetí a provoz. | ano | draft |
 | `B_diagnostika/15_kapacity-vzdelavani-a-rizeni-implementace.md` | 5.8 | Kapacity a implementace. | ano | draft |
 | `B_diagnostika/16_shrnuti-diagnostiky.md` | 5.9 | Profil připravenosti a priority. | partial | draft |
@@ -47,5 +47,7 @@ Typ modulu určuje složka (`A_vysvetleni/`, `B_diagnostika/`, `C_akce_a_zaver/`
 - Právní opora: přímé Obsidian odkazy do zákona a důvodové zprávy v `Podklady/`.
 - Účinnost není workshopový blok; krátký kontext je v modulech části A, autoritativní přehled v `reference/casova-os-a-ucinnost-referencni.md`.
 - Vysvětlující moduly (`A_vysvetleni/`): 2–3 otázky k porozumění, bez semaforu.
-- Diagnostické moduly `08`–`15`: semafor a sebehodnocení.
+- Diagnostické moduly `08`–`15`: semafor a sebehodnocení; jádro §1–§10 doplněno včetně `## 4. Příklad z praxe`; §12 Slide verze a §13 Detail pro web doplňovat průběžně.
+- Modul `04` v části A zůstává skeleton — priorita pro další obsahovou revizi.
 - Termíny platnosti a účinnosti jsou sjednoceny v referenční příloze; § 34 je v zákonovém MD v `Podklady/`.
+- Mapování PDF katalogu BIM na moduly 10, 12, 13: `04_assets/exports/pdf_katalog_bim_mapovani.md`.

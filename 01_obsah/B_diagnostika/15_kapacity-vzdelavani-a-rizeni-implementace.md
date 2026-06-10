@@ -41,7 +41,29 @@ Zákon neukládá „plán implementace BIM“ ani „certifikaci zaměstnanců�
 
 Organizace proto musí ověřit, zda má lidi, kompetence, kapacity a reálný plán, aby povinnosti splnila. Detailní postup je v [[17_roadmapa-do-roku-2027|roadmapě do roku 2027]] — zde jen diagnostika připravenosti.
 
-## 4. Právní opora
+## 4. Příklad z praxe
+
+### Typická situace
+
+Vedení schválilo strategii přípravy na zákon na papíře. Na přípravu má jeden referent z investičního úseku „po úřadu“. Pilotní projekt se odkládá, protože „teď nemáme kapacitu“. Školení proběhlo jednou před třemi lety a noví lidé o tématu nic nevědí.
+
+### Jak to vypadá, když je to lépe
+
+- Existuje realistický plán s termíny a zodpovědnými osobami.
+- Klíčové role vědí, co se po nich očekává.
+- Je vybraný pilotní projekt nebo jasná kritéria jeho výběru.
+- Příprava má schválený rozpočet nebo alokaci kapacity.
+
+### Otázka pro diskusi
+
+Kolik lidí u nás reálně zbývá na kontrolu informací od dodavatelů — a co se stane, když odejdou?
+
+### Zdroj a doplnění
+
+- Interpretace podle katalogu BIM, krok 3 (pilotní projekty a ověřovací scénáře).
+- TODO: doplnit příklad z praxe Controlis.
+
+## 5. Právní opora
 
 - [[Zákon o správě informací o stavbě a vystavěném prostředí a o změně některých dalších zákonů#§ 4 Povinné pořizování a udržování informačního modelu stavby|§ 4]] — povinnost pořizovat a udržovat IMS.
 - [[Zákon o správě informací o stavbě a vystavěném prostředí a o změně některých dalších zákonů#§ 9 Společné datové prostředí|§ 9]] — povinnost vůči CDE.
@@ -51,7 +73,7 @@ Organizace proto musí ověřit, zda má lidi, kompetence, kapacity a reálný p
 - Termíny: [[casova-os-a-ucinnost-referencni|referenční příloha časové osy]].
 - Interpretace / doporučení: Vzdělávání, plán implementace, pilotní projekty a financování jsou organizační příprava, ne samostatná právní povinnost v textu zákona.
 
-## 5. Co musí mít organizace zajištěno
+## 6. Co musí mít organizace zajištěno
 
 - proškolení klíčových rolí (investice, provoz, zadávání, IT, vedení);
 - metodickou podporu — interní nebo externí, ale s jasným vlastníkem u zadavatele;
@@ -62,7 +84,7 @@ Organizace proto musí ověřit, zda má lidi, kompetence, kapacity a reálný p
 - průběžné vyhodnocování připravenosti;
 - řízení změny — aby implementace nezávisela na jedné osobě.
 
-## 6. Jak se pozná připravenost
+## 7. Jak se pozná připravenost
 
 - organizace ví, kdo se tématem zabývá a kdo rozhoduje;
 - klíčové role znají svůj úkol v souvislosti se zákonem;
@@ -71,7 +93,7 @@ Organizace proto musí ověřit, zda má lidi, kompetence, kapacity a reálný p
 - téma není závislé pouze na jednom člověku nebo externím dodavateli;
 - vedení ví, kolik příprava bude stát a odkud se financuje.
 
-## 7. Typická rizika
+## 8. Typická rizika
 
 - Organizace má formální plán, ale nemá lidi ani kapacity jej reálně zavést.
 - Vše je svěřeno externímu poradci bez přenosu kompetencí dovnitř.
@@ -79,7 +101,7 @@ Organizace proto musí ověřit, zda má lidi, kompetence, kapacity a reálný p
 - Pilotní projekt se odkládá — organizace nemá zkušenost z praxe.
 - Financování CDE a kapacit není schválené do rozpočtu.
 
-## 8. Kontrolní otázky pro workshop
+## 9. Kontrolní otázky pro workshop
 
 - Máme plán přípravy do roku 2027 — a ví o něm vedení?
 - Kdo konkrétně bude kontrolovat dodavatele v oblasti informací?
@@ -87,16 +109,42 @@ Organizace proto musí ověřit, zda má lidi, kompetence, kapacity a reálný p
 - Máme vybraný pilotní projekt nebo alespoň kritéria jeho výběru?
 - Je v rozpočtu místo pro CDE, školení a metodickou podporu?
 
-## 9. Semaforové hodnocení
+## 10. Semaforové hodnocení
 
 - Zelená: Máme lidi, kompetence, plán a schválené zdroje pro přípravu.
 - Oranžová: Plán existuje, ale kapacity nebo kompetence jsou omezené.
 - Červená: Nemáme jasný plán, vlastníka ani kapacity pro přípravu.
 
-## 10. Poznámky pro řečníka
+## 11. Poznámky pro řečníka
 
 Nepůsobit alarmisticky — cílem je realistické zhodnocení, ne strašení sankcemi. § 16 zmínit jen jako kontext. Navázat na [[17_roadmapa-do-roku-2027|roadmapu]] — diagnostika ukáže, kde začít. Ptát se vedení: co je ochotno schválit do 90 dnů.
 
-## 11. Slide verze
+## 12. Snímky prezentace
 
-## 12. Detail pro web
+### Snímek 1 – Oblast 5.8: Kapacity, vzdělávání a implementace
+- Máme lidi, kompetence a reálný plán, abychom požadavky zvládli do roku 2027?
+- Co musí být zajištěno: plán s termíny a odpovědnostmi, klíčové role vzděláváme, pilotní projekt vybrán, kapacita zajištěna
+- Kontrolní otázka: Máme plán přípravy do roku 2027 — a ví o něm vedení?
+
+#### Poznámky
+
+- Tato oblast uzavírá diagnostiku. I kdybychom měli skvělou evidenci, role, pravidla a CDE — bez lidí a plánu to nefunguje.
+- Klíčový test: existuje písemný plán přípravy, schválený vedením, s konkrétními kroky a termíny?
+- Semafor: zelená = plán existuje, je schválený, kapacita zajištěna; oranžová = záměr bez plánu nebo bez kapacit; červená = téma má jeden člověk „po úřadu" bez zájmu vedení.
+- Zeptat se: „Kolik lidí u nás reálně zbývá na kontrolu informací od dodavatelů — a co se stane, když onemocní nebo odejdou?"
+- *Čas: ~3 min | Povinný*
+
+### Snímek 2 – Příklad z praxe: kapacity a implementace
+- Strategie schválená na papíře — na přípravu jeden referent „po úřadu"
+- Pilotní projekt se odkládá: „teď nemáme kapacitu"
+- Školení proběhlo jednou před třemi lety — noví lidé o tématu nic nevědí
+- **Lépe:** plán s termíny, pilotní projekt, schválený rozpočet a kapacita
+- **Otázka:** Kolik lidí u vás reálně může téma řídit a kontrolovat?
+
+#### Poznámky
+
+- Tento snímek uzavírá diagnostiku — připravit přechod ke shrnutí a roadmapě.
+- Propojit: „Prošli jsme osm oblastí. Teď se podíváme na profil připravenosti a priority."
+- *Čas: ~2 min | Povinný*
+
+## 13. Detail pro web

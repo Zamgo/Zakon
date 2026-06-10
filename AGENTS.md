@@ -26,14 +26,16 @@
 - Nevymýšlej právní povinnosti nad rámec dostupných zdrojů.
 - Smlouvy, zadávání, FIDIC, roli správce stavby / engineer a CDE chápej jako propojený systém řízení projektu.
 - Diagnostiku připravenosti veď pro organizaci jako celek, ne jen pro jeden projekt.
+- Příklady z praxe patří do diagnostických modulů `B_diagnostika/08`–`15` jako `## 4. Příklad z praxe` (typická situace, lepší stav, otázka pro diskusi, zdroj). Jsou interpretací / ilustrací, ne právní povinností; primárně z `Podklady/` nebo s `TODO: doplnit příklad z praxe Controlis`. Slide text odvozuj v `## 12. Slide verze`.
 - Na konci každého významného sprintu aktualizuj `PROJECT.md`: datum, rozsah práce, co se neměnilo, předpoklady, otevřené otázky a další doporučený krok.
 
 ## Složky
 
-- `01_obsah/` - Markdown moduly: `A_vysvetleni/`, `B_diagnostika/`, `C_akce_a_zaver/`, `reference/`, `INDEX.md`.
+- `01_obsah/` - Markdown moduly: `A_vysvetleni/`, `B_diagnostika/`, `C_akce_a_zaver/`, `reference/`, `INDEX.md`. Autoritativní cesty k modulům jsou v podsložkách, ne v kořeni `01_obsah/`.
 - `02_slides/` - osnovy a návrhy prezentací.
 - `03_checklist/` - checklist připravenosti a scoring.
-- `04_assets/` - diagramy, obrázky, ikony a exportované vizuály.
+- `04_assets/` - diagramy, obrázky, ikony a exportované vizuály; `04_assets/exports/` obsahuje extrakce a mapování podkladů (např. PDF katalog BIM).
 - `05_web/` - budoucí webová znalostní báze.
 - `06_export/` - výstupy do PPTX, PDF a HTML.
 - `templates/` - šablony pro opakovanou tvorbu.
+- `Podklady/` - zdrojové podklady (zákon, důvodová zpráva, PDF); bez úprav v běžné práci.

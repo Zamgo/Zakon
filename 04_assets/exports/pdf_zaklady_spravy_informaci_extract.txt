@@ -1,0 +1,1370 @@
+--- page 1 ---
+Stavímenalidecha datech
+
+--- page 2 ---
+PŘEDNÁŠEJÍCÍ 
+Ing. et Ing. Samuel Augustín
+DATUM 
+26.05.2026
+Základy správy informací o stavbě 
+včetně BIM
+Kurz základů BIM pro veřejné zadavatele
+
+--- page 3 ---
+• Forma kurzu online v celé délce prostřednictvím MS Teams
+• Přihlašování do schůzky MS Teams probíhá zaslaným odkazem (případně z
+události v kalendáři) – odkaz / událost prvního dne platí na všechny dny kurzu.
+• Každý den dopolední blok 9:00 – 12:00 a odpolední blok 13:00 – 16:00
+• V rámci jednotlivých bloků zhruba 15-20 min. přestávka, nebo dle potřeby.
+• Termíny kurzu:
+• První den – 26.05.2026
+• Druhý den – 27.05.2026
+• Třetí den – 03.06.2026
+Organizační informace
+
+--- page 4 ---
+1.Základy správy informací o stavbě včetně BIM – všeobecný přehled a role
+veřejného zadavatele
+2.Teoretické principy společného datového prostředí (CDE)
+3.Smluvní management – základy FIDIC a veřejné zakázky ve vztahu k BIM
+4.Zákon o správě informací o stavbě a vystaveném prostředí – dopady na veřejné
+zadavatele
+5.Návaznost na smluvní přílohy pro správu informací (BIM-protokol, EIR, datové
+standardy)
+6.Praktické užití nástrojů CDE ve fázi projektu
+7.Praktické užití nástrojů CDE ve fázi provozu (CAFM)
+Kurz základů BIM pro veřejné zadavatele
+DEN 1DEN 2DEN 3
+
+--- page 5 ---
+A. Proč se vůbec zabývat informacemi o stavbě?
+B. Co je BIM a jaké má postavení ve vztahu ke správě informací
+C. Informační model stavby (IMS) a související pojmy
+D. Přehled zákonného a normového rámce
+E. Role veřejného zadavatele v procesu správy informací
+F. Organizační a personální dopady
+Základy správy informací o stavbě včetně BIM
+A
+
+--- page 6 ---
+Proč se vůbec zabývat informacemi o stavbě?
+Cíl: pochopit principy správy informací (ne jen zkratky a nástroje).
+
+--- page 7 ---
+Cíle stavby a souvis s informacemi
+Cíl je naplňován procesy napříč životním cyklem stavby.
+Očekávaná hodnota je „vyšší cíl“ organizace:
+• úspora, veřejný zájem, bezpečnost, udržitelnost, zisk
+Procesy se řídí rozhodnutími
+• investice, změny, schválení, provozní zásahy
+Rozhodnutí se opírají o informace.
+• dohledatelné, aktuální, ověřitelné
+Kvalita informací určuje kvalitu výsledku.
+• čas, náklady, rizika, obhajitelnost
+Cíl: dodat a provozovat stavbu, která přináší očekávanou hodnotu.
+
+--- page 8 ---
+Jak informace vznikají a k čemu slouží?
+data → informace → verifikace a validace → rozhodnutí 
+
+--- page 9 ---
+Data
+Syrové hodnoty.
+Strukturované, polostrukturované nebo  
+nestrukturované záznamy.
+• čísla
+• texty
+• geometrické tvary nebo objekty
+Bez kontextu, interpretace, platnosti.
+Příklad dat:
+Šířka = 150
+Délka = 5000
+Výška = 300
+Materiál: S235
+Geometrie průřezu: ɪ
+Data zobrazují nějaký objektivní fakt ale bez 
+vztahu ke konkrétním požadavkům nebo 
+rozhodnutím. 
+
+--- page 10 ---
+Informace
+Informace vznikají tehdy, když se data stanou smysluplnými.
+Data nabývají smysl, když jsou pro zamýšlený účel interpretována a
+zpracována pomocí:
+• formalizace
+• strukturalizace
+• zasazení do kontextu
+• pojmenování
+• klasifikace
+• analýzy
+Příklad informace:
+Nosník typu IPE300 z oceli S235 o délce 5 metrů je součástí 
+vodorovné nosné konstrukce ve druhém nadzemním podlaží.
+Po zpracování dat vzniká informace, která
+• odpovídá na konkrétní otázky, a
+• lze ji využít pro rozhodnutí.
+Příklad: „Vyhovuje třída a dimenze ocelového nosníku pro konkrétní zatížení v dané
+konstrukci?“
+
+--- page 11 ---
+Typy informací
+Dle struktury:
+Strukturované
+• databáze, tabulky XLSX/CSV
+Polostrukturované
+• výstupy z IoT senzorů, XML
+Nestrukturované
+• fotografie, video, naskenované PDF, volný
+text (e-mail)
+Dle obsahu:
+Geometrické
+• DWG, mračno bodů
+Alfanumerické
+• parametry prvků, seznamy, výkazy
+Dokumentace
+• PDF výkresy, technické zprávy,
+protokoly
+Tato dělení jsou vzájemně nezávislá: Geometrie, alfanumerika i dokumentace mohou
+být strukturované, polostrukturované i nestrukturované.
+Zároveň mohou být kombinovány – například IFC soubory typicky kombinují geometrii
+a alfanumerické informace.
+
+--- page 12 ---
+Požadavky na informace a datový standard stavby
+Informace mohou vznikat:
+• zpracováním existujících dat (čištění, strukturování, klasifikování…)
+• standardizovanou tvorbou dat podle požadavků na informace (včetně DSS)
+Požadavky na informace určují, co se má vytvářet a předávat:
+• jaké informace,
+• v jaké formě/struktuře,
+• za jakým účelem.
+Dle § 2 odst. d) Zákona 330/2025 Sb.
+Datový standard stavby je specifikace požadavků na informace o stavbě vyplývajících 
+z potřeb přípravy, provádění, užívání, údržby, provádění změn a odstraňování stavby.
+
+--- page 13 ---
+Verifikace (ověření)
+Verifikace je ověření, zda byly výstupy vytvořeny v souladu s požadavky
+na informace.
+Ověření poskytnutých alfanumerické informací, geometrických informací
+a dokumentace například vůči datovému standardu stavby.
+• „Je tento objekt obsažen v rámci digitálního modelu stavby?“
+• „Je tento nosník správně označen podle klasifikačního systému?“
+• „Jsou vyplněny požadované parametry?“
+Verifikace je technická a procesní kontrola správnosti výstupů.
+Samotná verifikace probíhá před aplikací.
+Byla informace vytvořena správně?
+
+--- page 14 ---
+Validace
+Validace se ptá, zda informace skutečně naplňuje svůj účel nebo potřebu.
+• „Splňuje navržený nosník požadovanou únosnost a požární odolnost?“
+• „Je šířka schodiště dostatečná pro použití jako úniková cesta?“
+• „Podporuje model skutečně zamýšlený účel užití?“
+Validace zjišťuje, jestli je informace pro daný účel dostatečná a
+použitelná.
+Validace se provádí vůči konkrétnímu scénáři použití – často až při
+reálném rozhodování nebo testovacím použití informace.
+Slouží informace svému účelu?
+
+--- page 15 ---
+Aplikace informací
+Aplikace informací může znamenat například:
+• provedení prostorové koordinace a kontroly kolizí,
+• výpočet výkazů výměr (materiál, objem, plocha apod.),
+• tvorbu rozpočtů a harmonogramů,
+• rozhodování a řízení změn,
+• použití informací jako podkladu pro další činnosti.
+Jednotlivé profese interpretují vstupy a výstupy, které mají k dispozici (i na
+základě toho můžou provádět validaci těchto vstupů a výstupů).
+Ať už informace naplní svůj účel či nikoli, vždy se procesem jejich aplikace
+vytváří nové znalosti.
+Aplikace informací tvoři znalosti.
+
+--- page 16 ---
+Znalosti
+Znalosti vznikají interpretací informací v rámci kontextu a zkušenosti.
+Umožňují rozpoznat vzorce, rizika a typické chyby, které nejsou v
+informacích na první pohled patrné.
+Příklad znalosti
+Nosník může být formálně správný a splňovat požadavky, ale u 
+tohoto konkrétního typu konstrukce bývá často zbytečně 
+předimenzovaný a tím zvyšuje náklady.
+
+--- page 17 ---
+Rozhodnutí
+Důvěryhodné informace vedou k lepším rozhodnutím a tím vytvářejí hodnotu.
+Příklady rozhodnutí:
+• schválení nebo zamítnutí varianty,
+• upozornění investora na vznikající riziko,
+• změnu přístupu v důsledku změny okrajových podmínek.
+Dobré rozhodnutí se opírá o verifikované a validované informace –
+interpretované a aplikované odborníky.
+Takový přístup snižuje rizika a zvyšuje obhajitelnost rozhodnutí.
+
+--- page 18 ---
+Moudrost
+Moudrost je schopnost využít znalosti, zkušenosti k přijímání
+strategických rozhodnutí, která zlepšují budoucí projekty a procesy.
+Je to rozpoznávání vzorců v průběhu času, učení se z úspěchů i chyb a
+přetavování zkušeností do standardů, pracovních postupů a požadavků
+tak, aby se stejné chyby již neopakovaly.
+Cílem je předcházet komplikacím a tvořit podmínky pro ideální výsledky.
+
+--- page 19 ---
+Vztah dat, informací, znalostí a moudrosti 
+[11]
+
+--- page 20 ---
+Důvěryhodné podklady k rozhodování 
+Kvalitní a ověřené informace jsou základem transparentního, racionálního a
+obhajitelného rozhodování.
+Ve stavebních projektech jsou informace často rozptýlené (PDF, e-maily,
+lokální disky), obtížně dohledatelné a hůř použitelné napříč fázemi.
+Rozhodování bez dohledatelných podkladů zvyšuje riziko chyb a jejich
+dopady se často projeví až se zpožděním (změny, náklady, provozní
+problémy).
+Přechod k informovanému rozhodování vyžaduje správu informací: jednotné
+zdroje, verze, odpovědnosti, ověření. BIM je jedna z metod, jak toho
+dosáhnout.
+Rizika spojená s rozhodováním klesají, jestli-že jsou 
+informace důvěryhodné a dohledatelné.
+
+--- page 21 ---
+Typické problémy zadavatelů a rizika
+Příklady typických problémů:
+Roztříštěná a neúplná dokumentace
+Chybějící návaznost mezi fázemi projektu
+Nejasně definované informační požadavky
+Závislost na konkrétním dodavateli / konkrétním formátu
+Slabá kontrola kvality informací
+Nízká provázanost na interní systémy
+
+--- page 22 ---
+Typické problémy zadavatelů a rizika
+Příklady rizik:
+Finanční rizika
+• vícenáklady, duplicitní práce, neefektivní investice
+• špatné podklady pro rozpočty a odhady nákladů životního cyklu aktiva
+Provozní rizika
+• zhoršená údržba, neplánované odstávky, bezpečnostní problémy
+• neaktuální nebo chybějící informace o majetku
+Právní a kontrolní rizika
+• obtížná dohledatelnost rozhodnutí a změn
+• problém při auditech, kontrolách, reklamacích
+Strategická rizika
+• neschopnost řídit portfolio staveb datově
+• omezené možnosti digitalizace a automatizace do budoucna
+
+--- page 23 ---
+A. Proč se vůbec zabývat informacemi o stavbě?
+B. Co je BIM a jaké má postavení ve vztahu ke správě informací
+C. Informační model stavby (IMS) a související pojmy
+D. Přehled zákonného a normového rámce
+E. Role veřejného zadavatele v procesu správy informací
+F. Organizační a personální dopady
+Základy správy informací o stavbě včetně BIM
+B&C
+
+--- page 24 ---
+Správa informací o stavbě s využitím metody BIM
+Od papyrusu k digitalizaci a přehled základních konceptů
+
+--- page 25 ---
+Správa informací o stavbě v průběhu věků
+~9500 př.n.l. ~3000 př.n.l. ~100 n.l. 2000s 2030s
+Ústní předávání Psané dokumenty Datové a 
+procesní toky
+Digitalizace 
+projektů a dat
+Automatizace 
+procesů a sběru dat
+Automatizace 
+rozhodování
+Správa informací existuje v nějaké formě od počátků stavebnictví.
+V průběhu času se měnil nosič informace, míra strukturovanosti a možnost
+jejich opakovaného využití.
+[1]
+
+--- page 26 ---
+Správa informací o stavbě
+Správně nastavená správa informací může přinést lepší výsledky projektu
+například díky:
+• zlepšení koordinace a komunikace,
+• vyšší kvalitě vytvářených informací,
+• včasnému předávání informací,
+• omezení přepracování, zbytečných ztrát a nákladů,
+• efektivnějšímu rozhodování na základě informací,
+• přesnějším kontrolním a záznamovým stopám.
+Cíl: vnímat informace jako aktivum – udržované, dohledatelné 
+a opakovaně využitelné napříč životním cyklem.
+
+--- page 27 ---
+Zákon o správě informací o stavbě a vystavěném prostředí
+Legislativně správu informací o stavbě v ČR vymezuje Zákon 330/2025 Sb.
+o správě informací o stavbě a vystavěném prostředí.
+Dle § 2 odst. a):
+Správa informací o stavbě jsou standardizované postupy
+• pořizování,
+• poskytování,
+• udržování,
+• využívání a
+• uchovávání
+informačního modelu stavby.
+
+--- page 28 ---
+ČSN EN ISO 19650
+Jednotlivé procesy správy informací (managementu informací) s využitím
+BIM vymezuje norma ČSN EN ISO 19650.
+„Organizace a digitalizace informací o budovách a inženýrských stavbách
+včetně informačního modelování budov BIM – Management informací s
+využitím informačního modelování staveb“
+• Část 1 - Pojmy a principy
+• Část 2 - Dodací fáze aktiv
+• Část 3 - Provozní fáze aktiv
+• Část 4 - Výměna informací
+• Část 5 - Bezpečnostně orientovaný přístup k managementu informací
+• Část 6 - Informace o ochraně zdraví a bezpečnosti
+Není to jediná norma a není to mantra. Poslouží ale jako základ na úvod.
+
+--- page 29 ---
+Metoda BIM – Informační modelování staveb
+Z anglického Building Information Modeling.
+Metodou rozumíme způsob práce (postup) uplatňovaný na daném projektu,
+aktivu nebo v dané organizaci.
+Dle čl. 3.3.14 ČSN EN ISO 19650-1
+Informační modelování staveb BIM je
+• používáni sdílené digitální reprezentace vystavěného aktiva
+• k usnadnění procesů navrhování, výstavby a provozu
+• pro vytváření spolehlivého základu pro rozhodování.
+
+--- page 30 ---
+Metoda BIM a životní cyklus stavby
+V každé fázi životního cyklu jsou potřebné informace k rozhodování.
+Kvantita, kvalita a forma vzhledem k použití těchto informací se v čase mění.
+[25]
+
+--- page 31 ---
+BIM a jeho dimenze 
+Historické a marketingové nahlížení na účely užití IMS
+Dimenze se dle jednotlivých zdrojů mohou lišit – nepoužívat.
+Místo toho se zaměřit na cíle, účely užití, konkrétní požadavky a procesy.
+[18]
+
+--- page 32 ---
+Magická 3 písmenka a jejich význam: B I M
+B – Building
+• Nejde jen o budovy, ale i o infrastrukturu a další stavby – z tohoto pohledu je přesnější
+použít pojem aktivum nebo stavba.
+• Proces stavění (sloveso) – např. budování aktiv.
+I – Information
+• Informace jsou smysluplná data.
+• Organizovaná data bez ohledu na formu (geometrická, alfanumerická, dokumentová).
+M – Modelling
+• Modelling v rámci BIM není jenom o vytváření 3D geometrie.
+• Cambridge Dictionary vysvětluje modelling jako „činnost používání matematických
+modelů k výpočtům nebo predikci“.
+• BIM je především o využívání informací propojených v rámci informačního modelu.
+
+--- page 33 ---
+BIM jako model nebo BuildingInformationManagement? VDC?
+BIM jako Building Information Model
+• Kromě ČR je běžná praxe označovat BIM modelem samotný DiMS.
+• BIM modelem jsou vnímány jak nativní soubory (např. RVT) tak i otevřené (např. IFC).
+• Neexistuje oficiální ISO specifikace tohoto pojmu.
+• V ČR pojem DiMS definuje Zákon 330/2025 Sb.
+BIM jako Building Information Management
+• Informační modelování staveb a management informací nebo správa informací o
+stavbě vzájemně spolu souvisí, ale jsou to odlišené koncepty.
+• Název ČSN EN ISO 19650: „Organizace a digitalizace informací o budovách a
+inženýrských stavbách včetně informačního modelování budov BIM – Management
+informací s využitím informačního modelování staveb“
+VDC – Virtual Design and Construction
+
+--- page 34 ---
+„BIM projekt“ ?
+Standardně neexistuje oficiální označení jako „BIM projekt“ a tedy není
+možné exaktně rozlišit, co takovýto projekt má obsahovat a co ne.
+Často se pod pojmem „BIM projekt“ myslí projekt, na kterém bude vyhotoven
+DiMS v jisté podrobnosti.
+Ideální je výstavbové projekty z hlediska „informační vyspělosti“ definovat
+například jako:
+• Projekt, který má za cíl plnit požadavky vyplývající ze Zákona 330/2025 Sb.
+• Projekt, který je vypracován v souladu s normou ČSN EN ISO 19650 (nebo jinou).
+• Projekt, který má za cíl plnit cíle pomocí stanovených specifických účelů užití
+informací v rámci specifického projektového zadání.
+
+--- page 35 ---
+Informační model stavby
+Informační model stavby (IMS) je hlavním výstupem požadavků Zákona.
+Představuje digitální reprezentaci stavby a zahrnuje všechny informace
+potřebné pro její návrh, realizaci, provoz, údržbu i případné odstranění.
+V rámci IMS jsou zachytávány i informace týkající se
+• průběhů změn jednotlivých částí IMS a jejich jednotlivé verze,
+• komunikace relevantních účastníků nad těmito výstupy,
+• odpovědnosti za schválení nebo zamítnutí poskytnutých informací k použití.
+Dle § 2 písm. b) zákona
+Informační model stavby je digitální reprezentací:
+• fyzických a funkčních charakteristik stavby a
+• dalších informací spojených s celým životním cyklem stavby.
+
+--- page 36 ---
+Obsah informačního modelu stavby
+
+--- page 37 ---
+Vyspělosti managementu informací dle ISO 19650 
+Vzrůstající přínos vyplývající z existujících a nových digitalizovaných procesů Obchodní vrstva
+Informační vrstva
+Technologická vrstva
+Normativní vrstva
+Sdružené informační modely
+Serverové informační 
+modely založené na 
+objektech
+Sdružené informační 
+modely
+Strukturovaná data
+Nestrukturovaná data 
+(BIG Data) 
+Strukturovaná data
+Nestrukturovaná data
+Technologie pro management souborů / modelů / kontejnerů a 
+informací založený na společném datovém prostředí (CDE)
+CDE založené na 
+technologiích pro 
+management žádostí 
+(queries) / modelů / 
+kontejnerů / databází a 
+informací
+Národní 
+normy a 
+standardy
+Regionální / Národní přílohy
+ISO 19650
+Budoucí 
+norma pro 
+procesy
+Vzrůstající 
+přinos plynoucí 
+ze spolupráce
+1. Stadium 2. Stadium 3. Stadium
+
+--- page 38 ---
+Informační kontejner
+Při práci s pojmem „informační kontejner“ je vždy nutné vycházet z
+konkrétního kontextu. Dva hlavní zdroje požadavků a doporučených postupů
+pro správu informací o stavbě s využitím metody BIM na tento pojem
+nahlížejí odlišně, a je proto nezbytné tento rozdíl zohlednit.
+Dle ISO 7817-1 3.1 
+Informační kontejner je pojmenovaná trvalá množina informací opětovně 
+získatelná ze souboru, systému nebo z hierarchie úložiště aplikace
+PŘÍKLAD
+Včetně podadresářů, souborů s informacemi (včetně modelů, dokumentů, tabulek, schémat) nebo 
+vymezená podmnožina souboru s informacemi, jako je kapitola, řez, vrstva nebo značka.
+Poznámka 1 k heslu
+Strukturované informační kontejnery obsahují geometrické modely, schémata a databáze. 
+Nestrukturované informační kontejnery obsahují dokumentaci, videoklipy a zvukové nahrávky.
+
+--- page 39 ---
+Informační kontejner
+Při práci s pojmem „informační kontejner“ je vždy nutné vycházet z
+konkrétního kontextu.
+Zákon 330/2025 Sb. a ČSN EN ISO 19650 na tento pojem nahlížejí odlišně, a
+je proto nezbytné tento rozdíl zohlednit.
+[11]
+
+--- page 40 ---
+Informační model stavby podle Zákona
+Zákon na informační model stavby nahlíží jako na jeden informační
+model.
+Jednotlivé fáze jsou v tomto modelu reflektovány prostřednictvím
+povinného pořizování informačních kontejnerů dle § 7 odst. 2) a 3)
+Zákona pro účely (zjednodušeně):
+• povolení stavby
+• provádění stavby
+• kolaudace stavby
+• převzetí, užívání a údržby stavby
+• změny dokončené stavby
+
+--- page 41 ---
+Informační model stavby podle ČSN EN ISO 19650
+Podle mezinárodní normy ČSN EN ISO 19650 je informační model dělen
+dle fáze životního cyklu stavby na:
+• projektový informační model (PIM) – sloužícího pro fázi přípravy, realizace a
+předání stavby
+• informační model aktiva (AIM) – sloužícího pro fázi provozu, užívání a údržby
+stavby
+Vzhledem ke charakteru zaužívaných postupů je vhodné si dělení
+informačního modelu dle ČSN EN ISO 19650 přiblížit.
+
+--- page 42 ---
+Assetinformationmodel (AIM) 
+Provozní informační model
+Dle ČSN EN ISO 19650 (na rozdíl od Zákonu) je informační model dělen
+dle fáze životního cyklu stavby.
+AIM je oporou pro strategické a každodenní procesy managementu aktiv
+(asset managementu) zavedené pověřující stranou.
+Například AIM může obsahovat:
+• registry vybavení,
+• kumulativní náklady na údržbu,
+• záznamy o instalaci,
+• lhůty údržby,
+• podrobnosti o vlastnictví
+• a další podrobnosti, které pověřující strana považuje za cenné a přeje si je
+spravovat systematickým způsobem.
+
+--- page 43 ---
+Project informationmodel (PIM) 
+Projektový informační model
+Dle ČSN EN ISO 19650 (na rozdíl od Zákonu) je informační model dělen
+dle fáze životního cyklu stavby.
+PIM je oporou pro realizaci projektu a přispívá do AIM pro potřeby
+činnosti managementu aktiv (asset managementu). PIM má být také
+uchováván jako dlouhodobý archiv projektu a pro potřeby auditování.
+Například PIM může v průběhu výstavby projektu obsahovat:
+• podrobnosti o geometrii projektu,
+• umístění vybaveni,
+• funkční požadavky během navrhování v rámci projektu,
+• metodu výstavby,
+• časové plánování,
+• propočty nákladů,
+• podrobnosti o instalovaných systémech…
+
+--- page 44 ---
+Možné náhledy na informační model stavby
+Informační model stavby (IMS) je databáze, která může být 
+zobrazena vícero způsoby jako například:
+• Složková (adresářová) struktura typicky v prostředí CDE jako 
+soustava složek, podložek a souborů.
+
+
+--- page 45 ---
+Možné náhledy na informační model stavby
+Informační model stavby (IMS) je databáze, která může být 
+zobrazena vícero způsoby jako například:
+• Vyfiltrování informací na základě třídicích vlastností, tagů, 
+klasifikace, stavu schválení apod.
+
+
+--- page 46 ---
+Možné náhledy na informační model stavby
+Informační model stavby (IMS) je databáze, která může být 
+zobrazena vícero způsoby jako například:
+• Grafické zobrazení vztahů informací, vizualizace vazeb mezi 
+modely, dokumenty, prvky, požadavky, záznamy údržby atd.
+
+
+--- page 47 ---
+Digitální model stavby (DiMS)
+DiMS představuje trojrozměrnou digitální reprezentaci stavby propojenou 
+s alfanumerickými informacemi (vlastnostmi) popisujících jednotlivé prvky
+a jejich vztahy. 
+Typicky jako výstup z autorských BIM nástrojích jako Autodesk Revit, 
+Autodesk Civil 3D a další…
+Digitální model stavby (DiMS) je část Informačního modelu stavby (IMS).
+Dle § 6 odst. 1) Zákona 
+Digitální model stavby (DiMS) 
+představuje ucelenou část 
+reprezentující prostorové uspořádání a 
+charakteristiky stavby, jejích konstrukcí 
+a prvků ve strukturované podobě.
+
+
+--- page 48 ---
+Digitální model stavby (DiMS) — Příklad
+[9]
+
+--- page 49 ---
+DiMSa IMS  — Propojení na úrovni prvku
+[9]
+
+--- page 50 ---
+Co je a co není informační model stavby?
+Rozdíl mezi „náhodným shlukem“ digitálních informací ohledně stavby a
+informačním modelem stavby spočívá především v způsobu organizace
+informačního modelu stavby pomocí
+• vhodné a provázané struktury (většinou v podobě adresářů a složek),
+• metadat,
+• klasifikací a identifikací prvků, souborů nebo informačních kontejnerů.
+Dalším podstatným prvkem jsou standardizované procesy správy informací
+v rámci informačního modelu stavby.
+
+--- page 51 ---
+Správa informací o stavbě s 
+využitím metody BIM
+[10]
+
+--- page 52 ---
+Cíle a účely užití správy informací a metody BIM
+Proč je daná informace požadována?
+
+--- page 53 ---
+Rozdíl mezi cílem a účelem užití
+Cíl (Informační cíl)
+• Proč to děláme (jaký přínos chceme dosáhnout)
+• Typicky: snížit náklady, zkrátit dobu projektu, snížit rizika, zvýšit kvalitu, zlepšit
+dohledatelnost
+Účel užití -> Požadavky na tvorbu informace
+• Jak informaci použijeme k naplnění daného cíle pomocí rozhodnutí nebo procesu
+• Typicky: prostorová koordinace, kontrola kolizí, výkaz výměr, kontrola souladu,
+plánování postupu, předání dat do provozu
+Vztah
+• Jeden cíl může mít více účelů užití
+• Jeden účel užití může podporovat více cílů
+Příklad
+• Cíl: snížit náklady a přepracování
+• Účel užití: prostorová koordinace, eliminace kolizí (odhalit konflikty dřív než na stavbě)
+
+--- page 54 ---
+Typické cíle jako východisko pro účely užití
+Účel užití = jak informaci použijeme v rozhodnutí/procesu, aby to přinášelo
+hodnotu a naplňovalo cíle.
+[10]
+
+--- page 55 ---
+Cíl 1: Eliminace chyb v projektové dokumentaci
+Tradiční přístupy:
+• častý výskyt chyb v projektové dokumentaci
+• chyby odhalené pozdě až při provádění stavby
+• zvýšené nároky na koordinaci na staveništi
+• časté změny během provádění stavby
+• vícepráce a navýšení nákladů
+• chyby v umístění prostupů a kolize konstrukcí a profesí
+• protichůdné informace v různých částech dokumentace (TZ, výkresy, výkaz výměr)
+• omezené možnosti prostorové koordinace v 2D
+• nedostatečně řízený tok informací
+
+--- page 56 ---
+Cíl 1: Eliminace chyb v projektové dokumentaci
+Možné účely užití k naplnění cíle:
+• automatizované generování výkresové dokumentace z DiMS
+• prostorová koordinace a detekce kolizí pomocí DiMS
+• formulace pravidel pro tvorbu, sdílení a předávání DiMS a dalších součástí IMS
+• využití laserového skenování pro rekonstrukce a návaznost na stávající stavby
+
+--- page 57 ---
+Cíl 1: Eliminace chyb v projektové dokumentaci
+Účel užití: automatizované generování výkresové dokumentace z DiMS
+[9]
+
+--- page 58 ---
+Cíl 1: Eliminace chyb v projektové dokumentaci
+Účel užití: prostorová koordinace a detekce kolizí pomocí DiMS
+
+
+--- page 59 ---
+Cíl 1: Eliminace chyb v projektové dokumentaci
+Účel užití: formulace pravidel pro tvorbu, sdílení a předávání DiMS a dalších
+součástí IMS
+
+
+--- page 60 ---
+Cíl 1: Eliminace chyb v projektové dokumentaci
+Účel užití: využití laserového skenování pro rekonstrukce a návaznost na
+stávající stavby
+[2]
+
+--- page 61 ---
+Cíl 2 – Dosažení vyšší srozumitelnosti PD
+Tradiční přístupy:
+• projektová dokumentace založená převážně na 2D výkresech
+• nízká srozumitelnost pro laickou veřejnost
+• složité porozumění i pro odborníky u rozsáhlých/složitých návrhů
+• omezené možnosti prezentace návrhu
+• náročná komunikace s investorem a účastníky řízení
+• samostatná, nákladná tvorba vizualizací mimo vlastní projektový proces
+
+--- page 62 ---
+Cíl 2 – Dosažení vyšší srozumitelnosti PD
+Možné účely užití k naplnění cíle:
+• využití DiMS s 3D geometrií pro vizualizaci návrhu
+• tvorba 3D pohledů a fotorealistických vizualizací z modelu
+• využití nástrojů virtuální a rozšířené reality
+• využití 3D tisku pro prezentaci návrhu
+
+--- page 63 ---
+Cíl 2 – Dosažení vyšší srozumitelnosti PD
+Účel užití: využití DiMS s 3D geometrií pro vizualizaci návrhu
+[9]
+
+--- page 64 ---
+Cíl 2 – Dosažení vyšší srozumitelnosti PD
+Účel užití: tvorba 3D pohledů a fotorealistických vizualizací z modelu
+[3]
+
+
+--- page 65 ---
+Cíl 2 – Dosažení vyšší srozumitelnosti PD
+Účel užití: využití nástrojů virtuální a rozšířené reality
+[Archiv autora]
+
+--- page 66 ---
+Cíl 2 – Dosažení vyšší srozumitelnosti PD
+Účel užití: využití 3D tisku pro prezentaci návrhu
+[4]
+
+--- page 67 ---
+Cíl 3: Optimalizace návrhu s ohledem na požadavky
+Tradiční přístupy:
+• projektování založené na 2D výkresech
+• nemožnost přímo využít dokumentaci pro simulace a analýzy
+• rozhodování na základě nepřesných nebo neúplných informací
+• riziko nesprávných rozhodnutí v raných fázích
+• drahé nebo neproveditelné změny v pozdějších etapách
+• omezené možnosti průběžné kontroly a řízení projektu ze strany investora
+
+--- page 68 ---
+Cíl 3: Optimalizace návrhu s ohledem na požadavky
+Možné účely užití k naplnění cíle :
+• zpracování různých variant konceptu s využitím DiMS
+• akustická analýza s využitím DiMS
+• analýza komunikačních prostor s využitím DiMS
+• analýza energetické náročnosti s využitím DiMS
+• analýza oslunění s využitím DiMS
+• analýza osvětlení s využitím DiMS
+• analýza dopadů na životní prostředí s využitím DiMS
+• optimalizace pro prefabrikaci / modularizaci s využitím DiMS
+• simulace průběhu požáru s využitím DiMS
+• statická analýza s využitím DiMS
+• vyhodnocení požadovaných certifikací s využitím DiMS
+
+--- page 69 ---
+Cíl 3: Optimalizace návrhu s ohledem na požadavky
+Účel užití: zpracování různých variant konceptu s využitím DiMS
+[12]
+Hlavní model: 
+Bez překrytí terasy
+Varianta 1:
+Pergola
+Varianta 2:
+Stínící plachta
+
+--- page 70 ---
+Cíl 3: Optimalizace návrhu s ohledem na požadavky
+Účel užití: akustická analýza s využitím DiMS
+[5]
+
+--- page 71 ---
+Cíl 3: Optimalizace návrhu s ohledem na požadavky
+Účel užití: analýza komunikačních prostor s využitím DiMS
+• Bezbariérový přístup
+• Únikové cesty
+• …
+[6]
+
+
+--- page 72 ---
+Cíl 3: Optimalizace návrhu s ohledem na požadavky
+Účel užití: analýza energetické náročnosti s využitím DiMS
+[7]
+
+
+--- page 73 ---
+Cíl 3: Optimalizace návrhu s ohledem na požadavky
+Účel užití: analýza oslunění s využitím DiMS
+[9]
+
+
+--- page 74 ---
+Cíl 3: Optimalizace návrhu s ohledem na požadavky
+Účel užití: analýza osvětlení s využitím DiMS
+[8]
+
+
+--- page 75 ---
+Cíl 3: Optimalizace návrhu s ohledem na požadavky
+Účel užití: analýza dopadů na životní prostředí s využitím DiMS
+Účel užití: vyhodnocení požadovaných certifikací s využitím DiMS
+[13]
+
+
+--- page 76 ---
+Cíl 3: Optimalizace návrhu s ohledem na požadavky
+Účel užití: simulace průběhu požáru s využitím DiMS
+Účel užití: zpracování PBŘ s využitím DiMS
+[14]
+ [15]
+
+--- page 77 ---
+Cíl 3: Optimalizace návrhu s ohledem na požadavky
+Účel užití: statická analýza s využitím DiMS
+[Archiv autora]
+
+
+--- page 78 ---
+Cíl 4 – Zpřesnění výkazů výměr a rozpočtů
+Tradiční přístupy:
+• výkazy výměr odvozované ručně z 2D dokumentace
+• využití digitálních i tištěných podkladů bez přímého propojení na model
+• riziko nesprávné interpretace dokumentace rozpočtářem
+• chybné ocenění materiálů a prací
+• odchylky oproti skutečné ceně stavby
+
+--- page 79 ---
+Cíl 4 – Zpřesnění výkazů výměr a rozpočtů
+Možné účely užití k naplnění cíle :
+• výkazy výměr získané primárně z DiMS
+• rozpočet propojen s DiMS (u konstrukcí, kde to je možné)
+
+--- page 80 ---
+Cíl 4 – Zpřesnění výkazů výměr a rozpočtů
+Účel užití: výkazy výměr získané primárně z DiMS
+[Proconom 
+– BIMeater]
+
+--- page 81 ---
+Cíl 4 – Zpřesnění výkazů výměr a rozpočtů
+Účel užití: rozpočet propojen s DiMS (u konstrukcí, kde to je možné)
+[Proconom –
+modul rozpočet]
+
+--- page 82 ---
+Cíl 5 – Optimalizace stavebních postupů
+Tradiční přístupy:
+• plánování realizace z 2D výkresů a samostatných Ganttových diagramů
+• logistika a BOZP řízené tabulkami a e-maily
+• „CDE“ využito jen jako pasivní úložiště dokumentů
+• pasportizace skutečného provedení až ex post a nejednotně
+• kolize stavebních postupů a prostoje
+• vícenásobné přepisy dat
+• vícepráce a odchylky od rozpočtu i termínů
+
+--- page 83 ---
+Cíl 5 – Optimalizace stavebních postupů
+Možné účely užití k naplnění cíle :
+• plánování trvalých a dočasných záborů a zařízení staveniště s využitím DiMS
+• BOZP – analýza rizik a plán ochranných opatření s využitím DiMS
+• řízení logistiky výstavby a plán dodávek
+• simulace průběhu výstavby, časový plán navázaný na DiMS
+• sledování postupu/montáže a evidence odchylek
+• využívání nástrojů CDE zpracování změnových listů
+
+--- page 84 ---
+Cíl 5 – Optimalizace stavebních postupů
+Účel užití: simulace průběhu výstavby, časový plán navázaný na DiMS
+[16]
+
+--- page 85 ---
+Cíl 5 – Optimalizace stavebních postupů
+Účel užití: sledování postupu/montáže a evidence odchylek
+[17]
+
+--- page 86 ---
+A. Proč se vůbec zabývat informacemi o stavbě?
+B. Co je BIM a jaké má postavení ve vztahu ke správě informací
+C. Informační model stavby (IMS) a související pojmy
+D. Přehled zákonného a normového rámce
+E. Role veřejného zadavatele v procesu správy informací
+F. Organizační a personální dopady
+Základy správy informací o stavbě včetně BIM
+D
+
+--- page 87 ---
+Normový rámec
+Souhrn použitelných norem a dalších standardů
+
+--- page 88 ---
+ISO 19650: Organizace a digitalizace informací o budovách 
+a inženýrských stavbách včetně informačního modelování 
+budov BIM – Management informací s využitím 
+informačního modelování staveb
+Jednotlivé procesy správy informací (managementu informací) s využitím
+BIM vymezuje soubor norem ČSN EN ISO 19650.
+• Část 1 (2018) - Pojmy a principy
+• Část 2 (2018) - Dodací fáze aktiv
+• Část 3 (2020) - Provozní fáze aktiv
+• Část 4 (2022) - Výměna informací
+• Část 5 (2020) - Bezpečnostně orientovaný přístup k managementu informací
+• Část 6 (2025) - Informace o ochraně zdraví a bezpečnosti
+Části 1, 2, 3 by měly být aktualizovány na přelomu 2026/2027.
+
+--- page 89 ---
+ISO 7817: Informační modelování staveb –
+Úroveň informačních potřeb
+Doposud byla vydána jenom část 1, která určuje základní přehled, jak by se
+mělo přistupovat k stanovování požadované podrobnosti na:
+• digitální model stavby (DiMS); a
+• příslušnou dokumentaci.
+Výsledkem má být exaktní zadání požadavků, které jsou pro každý projekt
+specifické v závislosti od účelu užití dané informace.
+• Část 1 (2024) - Pojmy a principy
+• Část 2 (DRAFT) - Guidance for application
+• Část 3 (DRAFT) - Data model and schema
+
+--- page 90 ---
+Příklady dalších vhodných normativních zdrojů
+ISO 29481: Informační modelování staveb – Manuál pro předávání informací
+ISO 21597: Informační kontejner pro předávání propojených dokumentů –
+Specifikace výměny
+ISO 81346: Průmyslové systémy, instalace a zařízení a průmyslové
+produkty – Zásady strukturování a referenční označování
+Všechny normativní a doporučující zdroje od ISO / CEN v souvislosti s BIM
+jsou uvedeny zde: https://ec-3.org/BIM-Standards-Landscape-Explorer.html
+
+--- page 91 ---
+buildingSMART®
+Mezinárodní autorita, která vyvíjí spravuje a propaguje otevřené BIM
+standardy (principy openBIM).
+Cílem je zajistit interoperabilitu mezi obory, SW a organizacemi → efektivní
+digitální workflow napříč životním cyklem aktiva.
+Oblasti působnosti
+• Standardy
+• Certifikace (odborníků a SW)
+• Podpora uživatelů a tvorba globální komunity
+[19]
+
+--- page 92 ---
+Standardy openBIM®
+Cílem této iniciace je otevřená a vendor-neutrální spolupráce nad
+informacemi o stavbě (bez závislosti na specifickém dodavateli SW).
+Sdílení a výměna informací přes otevřené standardy.
+Eliminace ztrát informací při jejich předávání.
+Transparentnost požadavků a auditovatelnost dat.
+Dlouhodobá použitelnost informací.
+[19]
+
+--- page 93 ---
+Standard openBIM®: Industry Foundation Classes (IFC)
+ISO 16739-1: Datový formát Industry Foundation Classes (IFC) pro sdílení
+dat ve stavebnictví a ve facility managementu – Část 1: Datové schéma
+IFC je „Standardizované schéma datového modelu, které jednoznačně a
+logicky určuje:
+• identitu a sémantiku (název, strojově čitelné jedinečné identifikátory, typ a funkci),
+• charakteristiky a vlastnosti (tvar, materiál, barvu, fyzikálně-technické parametry),
+• a vztahy (umístění, napojení, vlastnictví),
+• prvků (stěna, sloup, …),
+• abstraktních konceptů (výkon, cena),
+• procesů (instalace, provoz),
+• a lidí (projektant, provozovatel, vlastník, …).“
+[21]
+
+--- page 94 ---
+Standard openBIM®: Industry Foundation Classes (IFC)
+[21]
+
+
+--- page 95 ---
+Standard openBIM®: Industry Foundation Classes (IFC)
+[21]
+
+
+--- page 96 ---
+Standard openBIM®: Industry Foundation Classes (IFC)
+[21]
+
+
+--- page 97 ---
+Standard openBIM®: Industry Foundation Classes (IFC)
+[21]
+
+
+--- page 98 ---
+Standard openBIM®: Information Delivery Specification (IDS)
+Otevřený standard pro strojově čitelné vyjádření požadavků na informace
+nad IFC (co má v podstatě DiMS obsahovat a v jaké podrobnosti).
+Sjednocuje „co přesně dodat“ mezi zadavatelem a dodavatelem.
+Požadavky se definují jako pravidla pro konkrétní entity / typy a jejich
+atributy, vlastnosti, materiál, klasifikace, vztahy.
+Výstupem je soubor .ids (specifikované XML schéma), který lze použít pro
+automatickou kontrolu IFC ve specializovaných nástrojech
+[19]
+
+
+--- page 99 ---
+Standard openBIM®: Information Delivery Specification (IDS)
+[19]
+
+
+--- page 100 ---
+Standard openBIM®: BIM Collaboration Format (BCF)
+Otevřený standard pro předávání připomínek a závad k modelům IFC bez
+nutnosti posílat celý model.
+Jednotná komunikace mezi profesemi (koordinace, kolize, připomínky
+zadavatele) napříč různými SW nástroji.
+Záznam BCF obsahuje
+• popis problému,
+• prioritu,
+• odpovědnost,
+• stav,
+• termín,
+• odkazy na konkrétní prvky v IFC (pomocí identifikátoru GUID)
+• typicky screenshot + pohled pro rychlou orientaci.
+[19]
+
+
+--- page 101 ---
+Služby buildingSMART®:
+buildingSMART Data Dictionary
+Validation service
+Use Case Management service
+[19]
+
+
+--- page 102 ---
+openBIM® workflow
+[20]
+
+
+--- page 103 ---
+buildingSMART® certifikace odborníků
+[19]
+
+
+--- page 104 ---
+buildingSMART® certifikace softwaru
+Program souladu který ověřuje, že software správně implementuje otevřené
+standardy (primárně IFC).
+Test zejména import/export IFC a kvalita datové výměny (konzistence a
+spolehlivost přenosu).
+Proč to řešit (z pohledu zadavatele): snižuje riziko „vendor lock-in“ a zvyšuje
+důvěru, že data zůstanou použitelná napříč nástroji v čase.
+Seznam certifikovaných SW je veřejně dostupný na stránkách bSI.
+• https://www.buildingsmart.org/compliance/software-certification/ifc/
+[19]
+
+
+--- page 105 ---
+Další standardy: LOD specification
+LOD: Level of Development – Úroveň
+„rozpracovanosti“ / podrobnosti.
+• Slouží ke standardizování
+geometrických informací v rámci DiMS.
+• Existují různé alternativy, které se
+odlišují dle reálné použitelnosti nebo
+regionální zvyklosti.
+• Zpravidla požadovat například LOD300
+na celou stavbu v rámci jedné fáze
+projektu je neefektivní a nevhodné,
+pokud tato podrobnost neodpovídá
+stanoveným účelům užití.
+Příklad specifikace LOD od
+společnosti BIMForum, který je
+strukturován dle klasifikačních
+systémů UniClass nebo OmniClass.
+ [22]
+
+--- page 106 ---
+Další standardy: Třídící (klasifikační) systémy
+UniClass
+CCI
+OmniClass
+[24]
+[23]
+
+
+--- page 107 ---
+Další standardy: Datové standardy stavby
+Datový standard Státního fondu dopravní infrastruktury (SFDI)
+• Specializované na infrastrukturní stavby v ČR.
+• https://sfdi.gov.cz/bim/metodiky-bim/
+(Plánovaný) Datový slovník dle České agentury pro standardizaci (ČAS)
+• Systém ComBIMe
+• Systém TermIT
+• Podklad pro Datový standard stavby dle Zákona 330/2025 Sb.
+• Datový slovník by má za úlohu spravovat UNMZ.
+
+--- page 108 ---
+Zákonný rámec
+Legislativa v souvislosti se správou informací o stavbě
+
+--- page 109 ---
+Zákon 330/2025 Sb., o správě informací o stavbě a 
+vystavěném prostředí a o změně některých dalších zákonů
+Cíl je vytvořit informační základnu pro efektivní přípravu, realizaci, užívání,
+údržbu a změny staveb (včetně standardizace postupů).
+Zavádí rámec pro informační model stavby a informační model vystavěného
+prostředí, včetně témat jako datový standard stavby a společné datové
+prostředí (CDE).
+Zákon nabývá účinnosti 1. 1. 2027 (s výjimkami).
+Podrobné dopady, povinné osoby, rozsah povinností, výjimky a prováděcí
+předpisy jsou řešeny v samostatném bloku kurzu.
+
+--- page 110 ---
+Vyhláška o provedení některých ustanovení zákona č. 
+330/2025 Sb., o správě informací o stavbě a vystavěném 
+prostředí a o změně některých dalších zákonů
+Provádí zákon v oblasti informačního modelu stavby, informačních
+kontejnerů, datového standardu stavby a společného datového prostředí
+(CDE).
+Předkládá MPO, vypracovává ČAS
+Momentálně v mezirezortním projednání (03/2026)
+Zveřejnění plánováno na Q3 2026
+Vyhláška vztahující se k dalším částem Zákona bude samostatně
+vypracována ČÚZK
+
+--- page 111 ---
+Zákon č. 283/2021 Sb., stavební zákon
+§ 167 Vlastník stavby a zařízení
+d) uchovávat po celou dobu trvání stavby ověřenou projektovou dokumentaci,
+dokumentaci pro provádění stavby, dokumentaci stavby, došlo-li k odchylce od
+dokumentace pro povolení stavby, popřípadě dokumentaci skutečného provedení
+stavby, včetně její geodetické části, nebo pasport stavby, rozhodnutí, osvědčení,
+souhlasy a jiné důležité doklady týkající se stavby nebo zařízení; dokumentaci lze
+uchovávat i v elektronické formě
+§ 245 Pasport stavby
+(1) Vlastník stavby je povinen uchovávat po celou dobu trvání stavby ověřenou
+dokumentaci odpovídající jejímu skutečnému provedení podle vydaných povolení. V
+případech, kdy se dokumentace nedochovala nebo není v náležitém stavu a stavba
+byla povolena, je vlastník stavby povinen pořídit pasport stavby.
+
+--- page 112 ---
+Zákon č. 283/2021 Sb., Stavební zákon
+§ 167 Vlastník stavby a zařízení
+d) uchovávat po celou dobu trvání stavby ověřenou projektovou dokumentaci,
+dokumentaci pro provádění stavby, dokumentaci stavby, došlo-li k odchylce od
+dokumentace pro povolení stavby, popřípadě dokumentaci skutečného provedení
+stavby, včetně její geodetické části, nebo pasport stavby, rozhodnutí, osvědčení,
+souhlasy a jiné důležité doklady týkající se stavby nebo zařízení; dokumentaci lze
+uchovávat i v elektronické formě
+§ 245 Pasport stavby
+(1) Vlastník stavby je povinen uchovávat po celou dobu trvání stavby ověřenou
+dokumentaci odpovídající jejímu skutečnému provedení podle vydaných povolení. V
+případech, kdy se dokumentace nedochovala nebo není v náležitém stavu a stavba
+byla povolena, je vlastník stavby povinen pořídit pasport stavby.
+
+--- page 113 ---
+Vyhláška č. 190/2024 Sb., o podrobnostech provozu 
+některých informačních systémů stavební správy
+Příloha č.4 Požadované formáty elektronické dokumentace a jejich součástí 
+vkládané do evidence elektronických dokumentací
+III. Požadovaným formátem pro informační model stavby vkládaný do informačních 
+systémů stavební správy je formát IFC (Industry Foundation Classes) verze 4 a vyšší.
+
+--- page 114 ---
+A. Proč se vůbec zabývat informacemi o stavbě?
+B. Co je BIM a jaké má postavení ve vztahu ke správě informací
+C. Informační model stavby (IMS) a související pojmy
+D. Přehled zákonného a normového rámce
+E. Role veřejného zadavatele v procesu správy informací
+F. Organizační a personální dopady
+Základy správy informací o stavbě včetně BIM
+E&F
+
+--- page 115 ---
+Organizační a personální dopady
+Kdo bude jaké informace spravovat a jak?
+
+--- page 116 ---
+Informační toky v rámci organizace
+Po
+[1]
+
+--- page 117 ---
+Informační toky v rámci organizace
+[1]
+
+--- page 118 ---
+Rozdělení rolí podle ČSN EN ISO 19650
+Pověřující strana
+• typicky zadavatel / investor / vlastník aktiva
+• definuje požadavky na informace
+• stanovuje procesy správy informací
+• schvaluje a přebírá informace
+Vedoucí pověřená strana
+• subjekt přímo smluvně pověřený zadavatelem
+• koordinuje realizační tým
+• zajišťuje plánování a koordinaci předávání informací
+• vytváří a předává požadované informace
+Pověřená strana
+• členové realizačního týmu (projektanti, zhotovitelé, specialisté)
+• vytvářejí a předávají požadované informace
+
+--- page 119 ---
+Nezastupitelná role zadavatele
+
+
+--- page 120 ---
+(BIM) manažer / koordinátor / konzultant
+Tyto role nejsou legislativně nebo normativně ukotveny.
+ISO 19650 například popisuje odpovědnosti stran zatímco konkrétní role si
+organizace nastavují podle svých potřeb.
+Všeobecně můžeme z pohledu Veřejného zadavatele definovat role takto:
+BIM manažer (může zastupovat BIM konzultant)
+• nastavuje strategii správy informací v organizaci a koordinuje její implementaci
+• připravuje požadavky na informace a pravidla spolupráce v rámci projektů
+• není přímou součástí projektového týmu
+BIM koordinátor (může zastupovat BIM konzultant)
+• vykonává konkrétní úkony na daných projektech
+o aplikaci nastavených procesů a pravidel metody BIM
+o schvalování, rozhodování, kontrolu a přebírání dat v IMS včetně dokumentů týkajících se metody BIM
+o koordinaci procesu plnění pověření metodou BIM
+
+--- page 121 ---
+Správa informací pomocí BIM jako investice
+Pár čísel, proč se to oplatí
+
+--- page 122 ---
+Náklady životního cyklu aktiva a možnosti optimalizace
+Nejdražší fáze je provoz a údržba
+V této fázi je možnost nejvíce pozorovat
+návratnost kvality informací stejně tak kvalitu
+provedených prací.
+[25]
+cena pozemku
+náklady na provoz
+náklady na 
+pořízení stavby
+náklady 
+likvidace
+náklady na údržbu 
+a opravy
+Nižší náklady na
+• nekvalitní návrh
+• nekvalitně provedené práce
+• nekvalitní informace
+Nižší náklady na
+provoz a údržbu
+Vyšší náklady na
+• kvalitní návrh
+• kvalitně provedené práce
+• kvalitní informace
+Vyšší náklady na 
+provoz a údržbu
+
+
+--- page 123 ---
+Návrhová fáze projektu rozhoduje většinu nákladů
+Cena změn roste s postupem času
+Možnost ovlivnit projekt klesá s postupem času
+Kvalitní změny vyžadují kvalitní informace
+1. Možnost ovlivnit projekt
+2. Cena změn návrhu
+3. Tradiční přístup
+4. Ideální přístup (správa informací vč. BIM)
+Studie DPZ DPS Tendr Realizace Provoz
+ČAS
+Výkon / Efekt
+Iniciace
+[26]
+Křivka podle Patricka MacLeamy
+
+--- page 124 ---
+Ztráty informací v životním cyklus aktiva
+Rizika ztráty informací mezi fázemi:
+• Opakované dohledávání podkladů a verzí
+• Chyby při předání
+• Náklady na dodatečné zaměřování / pasportizaci
+• Zpoždění rozhodnutí (investice, audit, havárie, reklamace)
+[27]
+
+--- page 125 ---
+Digitální transformace
+Není to:
+• nákup CDE / BIM nástroje
+• digitalizace dokumentů (PDF ≠ data)
+• „BIM ≠ 3D model“
+Digitální transformace je multidisciplinární dlouhodobý jev zahrnující:
+• Lidi
+• Procesy
+• Technologie
+
+--- page 126 ---
+Analýza informací o stavbě
+Cílem je vždy odpovědět na otázky, které podpoří další rozhodování.
+[1]
+
+--- page 127 ---
+Digitální dvojče jako ultimátní cíl?
+[28]
+
+--- page 128 ---
+DOTAZY
+
+--- page 129 ---
+info@controlis.cz
+Pro více informací nás 
+neváhejte kontaktovat
+ControlisSolutions, s.r.o. 
+Pujmanové1753/10a 
+140 00 Praha 4 –Nusle 
+info@controlis.cz
+controlis.cz
+BranchOfficeBratislava 
+Mlynské luhy 17394/64 
+821 05 Bratislava
+www.liftrock.eu
+info@liftrock.eu
+www.liftrock.eu
+info@liftrock.eu
++420 488 055 515
+BranchOfficeLiberec
+OCForumLiberec 
+Soukennénáměstí 669/2a 
+460 01 Liberec 1
+BranchOfficeBrno
+Cyrilská 508/7
+602 00 Brno –Trnitá
+Člen skupiny
+Kontakty
+
+--- page 130 ---
+Zdroje
+[1] BOIKO, Artem. Data Driven Construction. 2. Karlsruhe, 2025. ISBN 978-3-9827303-0-1.
+[2] Scan to BIM. Online. Dostupné z: https://alterpex.com/blog/what-is-scan-to-bim. [cit. 2026-01-21].
+[3] Maria-Cristina Florian. "BIG Reveals Updated Design for Vltava Philharmonic Hall in Prague" 29 Jan 2024.
+ArchDaily. Accessed 21 Jan 2026. https://www.archdaily.com/1012706/big-reveals-updated-design-for-vltava-
+philharmonic-hall-in-prague ISSN 0719-8884
+[4] FORMLABS. Guide to 3D Printing Architectural Models. Online. Dostupné z: https://formlabs.com/blog/3d-
+printing-architectural-models/?srsltid=AfmBOooF_wecT4Lq97hsTmjMM6xmX4_I3ayli5lraGHohq1dWf7ADhsn. [cit.
+2026-01-21].
+[5] YAMAN, Muammer. APPLICATION OF ACOUSTIC ANALYSIS WITH BIM AND PREDICTION OF REVERBERATION
+TIME. The Silesian University of Technology, 2025.
+[6] SOLIBRI INC., A NEMETSCHEK COMPANY. What’s new in Solibri Office – December 2025. Online. 2025.
+Dostupné z: https://www.solibri.com/articles/release-highlights-release-25-12-0. [cit. 2026-01-22].
+[7] AUTODESK, INC. Energy Analysis with Revit Insight and Green Building Studio. Online. Dostupné z:
+https://www.autodesk.com/autodesk-university/fr/article/Energy-Analysis-Revit-Insight-and-Green-Building-Studio.
+[cit. 2026-01-22].
+[8] AUTODESK, INC. Measure light accurately for an optimized building design Autodesk Support. Online. Dostupné
+z: https://www.autodesk.com/support/technical/article/caas/tsarticles/ts/VGL6FKmGzI5sLuiEYGc7P.html. [cit.
+2026-01-22].
+[9] AUGUSTÍN, Samuel. Office centrum Brno. Diplomová práce. Milan OSTRÝ (vedoucí práce). Brno: Vysoké učení
+technické v Brně, Fakulta stavební, 2025.
+[10] AUGUSTÍN, Samuel. Katalog cílů metody BIM: Pro zavedení metody BIM do organizace a pro účely užití BIM
+během výstavbových projektů: Metodika v rámci aktualizované Koncepce BIM pro naplnění cíle SC5. 2. Česká
+agentura pro standardizaci, 2025. Dostupné také z: https://koncepcebim.gov.cz/dokumenty/5-6-aktualizace-
+souboru-stavajicich-metodik-5-6-1/.
+
+--- page 131 ---
+Zdroje
+[11] AUGUSTÍN, Samuel. Společné datové prostředí zavedení a využívání v organizaci veřejného zadavatele:
+Metodika v rámci aktualizované Koncepce BIM pro naplnění cíle SC5. 2. Česká agentura pro standardizaci, 2025.
+Dostupné také z: https://koncepcebim.gov.cz/dokumenty/5-3-metodika-pro-zavedeni-cde-s-vazbou-na-informacni-
+systemy-verejne-spravy/.
+[12] AUTODESK, INC. About Design Options. Online. Dostupné z:
+https://help.autodesk.com/view/RVT/2025/ENU/?guid=GUID-B763062E-D1A6-40A6-B387-B08CAF87D8B1. [cit.
+2026-01-22].
+[13] UNIVERZITNÍ CENTRUM ENERGETICKY EFEKTIVNÍCH BUDOV, ČESKÉ VYSOKÉ UČENÍ TECHNICKÉ V PRAZE.
+Metodika pro výpočet potenciálu globálního oteplování budov v kontextu ČR: Část 1: Harmonizovaná metodika pro
+výpočet potenciálu globálního oteplování budov v kontextu ČR. 2023.
+[14] PEFIPRESA. Fire Simulations with FDS Field Model. Online. 2025. Dostupné z:
+https://www.pefipresa.com/en/blog-fp/fire-simulations-with-fds-field-model/. [cit. 2026-01-22].
+[15] PyroBIM = komplexní řešení pro modelování DiMS PBŘ. Online. Dostupné z: https://pyrobim.com/pyrobim-revit-
+addin/. [cit. 2026-01-22].
+[16] Creating successful BIM Execution Plan. Part 2: BIM Uses. Online. BIM corner. Dostupné z:
+https://bimcorner.com/creating-successful-bep-part-2-bim-uses/. [cit. 2026-01-23].
+[17] AUTODESK, INC. About Assets. Online. Dostupné z:
+https://help.autodesk.com/view/BUILD/ENU/?guid=About_Assets. [cit. 2026-01-23].
+[18] BIM dimensions. Online. Dostupné z: https://buildext.com/en/bim-dimensions/. [cit. 2026-03-02].
+[19] BuildingSMART International Brand Identity. Online. Dostupné z: https://www.buildingsmart.org/brand-
+identity/#. [cit. 2026-03-04].
+[20] Clarifying the “openBIM Workflow”: A Practical Breakdown. Online. Dostupné z:
+https://www.buildingsmart.org/clarifying-the-openbim-workflow/. [cit. 2026-03-04].
+
+--- page 132 ---
+Zdroje
+[21] Industry Foundation Classes (IFC). Online. Dostupné z: https://technical.buildingsmart.org/standards/ifc/. [cit.
+2026-03-04].
+[22] BIMFORUM. Level of Development specification. Online. 2025. Dostupné z: https://bimforum.org/resource/lod-
+level-of-development-lod-specification/. [cit. 2026-03-04].
+[23] NBS. Unified construction classification. Online. Dostupné z: https://uniclass.thenbs.com/. [cit. 2026-03-04].
+[24] ČESKÁ AGENTURA PRO STANDARDIZACI. Mezinárodní klasifikační systém CCI. Online. Dostupné z:
+https://koncepcebim.gov.cz/bim/co-je-co-v-bim/cci/. [cit. 2026-03-04].
+[25] WERNEROVÁ, Eva a KUDA, František. Technicko-ekonomická správa majetku (PS 10.5). Online. 2020. Dostupné
+z: https://profesis.ckait.cz/dokumenty-ckait/ps-10-5/. [cit. 2026-03-05].
+[26] Walasek, Dariusz & Barszcz, Arkadiusz. (2017). Analysis of the Adoption Rate of Building Information Modeling
+[BIM] and its Return on Investment [ROI]. Procedia Engineering. 172. 1227-1234. 10.1016/j.proeng.2017.02.144.
+[27] Pinti, Lidia & Bonelli, Serena. (2022). A Methodological Framework to Optimize Data Management Costs and
+the Hand-Over Phase in Cultural Heritage Projects. Buildings. 12. 1360. 10.3390/buildings12091360.
+[28] BUILDINGSMART INTERNATIONAL, LTD. Take BIM Processes to the next level with Digital Twins. Online.
+Dostupné z: https://www.buildingsmart.org/take-bim-processes-to-the-next-level-with-digital-twins/. [cit. 2026-03-
+05].

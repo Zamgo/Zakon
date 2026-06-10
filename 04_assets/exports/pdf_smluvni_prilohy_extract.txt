@@ -1,0 +1,823 @@
+--- page 1 ---
+PŘEDNÁŠEJÍCÍ 
+Ing. et Ing. Samuel Augustín
+DATUM 
+27.05.2026
+Návaznost na smluvní přílohy pro 
+správu informací
+Kurz základů BIM pro veřejné zadavatele
+
+--- page 2 ---
+1.Základy správy informací o stavbě včetně BIM – všeobecný přehled a role
+veřejného zadavatele
+2.Teoretické principy společného datového prostředí (CDE)
+3.Praktické užití nástrojů CDE ve fázi projektu
+4.Praktické užití nástrojů CDE ve fázi provozu (CAFM)
+5.Smluvní management – základy FIDIC a veřejné zakázky ve vztahu k BIM
+6.Zákon o správě informací o stavbě a vystaveném prostředí – dopady na veřejné
+zadavatele
+7.Návaznost na smluvní přílohy pro správu informací (BIM-protokol, EIR, datové
+standardy)
+Kurz základů BIM pro veřejné zadavatele
+
+--- page 3 ---
+A. Přehled klíčových dokumentů
+B. Formulace účelů užití informací zadavatele
+C. Implementace BIM & CDE do organizace
+Návaznostna smluvnípřílohypro správuinformací
+
+--- page 4 ---
+Přehled klíčových dokumentů
+Chaos v zkratkách: OIR, AIR, PIR, EIR, Pre-BEP, BEP, DSS
+
+--- page 5 ---
+Požadavky na informace
+Správa informací (management informací) spočívá v zajištění toho, aby byly
+správné informace doručeny na správné místo ve správný čas pro konkrétní
+účel.
+Požadavky na informace přesně specifikují, jaké informace někdo potřebuje,
+aby po jejich obdržení mohl daný účel úspěšně naplnit.
+Při spolupráci to znamená, že bychom vždy měli vytvářet informace s
+ohledem na jejich budoucí použití.
+Dle ČSN EN ISO 19650-1 3.3.2
+Požadavek na informace je specifikace, jaké informace, kdy,
+jak a pro koho je nutno vytvořit.
+
+--- page 6 ---
+Různé pohledy na správu informací o stavbě
+Požadavky na informace jsou nejdůležitějším konceptem správy informací o
+stavbě, protože definují vstupy pro celý ekosystém správy informací.
+
+
+--- page 7 ---
+Tok informačních výstupů
+Poskytovatel informací – jednotlivec / tým / organizace, která informace
+generuje a/nebo vytváří,
+Příjemce informací (zadavatel požadavků) – jednotlivec / tým / organizace,
+který informace obdrží (pro vlastní potřebu nebo jménem jiných).
+
+
+--- page 8 ---
+Tok informačních požadavků
+Výchozí bod je, že příjemce informací (zadavatel požadavků) specifikuje své
+požadavky.
+Aby tak mohl učinit, musí nejprve porozumět účelům, pro které informace
+potřebuje.
+Následně je možné požadované informace definovat a sdělit poskytovateli
+informací, aby ten pochopil rozsah informací, které má vytvořit.
+
+
+--- page 9 ---
+„Šablona“ informačních požadavků
+Požadavky na informace lze přirovnat k šabloně obsahující mnoho otvorů 
+různého tvaru a velikosti, které je třeba správně „vyplnit“. 
+Poskytovatelé informací následně předávají informační výstupy příjemci 
+informací (zadavateli požadavků) a tím jednotlivé otvory vyplňují.
+Informace, které jsou správně 
+vytvořeny a dodány, pasují do šablony.
+Některé hodnoty jsou 
+předvoleny v rámci požadavků.
+Detailní šablona informačních 
+požadavků.
+Specifické útvary, jako 
+požadavky, které je možné 
+naplnit jenom specifickým 
+informačním výstupem.
+
+--- page 10 ---
+Proč jsou požadavky na informace potřeba?
+Sektor vystavěného prostředí je jedním z nejméně produktivních a nejméně
+předvídatelných průmyslových sektorů globální ekonomiky.
+• Projekty v oblasti realizace a/nebo provozu jsou jen zřídka plánovány komplexně a
+holisticky, vznikají informace obvykle ad hoc a reaktivně.
+• Neřízené a necílené používání technologií může situaci zhoršit – generovat více
+informací, než je možné zvládnout, nebo naopak zakrývat skutečnost, že neexistuje
+žádný plán.
+• Bez pochopení toho, jaké informace jsou potřeba, je velmi obtížné a neefektivní
+plánovat, jak budou tyto informace dodávány, v jakých termínech a s jakými zdroji.
+
+--- page 11 ---
+Proč jsou požadavky na informace potřeba?
+Jakmile jsou požadavky na informace definovány, ovlivňují:
+• proces výběrového řízení a uzavírání smluv,
+• plánování dodávky informací,
+• tvorbu a dodávku informací,
+• proces schvalování a akceptace porovnáním výstupů s požadavky,
+• vhodné využití informací.
+Špatné požadavky na informace (vstup) = špatně dodané informace (výstup)
+
+
+--- page 12 ---
+Cyklus požadavků na informace
+Požadavky na informace by měly být rozvíjeny v určitém pořadí tak, aby se
+postupně zpřesňovaly, a to tak, aby:
+• vyprávěly konzistentní „příběh“,
+• plnily svůj účel v kontextu projektu,
+• plnily svůj účel v kontextu organizace příjemce informací (zadavatele požadavků).
+Nečekané (neplánované) požadavky na informace ze strany příjemce
+informací (zadavatele požadavků) mají negativní dopad na práci
+poskytovatele informací.
+Bezmyšlenkovité kopírování příkladů z norem a metodik, bez explicitního
+stanovení toho, co je konkrétně potřeba je špatná a neefektivní cesta.
+
+--- page 13 ---
+Riziko v oblasti informací
+Efektivní práce i technologie vyžadují přesné a strukturované informace.
+Nepřesné nebo vágní požadavky na informace nutí poskytovatele k
+domněnkám → zvýšené riziko chyb.
+Nesprávně definované požadavky vedou k plýtvání časem, náklady a úsilím
+(např. tvorba nepotřebných výkresů).
+Požadavky musí být stanoveny co nejdříve – podporují zadávání zakázek v
+celém životním cyklu aktiva.
+Přesné požadavky pomáhají řízení rizik při výměně informací v prostředí
+mnoha aktérů a technologií.
+
+--- page 14 ---
+Informační balast
+ČSN EN ISO 19650 zdůrazňuje: negenerovat zbytečné informace.
+• Všechny strany (včetně zadavatele) mají definovat jen informace, které samy
+potřebují pro své činnosti.
+• Příjemci informací mají žádat jen to, co skutečně potřebují – nic „pro jistotu“.
+• Zbytečné požadavky = zbytečné iterace tvorby, správy, vydávání a kontroly informací
+→ vyšší náklady a časová zátěž.
+Požadavky na informace pro vlastní analýzy má detailně rozpracovat
+dodavatelský tým, který je bude skutečně používat.
+Zadavatel s portfoliem aktiv by měl mít konzistentní požadavky napříč
+aktivy, a zároveň je vždy přizpůsobit pro konkrétní projekt/zakázku.
+
+--- page 15 ---
+Specifikace informací a plán předávání
+
+
+--- page 16 ---
+Jak jsou požadavky definovány a komunikovány
+Účely informací (požadavky na vysoké úrovni)
+• Při definování požadavků na informace je nutné nejprve určit důvody, proč jsou
+informace potřeba, ještě předtím, než začneme řešit samotný obsah informací.
+Potřebné informace (detailní požadavky)
+1. Účel – potřeba, kterou má informace naplnit.
+Příklad: sdělení požární odolnosti prvků.
+2. Obsah, rozdělený na:
+o Souhrnný obsah – celkové téma/typ informace.
+Např. požárně-bezpečnostní řešení nebo položková kalkulace nákladů.
+o Strukturovaný obsah – geometrické a alfanumerické informace v hierarchii objektů.
+Např. stěna s vlastností „požární odolnost“ nebo projektová vlastnost „nákladový limit“.
+3. Forma – způsob prezentace informace.
+Např. výkaz nebo výkres.
+4. Formát – způsob zápisu/kódování informace.
+Např. PDF nebo IFC.
+
+--- page 17 ---
+Definování a strukturování požadavků na informace
+Pokud existuje standardní průmyslový výstup (např. geodetické zaměření),
+stačí na něj odkázat; detaily se specifikují jen tehdy, když je to nutné.
+Míra detailu závisí na kontextu – některé požadavky lze definovat jen
+souhrnně, jiné musí obsahovat i formu, obsah a formát.
+Požadavky na informace musí být strukturované a konzistentní, aby
+umožnily srozumitelné zadávání a automatizované kontroly.
+Doporučuje se vytvořit hlavní soubor požadavků, který se následně filtruje
+podle účelu užití a konkrétní smluvní role.
+Cílem je zabránit duplicitám a mezerám v dodávkách informací a zajistit
+jednoznačné porozumění všem stranám.
+
+--- page 18 ---
+Definování a strukturování požadavků na informace
+
+
+--- page 19 ---
+Kdo má požadavky na informace?
+Požadavky na informace vznikají na všech úrovních projektu – nejen od
+zadavatele, ale i od vedoucí pověřené a jednotlivých pověřených stran.
+Pověřená strana přijímá požadavky od zadavatele i vedoucí pověřené strany.
+Požadavky mohou vznikat i opačným směrem nebo mezi jednotlivými
+týmy/dodavateli.
+V praxi má každá projektová strana své vlastní požadavky vyplývající z její
+role a odpovědností.
+Zadavatel potřebuje informace během projektu i po jeho dokončení – pro
+rozhodování, regulaci, správu nebo převod majetku.
+
+--- page 20 ---
+Vazby mezi úrovněmi požadavků
+
+
+--- page 21 ---
+Organizační požadavky na informace (OIR)
+OIR vznikají aplikací principů ČSN EN ISO 19650 v rámci řízení organizace.
+Stanovuje je zadavatel.
+Představují výchozí bod pro veškeré aktivity správy informací.
+OIR definují vysokoúrovňové informační potřeby organizace napříč
+portfoliem aktiv a všemi odděleními.
+Zaměřují se především na potřeby informací v užívání a provozu aktiv.
+OIR podporují strategické rozhodování organizace. Zajišťují, že správné
+informace se vrací do klíčových procesů organizace.
+Pomáhají zadávající straně řídit podnik informovaným způsobem. Bez OIR
+nemůže vzniknout kvalitní AIR ani PIR.
+
+--- page 22 ---
+Co OIR obsahují: Vysokoúrovňové činnosti
+Organizace musí nejprve identifikovat klíčové činnosti, které vyžadují
+informace, například:
+• bezpečnost a ochrana zdraví
+• environmentální management
+• investiční plánování a životní cyklus nákladů
+• řízení rizik
+• údržba a opravy
+• provoz aktiv
+• využití prostor
+• úpravy a změny aktiv
+Tyto činnosti lze seskupit do strategických, taktických a operativních úrovní.
+
+--- page 23 ---
+Identifikace účelů, pro které jsou informace potřeba
+Organizace musí definovat proč informace potřebuje. Typické účely zahrnují:
+• plnění cílů a očekávaných výsledků
+• potřeby stakeholderů (zaměstnanci, uživatelé, akcionáři)
+• regulační požadavky (kontroly, audity)
+• interní politiky organizace (např. kvalita)
+• procesní a provozní úkoly (reporting, zadávání údržby, analýza prostor)
+
+--- page 24 ---
+Jak OIR strukturovat?
+Vytvořit matici činnost × informační potřeba, kde pro každou oblast vznikne
+konkrétní požadavek.
+Požadavky z jednotlivých oddělení racionalizovat a sjednotit napříč
+organizací.
+Zajistit provázanost napříč portfoliem aktiv a minimalizovat duplicity a
+mezery.
+OIR určují, jaké informace organizace potřebuje pro provoz, správu i budoucí
+rozhodování.
+AIR a PIR následně rozpracovávají tyto potřeby na úrovni aktiv a projektů.
+
+--- page 25 ---
+Příklady OIR
+1. Údržba a opravy
+• Eliminace nevyřízené reaktivní údržby díky lepší správě a menší závislosti na
+výrobcích zařízení.
+• Minimalizace ztrát provozu způsobených selháním zařízení či aktiv (např. potřeba
+rychlých nouzových oprav).
+2. Kapitálové investice a provoz aktiv
+• Přesné finanční prognózy: začlenění skutečných nákladů a celoročních predikcí do
+účetních výkazů.
+• Potvrzení o obnově pojištění budov a jejich vybavení.
+3. Environmentální management
+• Snížení spotřeby energie o 50 % do roku 2030 (oproti roku 2015).
+• Prokázání snížené hodnoty vázaného uhlíku na m³ u všech nových projektů.
+• Doložení udržitelného získávání materiálů u všech nových projektů.
+
+--- page 26 ---
+Vazby mezi úrovněmi požadavků
+
+
+--- page 27 ---
+Provozní požadavky na informace (AIR)
+Proces tvorby OIR vytvoří soubor vysokoúrovňových požadavků napříč
+organizací. Ty lze následně rozpracovat na úroveň jednotlivých aktiv ve
+formě AIR.
+Definují informace, které vlastník/provozovatel potřebuje pro správu aktiv.
+Jsou nezbytné před zadáním projektu.
+Tvoří je zadávající strana, obvykle tým FM nebo správy majetku.
+
+--- page 28 ---
+Co AIR obsahují?
+AIR pokrývají informace související s:
+• podnikovými politikami (relevantní OIR),
+• stavem, využitím a výkonností aktiv,
+• energií, spotřebami a provozními náklady,
+• dalšími potřebami (uživatelé, návštěvníci).
+AIR následně umožňují přesně definovat EIR pro projektové týmy.
+
+--- page 29 ---
+Příklady AIR
+Údržba a opravy
+• Nová aktiva řízena proaktivně pomocí CAFM.
+• Údržbové smlouvy nezávislé na výrobcích zařízení.
+• Každé nové aktivum má mít plán údržby pro celou životnost.
+• Informace musí umožnit rychlé nouzové opravy selhávajících aktiv.
+Řízení životního prostředí
+• Nová aktiva musí dosáhnout při zpracovávání PENB třídu „A“.
+• Informace potřebné k reportům ESG.
+Provoz aktiv / pojištění
+• Informace umožňující přezkoumání pojištění budov a jejich obsahu.
+Zdraví a bezpečnost (BOZP) Aktiva (i pro už vystavěná aktiva):
+• Vyžadována aktuální informace o azbestu.
+• Přehled poskytovatelů služeb a jejich vazby na bezpečnostně kritické systémy.
+• AIM obsahuje všechny informace ze Souboru BOZP pro další stavební práce.
+• Informace pro bezpečné čištění, údržbu a výměnu vysokého prosklení (vč. zohlednění
+výsledků studií rizik).
+
+--- page 30 ---
+Vazby mezi úrovněmi požadavků
+
+
+--- page 31 ---
+Projektové požadavky na informace (PIR)
+PIR identifikují jaké informace budou potřeba v klíčových rozhodovacích
+bodech projektu.
+Po stanovení PIR se požadované informace zpřesňují v EIR – PIR jsou
+„mostem“ mezi cíli organizace a konkrétními daty.
+PIR vycházejí z účelů, pro které pověřující strana informace požaduje.
+Fungují jako filtr mezi OIR a EIR – aby projektový tým vytvářel přesně ta data,
+která jsou potřeba pro rozhodování.
+
+--- page 32 ---
+Co PIR obsahují?
+PIR jsou odvozeny od účelů pověřující strany a mohou zahrnovat např.:
+• relevantní OIR, jako jsou firemní ukazatele výkonnosti (KPI),
+• Obchodní účely projektu– finanční informace pro posouzení hodnoty za peníze a
+finanční dostupnosti,
+• strategické zadání a postup – například harmonogram pro stanovení data otevření
+daného objektu,
+• požadavky zainteresovaných stran projektu (např. místních obyvatel),
+• úkoly pověřující strany, například podání žádostí nebo schválení investičních kroků.
+
+--- page 33 ---
+Příklady PIR
+Financování a obchodní informace
+• Informace o ploše / odhadované obsazenosti
+Optimalizace nákladů
+• Odhad ročních provozních nákladů na m² v milnících projektu během návrhu s cílem
+nepřekročit stanovený limit.
+Legislativní povinnosti
+• Informace o umístění a ploše pozemku pro žádost o zápis do katastru nemovitostí.
+BOZP
+• Soubor BOZP má být připravován, kontrolován a aktualizován po celou dobu projektu
+v souladu s jeho charakteristikami.
+
+--- page 34 ---
+Vazby mezi úrovněmi požadavků
+
+
+--- page 35 ---
+Požadavky na výměnu informací (EIR)
+Specifikují informace, které musí být dodány hlavní pověřenou stranou nebo 
+pověřenou stranou při každé výměně informací.
+EIR jsou definovány v takové úrovni detailu, aby mohly být začleněny přímo 
+do smlouvy mezi:
+• pověřující stranou a vedoucí pověřenou stranou nebo
+• hlavní pověřenou stranou a pověřenou stranou.
+Výměna informací je akt naplnění požadavku na informace nebo jeho části
+
+--- page 36 ---
+Vztah EIR k OIR, AIR a PIR
+EIR vznikají z OIR, AIR, EIR a rozpracovávají jejich požadavky na informace do 
+konkrétní, specifické a proveditelné podoby.
+EIR jsou součástí procesu pověření, v rámci zadání, a představují informační
+část požadavků na dodavatele.
+Informace je třeba chápat stejně jako fyzické aktivum: je nutné ji specifikovat
+a řídit.
+EIR musí být definovány logicky, strukturovaně a s úplností tak, aby mohly být
+použity jako přesná specifikace požadovaných informací.
+
+--- page 37 ---
+K čemu EIR slouží
+Pro pověřující stranu:
+• výběr vedoucích pověřených stran (generálního zhotovitele např.), které nejlépe
+prokáží schopnost splnit požadavky,
+• Přesná specifikace informací požadovaných při každé výměně,
+• Vyjasnění požadavků na technologickou kompatibilitu v rámci projektového týmu,
+• Podpora kontrol dodaných informací vůči požadavkům.
+Pro hlavní pověřenou stranu:
+• Výběr pověřených stran schopných splnit informační požadavky,
+• Přesná specifikace informací, které musí pověřené strany dodat,
+• Vyjasnění požadavků na technologickou kompatibilitu v rámci projektového týmu,
+• Podpora kontrol souladu dodaných informací s požadavky pověřující i vedoucí
+pověřené strany.
+
+--- page 38 ---
+Co musí EIR obsahovat, kdy se definují a kdo je vytváří
+EIR jsou nezbytné bez ohledu na formu dodávky informací a musí vždy
+přesně určit:
+• co má být dodáno,
+• v jaké formě,
+• v jakém formátu,
+• a za jakým účelem,
+• a to bez ohledu na to, o jaký typ informací se jedná (DiMS, tabulky, text, …)
+Kdy se EIR definují
+• Pověřující strana: před výběrem projektantů, specialistů a zhotovitelů.
+• Hlavní pověřená strana: před výběrem subdodavatelů a specialistů.
+• Organizace s mnoha aktivy by měly EIR sjednotit do konzistentní a efektivní struktury.
+Kdo EIR vytváří
+• Pověřující strana (vlastník aktiva, jeho zástupce) – v ČR nejčastější možnost.
+• Vedoucí pověřená strana (projektant, hlavní zhotovitel – dle fáze projektu).
+
+--- page 39 ---
+Příklady EIR
+Šablona požadavků na výměnu informací od České agentury pro 
+standardizaci 
+• Příloha EIR: Datový standard stavby
+
+--- page 40 ---
+Datový standard stavby
+Datový standard stavby je součástí požadavků na výměnu informací
+Dle zákona 330/2025 Sb. § 8 odst. 1
+Digitální model stavby (DiMS) se pořizuje elektronicky v otevřeném strojově
+čitelném formátu v jednotném datovém standardu stavby.
+Datový standard stavby zveřejňuje Úřad pro technickou normalizaci,
+metrologii a státní zkušebnictví na internetových stránkách.
+Požadavky na obsah a tvorbu datového standardu stavby stanoví prováděcí
+právní předpis.
+
+--- page 41 ---
+Úroveň informačních potřeb
+Úroveň informačních potřeb je rámec, který určuje rozsah a granularitu
+informací, které mají být předávány.
+Úroveň informačních potřeb může být naplněna kombinací:
+• Geometrických informací
+• Alfanumerických informací
+• Dokumentace
+Úroveň informačních potřeb určuje množství geometrických informací,
+alfanumerických informací a/nebo dokumentace potřebných k naplnění
+konkrétního účelu v definovaném milníku pro předání informací nebo k
+dohodnutému datu.
+Granularita informací označuje míru detailu, v jakém jsou informace definovány, strukturovány a
+poskytovány. Vyšší granularita znamená podrobnější a přesnější informace, nižší granularita
+představuje souhrnnější, méně detailní úroveň.
+
+--- page 42 ---
+Přehled smluvních dokumentů a standardů
+
+--- page 43 ---
+BIM-protokol
+BIM protokol je smluvní dokument, který stanovuje pravidla pro správu, 
+tvorbu, výměnu a odpovědnosti za informace v rámci projektu využívajícího 
+metody BIM.
+Slouží jako právně závazná příloha smlouvy a definuje zejména:
+• role a odpovědnosti všech zapojených stran v oblasti správy informací,
+• požadované standardy, formáty a úrovně detailu informací,
+• pravidla pro práci ve společném datovém prostředí (CDE),
+• procesy kontroly, schvalování a předávání informací,
+• ochranu dat, autorská práva a odpovědnost za digitální obsah.
+BIM protokol zajišťuje, že všechny strany pracují se stejnými procesy, 
+očekáváními a povinnostmi, což minimalizuje rizika a podporuje konzistentní 
+a ověřitelné digitální dodávky.
+Příklad: Šablona BIM-protokolu od České agentury pro standardizaci
+
+--- page 44 ---
+Zařazení BIM-protokolu a jeho příloh v rámci smlouvy FIDIC
+Součástí Smlouvy jsou následující dokumenty, které musí být vykládány v
+následujícím pořadí závaznosti:
+a) tento Formulář smlouvy;
+b) Vzorová smlouva o poskytnutí služeb mezi objednatelem a konzultantem (FIDIC, 5.
+vydání, 2017):
+I. Zvláštní podmínky:
+Část A: Odkazy z Pod-článků Obecných podmínek;
+Část B: Dodatečná ustanovení;
+II. Obecné podmínky;
+c) Příloha A — BIM protokol;
+Příloha A.1 — Požadavky na výměnu informací (EIR)
+Příloha A.1.a — Datový standard stavby
+Příloha A.2 — Předběžný plán realizace BIM (Pre-BEP)
+d) Příloha 1 [Rozsah služeb], Příloha 2 [Personál, vybavení, zařízení a služby třetích osob
+poskytované objednatelem], Příloha 3 [Odměna a platba], Příloha 4 [Harmonogram];
+e) Dopis o přijetí nabídky (existuje-li);
+f) Dopis nabídky.
+
+--- page 45 ---
+Předběžný plán realizace BIM (Pre-BEP)
+Předběžný BEP (pre-BEP) je odpověď potenciální vedoucí pověřené strany na
+zadávací podmínky.
+Ukazuje, jak bude dodavatel řídit, vytvářet a předávat informace v souladu s
+požadavky pověřující strany (EIR).
+Slouží jako základ pro posouzení způsobilosti týmu, procesů a technického
+řešení ještě před podpisem smlouvy.
+Obsahem se věnuje oblastem:
+• Tým a organizace
+• Porozumění požadavkům
+• Přístup k CDE
+• Spolupráce a koordinace
+• Tvorba informací
+• Mobilizace týmu
+• Rizika a mitigace
+
+--- page 46 ---
+Plán realizace BIM (BEP)
+BEP = Plán realizace BIM vyplněný vedoucí pověřenou stranou podle BIM-
+protokolu a Pre-BEP.
+Cílem je popsat dohodnuté postupy, pravidla a standardy pro práci s
+informacemi a tvorbu Informačního modelu stavby (IMS) na konkrétním
+projektu
+Je to pracovní dokument – průběžně se aktualizuje formou revizí, každá
+revize musí být schválena Pověřující stranou.
+Propojuje BIM-protokol, EIR, Pre-BEP a další přílohy do jednoho praktického
+návodu „jak budeme na projektu BIM a CDE reálně dělat“.
+Příklad: Šablona plánu realizace BIM od České agentury pro standardizaci
+
+--- page 47 ---
+Hlavní plán předávání informací (MIDP)
+Je to centrální plán, který říká kdo, co, kdy a v jakém formátu má odevzdat –
+pro všechny informační kontejnery v projektu.
+Vzniká sloučením dílčích plánů TIDP od jednotlivých úkolových týmů –
+vedoucí pověřená strana je sjednotí do jednoho MIDP.
+Hlavní nástroj pro plánování dodání informačních kontejnerů a navázání na
+projektové milníky a smlouvu.
+Seznam dílčích částí IMS – kdo za ně odpovídá, v jakém nástroji/modelu
+vznikají a jak se federují.
+Přehled všech informačních výstupů – dokumenty, modely, výkazy, reporty…
+s termíny předání a návazností na milníky projektu.
+
+--- page 48 ---
+Standard společného datového prostředí
+Definuje organizační standard společného datového prostředí Pověřující
+strany.
+Slouží jako šablona pro nastavení CDE na konkrétních projektech –
+adresářová struktura, role, workflow, oprávnění.
+Jeho součásti jako adresářová struktura, role, WF se vyplňují pro projekt a
+stávají se součástí BEP.
+Tento standard může obsahovat:
+• Adresářovou strukturu,
+• Konvenci pojmenování informačních kontejnerů,
+• Role a práva v rámci CDE – napojení na BIM-protokol (pověřující, vedoucí pověřená,
+pověřené strany),
+• RACI matice odpovědností,
+• Pracovní postupy (workflow),
+• Volitelná metadata.
+
+--- page 49 ---
+Vazby mezi dokumenty
+Požadavky od 
+Objednatele 
+včetně DSS 
+Smluvní ukotvení pravidel a odpovědností
+Odpověď na požadavky před uzavřením smlouvy
+Další dokumenty a standardy 
+poskytnuté objednatelem –
+flexibilně měnitelné bez zásahu 
+do smlouvy – Např. standard 
+nástroje CDE.
+Konkrétní plán zpracování požadavků. Vychází ze 
+smluvně ukotveného Pre-BEP. Doplněno o flexibilní 
+pracovní část na základě průběžného vývoje projektu.
+
+--- page 50 ---
+Správa informací o stavbě v průběhu veřejné zakázky
+
+
+--- page 51 ---
+Implementace BIM & CDE do organizace
+
+--- page 52 ---
+Stanovení cílů implementace
+Hlavní cíl: zavést metodu BIM v celé organizaci odpovídající její potřebám.
+Cíl je nutné rozpracovat do dílčích kroků, které povedou k postupnému
+dosažení cílového stavu.
+Možné cíle ovlivňují zejména:
+• druh a rozsah spravovaného majetku,
+• výchozí připravenost organizace a schopnost adaptace,
+• míra pochopení přínosů BIM,
+• rozsah a ambice účelů užití,
+• stav agend správy majetku a využívání dat z BIM.
+Vedení musí podle těchto faktorů stanovit priority, časový horizont a zdroje
+(krátko/středně/dlouhodobé cíle).
+Každý cíl má mít jasnou definici, vlastníka, termín, plán kroků a identifikovaná
+rizika (v harmonogramu).
+
+--- page 53 ---
+Cíle (A) ke splnění legislativní povinnosti pro povinné osoby
+Základní cíle týkající se požadavků dle zákona, které se vztahují na povinné
+osoby v souvislosti se správou informací o stavbě:
+• Dle § 1 Zákona:
+o Cílem zákona je tvořit informační základnu pro účelné nakládaní se stavbou a nakládání s
+vystavěným prostředím pomocí jednotných standardů a postupů, které umožní spravovat
+informace o těchto aktivech v každé fázi životního cyklu.
+• Dle § 4 odst. 2) Zákona
+o Povinná osoba pořizuje a udržuje informační model stavby ve společném datovém prostředí,
+pokud tento zákon dále nestanoví jinak.
+• Dle § 4 odst. 3) Zákona
+o Povinná osoba udržuje informační model stavby tak, aby obsahoval aktuální informace alespoň
+o stavebně-technickém a požárně-bezpečnostním řešení stavby a aktuální informace vyplývající
+z požadavků kladených na stavbu, její užívání nebo údržbu podle jiného právního předpisu.
+
+--- page 54 ---
+Cíl A1: Pořizování a udržování informačního modelu stavby ve 
+společném datovém prostředí
+Tradiční přístup:
+• Informace o stavbě vznikají roztříštěně – e-maily, síťové složky, lokální DMS
+• „CDE“ je často jen dočasné úložiště pro přípravu a realizaci, bez návaznosti na provoz
+• Provoz běží v neprovázaných pasportech (PDF/Excel) nebo CAFM bez jednotných ID,
+standardů, workflow a auditní stopy
+• Předání do provozu = jednorázový balík dat nerovnoměrné kvality
+• Změny z provozu se nevrací do projektové dokumentace → duplicity, neaktuální
+pasporty, ztráta návaznosti informací v celém životním cyklu stavby
+
+--- page 55 ---
+Cíl A1: Pořizování a udržování informačního modelu stavby ve 
+společném datovém prostředí
+Očekávané přínosy:
+• Soulad s legislativou
+• Jednotný zdroj pravdy informací
+• Lepší rozhodování a řízení rizik
+• Interoperabilita a opakované využití dat
+• Vyšší transparentnost a auditovatelnost
+• Lepší provozní správa majetku
+
+--- page 56 ---
+Cíl A2: Pořizování digitálního modelu stavby (DiMS) v 
+jednotném datovém standardu stavby (DSS)
+Tradiční přístupy:
+• různé nástroje a rozdílné datové struktury
+• nejednotné pojmenování prvků a vlastností
+• chybějící jednotné identifikátory
+• neprovázanost na pasporty a provozní evidence
+• vlastnosti vedené v proprietárních „property setech“
+• nízká srovnatelnost mezi profesemi
+• duplicity a ztráta významu při exportech
+• obtížná integrace do návazných systémů
+
+--- page 57 ---
+Cíl A2: Pořizování digitálního modelu stavby (DiMS) v 
+jednotném datovém standardu stavby (DSS)
+Očekávané přínosy:
+• soulad s legislativou
+• interoperabilita a jednotný slovník
+• automatizace kontroly kvality
+• snížení duplicit a nákladů na převody
+• lepší rozhodování a analytika
+• proporční a nástrojově neutrální přístup
+
+--- page 58 ---
+Cíl A3: Pořizování vybraných sad informací (informačních 
+kontejnerů) pro účely dle zákona
+Tradiční přístupy:
+• pro tento cíl neexistuje tradiční přístup
+• digitální modely stavby nebyly legislativou vyžadovány
+• pořizování DiMS se řídilo klasickým stavebním řízením
+• IMS nebyl chápán jako ucelený systém správy informací
+
+--- page 59 ---
+Cíl A3: Pořizování vybraných sad informací (informačních 
+kontejnerů) pro účely dle zákona
+Očekáváné přínosy:
+• soulad s legislativou
+• jednotný, opakovatelný obsah
+• rychlejší schvalování a vyšší kvalita
+
+--- page 60 ---
+Konkrétní kroky k naplnění cílů
+
+
+--- page 61 ---
+Krok 1 – Nastavení koncepce a procesů správy informací
+Tradiční přístupy:
+• procesy popsány ve vnitřních předpisech
+• činnosti se provádějí podle zaběhlých postupů
+• omezené impulsy ke změně pracovních metod
+• procesy nelze snadno optimalizovat
+• závislost na stávajících informacích a manuálním toku dat
+
+--- page 62 ---
+Krok 1 – Nastavení koncepce a procesů správy informací
+Doporučená opatření:
+• popis a modelace procesů organizace
+• zaměření na procesy veřejných zakázek, přípravy, výstavby, správy a údržby
+• vytvoření koncepce správy informací včetně účelů užití
+• stanovení požadavků na informace (OIR, AIR, PIR, EIR)
+• návaznost na standardy a smluvní dokumenty (BIM-protokol, BEP, standard CDE)
+• příprava lidských zdrojů (role, odpovědnosti, školení, certifikace)
+• příprava IT infrastruktury (strategie, nástroje CDE, bezpečnost)
+• iterativní postup implementace
+• jmenování odpovědných osob
+• pilotní projekty a zpětná vazba
+
+--- page 63 ---
+Krok 1 – Nastavení koncepce a procesů správy informací
+Dílčích cíle:
+• identifikace klíčových osob, procesů, technologie
+• identifikace požadavků na informace dle účelů užití
+• nastavení change managementu
+• aplikace change managementu na všechny digitální projekty
+• sestavení analytického týmu pro BIM, jmenování odpovědné osoby
+• přizpůsobení stávajících standardů a dokumentace
+• vytvoření nových standardů a smluvních šablon
+• nastavení požadavků na technickou infrastrukturu
+• zaškolení osob
+
+--- page 64 ---
+Krok 2 – Příprava technické infrastruktury a zavedení 
+společného datového prostředí do organizace
+Tradiční přístupy:
+• správa informací roztříštěná do „ostrovních“ systémů
+• data předávána nestandardizovaně (složky, XLS, e-mail)
+• informace nejsou propojené
+• neaktuálnost informací pro různé uživatele
+• prodlevy, ztráty informací, duplicity
+• složité ověřování a schvalování
+• dokumenty a jejich verze existují odděleně
+• chybějící CDE zadavatele a zhotovitele
+• minimální automatizace kontrol a procesů
+
+--- page 65 ---
+Krok 2 – Příprava technické infrastruktury a zavedení 
+společného datového prostředí do organizace
+Doporučená opatření:
+• propojení digitalizace procesů napříč organizací
+• připravenost měnit pracovní postupy
+• přímá spolupráce interních i externích týmů
+• využití cloudových služeb s ohledem na infrastrukturu a bezpečnost
+• zajištění HW/SW i mobilních technologií (tablety, senzory, AR/VR…)
+• školení uživatelů
+• zavedení CDE jako řízeného souboru nástrojů a workflow
+• zajištění návazností na další systémy (GIS, ERP, ESD, IoT…)
+• používání otevřených API a standardizovaných datových formátů
+• tvorba integrační architektury a zásad bezpečnosti
+• CDE jako závazný kanál pro předávání a aktualizaci
+• řízení verzí a auditní stopa
+• automatizace notifikací a kontrol
+• zrychlení rozhodování a snížení rizik
+
+--- page 66 ---
+Krok 2 – Příprava technické infrastruktury a zavedení 
+společného datového prostředí do organizace
+Dílčí cíle:
+• nastavení koncepce ICT
+• pořízení projektového nástroje CDE
+• pořízení provozního nástroje CDE (např. CAFM)
+• nastavení pravidel a standardů práce v CDE
+• provázání nástrojů CDE a dalších systémů
+• proškolení odpovědných osob a nastavení IT podpory
+Příklad: Metodika SFDI pro výběr projektového nástroje CDE
+
+--- page 67 ---
+Krok 3: Implementace formou pilotních projektů
+Tradiční přístupy:
+• piloty se využívají pouze v IT systémech
+• neprovádí se piloty nad procesy, zadávací dokumentací či standardy
+• minimální porovnávání s jinými organizacemi
+• absence strukturovaného učení a sdílení lekcí
+
+--- page 68 ---
+Krok 3: Implementace formou pilotních projektů
+Doporučená opatření:
+• realizace pilotních projektů jako klíčová část implementace
+• ověření připravenosti organizace
+• ověření procesů, dokumentace, fungování CDE a IMS/DiMS
+• paralelní piloty v různých fázích životního cyklu stavby
+• využití best practice a lekcí z jiných organizací
+
+--- page 69 ---
+Krok 3: Implementace formou pilotních projektů
+Dílčí cíle:
+• vytvoření a aplikace ověřovacích scénářů pilotů
+• ověření zadávací dokumentace a smluv
+• ověření řídicí dokumentace, procesů a standardů
+• prověření HW/SW a infrastruktury
+• vyzkoušení projektového CDE pro dané účely užití
+• vyzkoušení provozního CDE pro dané účely užití
+• provázání CDE s ostatními systémy organizace
+• využití IMS/DiMS pro konkrétní účely užití
+• sestavení zpětné vazby
+• aktualizace standardů a procesů podle výsledků
+
+--- page 70 ---
+Cíle (B) pro účely užití BIM v rámci výstavbových projektů
+Cíle pro výstavbové projekty:
+• Identifikovat problémové oblasti ve výstavbových projektech a navrhnout, jak je BIM
+může zefektivnit.
+• Stanovit konkrétní cíle pro daný projekt (např. vyšší kvalita, nižší náklady, lepší
+kontrola zadavatele, menší chybovost, rychlejší řízení změn).
+• Vymezit účely užití BIM – k čemu se budou informace a modely skutečně používat v
+jednotlivých fázích projektu a provozu.
+• Převést cíle do zadávací dokumentace a smluv tak, aby z nich bylo jasné, co má
+projektový tým dodat (data, modely, výstupy).
+• Navázat cíle na požadavky na informace (co, v jaké struktuře a kdy má být dodáno) a
+na způsob spolupráce v CDE.
+• Omezit „zbytečné“ cíle – zaměřit se na ty, které mají reálný přínos pro daný projekt a
+organizaci (nejen „protože BIM“).
+• Využít cíle jako kompas pro řízení projektu – podle nich posuzovat návrhy, rizika,
+změny a úspěšnost projektu.
+
+--- page 71 ---
+Cíle (B) pro účely užití BIM v rámci výstavbových projektů
+
+
+--- page 72 ---
+DOTAZY
+
+--- page 73 ---
+info@controlis.cz
+Pro více informací nás 
+neváhejte kontaktovat
+ControlisSolutions, s.r.o. 
+Pujmanové1753/10a 
+140 00 Praha 4 –Nusle 
+info@controlis.cz
+controlis.cz
+BranchOfficeBratislava 
+Mlynské luhy 17394/64 
+821 05 Bratislava
+www.liftrock.eu
+info@liftrock.eu
+www.liftrock.eu
+info@liftrock.eu
++420 488 055 515
+BranchOfficeLiberec
+OCForumLiberec 
+Soukennénáměstí 669/2a 
+460 01 Liberec 1
+BranchOfficeBrno
+Cyrilská 508/7
+602 00 Brno –Trnitá
+Člen skupiny
+Kontakty
+
+--- page 74 ---
+Stavímenalidecha datech

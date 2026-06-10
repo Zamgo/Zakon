@@ -1,0 +1,848 @@
+--- page 1 ---
+PŘEDNÁŠEJÍCÍ 
+Ing. et Ing. Samuel Augustín
+DATUM 
+26.05.2026
+Teoretické principy 
+společného datového prostředí CDE
+Kurz základů BIM pro veřejné zadavatele
+
+--- page 2 ---
+1.Základy správy informací o stavbě včetně BIM – všeobecný přehled a role
+veřejného zadavatele
+2.Teoretické principy společného datového prostředí (CDE)
+3.Praktické užití nástrojů CDE ve fázi projektu
+4.Praktické užití nástrojů CDE ve fázi provozu (CAFM)
+5.Smluvní management – základy FIDIC a veřejné zakázky ve vztahu k BIM
+6.Zákon o správě informací o stavbě a vystaveném prostředí – dopady na veřejné
+zadavatele
+7.Návaznost na smluvní přílohy pro správu informací (BIM-protokol, EIR, datové
+standardy)
+Kurz základů BIM pro veřejné zadavatele
+
+--- page 3 ---
+A. Co je CDE a k čemu slouží
+B. CDE workflow (postup prací)
+C. CDE řešení (soubor nástrojů)
+D. Informační kontejnery a metadata
+E. Role a odpovědnosti v rámci CDE
+F. Správa informací o stavbě v rámci CDE
+Teoretické principy společného datového prostředí CDE
+
+--- page 4 ---
+Pojem společné datové prostředí (CDE)
+Pojem „Společné datové prostředí“ z anglického „Common Data
+Environment“ (CDE) je potřebné vnímat v kontextu.
+Mezinárodní norma ČSN EN ISO 19650 a Zákon 330/2025 Sb. vnímají tento
+pojem odlišně.
+Společné datové prostředí, jako zdroj informací, má za úlohu rychle, srozumitelně
+a zaručeně poskytnout platnou a aktuální informaci pro rozhodování v potřebný
+čas a na potřebném místě v čase celého životního cyklu stavby.
+
+--- page 5 ---
+Pojem společné datové prostředí dle Zákona 330/2025 Sb.
+Společné datové prostředí je soubor
+• nástrojů a
+• požadavků
+prostřednictvím kterých se
+• uchovává,
+• spravuje a
+• sdílí
+obsah informačního modelu stavby nebo jeho části.
+V tuzemsku se pojem CDE mylně usadil pouze jako synonymum 
+softwaru (jednoho nástroje). 
+
+--- page 6 ---
+Výměna informací účastníků v rámci CDE
+Dle § 4 odst. 4) Zákona
+Povinná osoba pořizuje a udržuje informační model stavby ve 
+společném datovém prostředí, pokud tento zákon dále nestanoví jinak. 
+
+--- page 7 ---
+Pojem společné datové prostředí (CDE) dle ČSN EN ISO 19650
+Společné datové prostředí (CDE) je dohodnutý zdroj informací pro jakýkoliv
+• projekt nebo
+• aktivum
+pro
+• uchovávání,
+• spravování a
+• šíření
+jednotlivých informačních kontejnerů prostřednictvím řízeného procesu.
+Poznámka 1 k heslu
+• Postup prací (workflow) pro CDE popisuje procesy, které se mají používat, a řešení
+pro CDE může poskytovat technologii k podpoře těchto procesů.
+
+--- page 8 ---
+Společné datové prostředí (CDE)
+Společné datové prostředí (CDE) je kombinace:
+• CDE pracovních postupů (řízených procesů / workflow)
+• CDE řešení (souboru integrovaných nástrojů).
+pro správu informačního modelu stavby.
+
+
+--- page 9 ---
+CDE postup prací (workflow)
+CDE postup prací (workflow) je možno vnímat jako logický řízený proces, 
+zabezpečující hlavně spolehlivost informací. 
+Jedná o sled činností principiálně nezávislých na technologickém řešení.
+
+
+--- page 10 ---
+CDE řešení (soubor nástrojů)
+CDE řešení (soubor nástrojů) je technologická podpora logickému procesu 
+CDE workflow – základní funkce nástrojů CDE. 
+CDE řešení se může skládat z jednoho nebo z kombinace nástrojů v podobě 
+jednotlivých SW. 
+CDE řešení může disponovat dalšími funkcemi:
+• automatizovat sběr potřebných informací (autor, datum pořízení, …), 
+• uchovávat aktuální informační kontejnery i jejich předešlé verze, 
+• držet přehled o stavu verzí a revizí, 
+• držet přehled odpovědností za schvalování informací.
+
+--- page 11 ---
+Pořizování informací v rámci celého životního cyklu stavby
+Dle ISO 19650-1 by se při managementu aktiv 
+(asset management) a realizaci projektů mají 
+být pro řízení informací používány CDE řešení 
+a CDE postup prací (workflow). 
+Zároveň se ale běžně vyskytují rozličné 
+požadavky na řízení informací v závislosti od 
+fáze životního cyklu stavby.
+Pro přehlednost a jasné rozlišování dále CDE 
+workflow označována jako Projektové CDE 
+workflow a Provozní CDE workflow. 
+
+
+--- page 12 ---
+Práce založená na informačních kontejnerech dle ISO 19650
+Podle principů stanovených v ISO 19650-1 je spolupráce při práci s
+informacemi založena na využívání strukturovaných dat prostřednictvím
+informačních kontejnerů.
+Základní zásady lze shrnout následovně:
+• Autorské právo a duševní vlastnictví
+• Používání autorizovaných informací
+• Stanovení požadavků na informace
+• Společné datové prostředí
+• Technologická kompatibilita (a interoperabilita)
+• Bezpečnost informací
+
+--- page 13 ---
+Práce založená na informačních kontejnerech
+Zákon 330/2025 Sb. a ČSN EN ISO 19650 na tento pojem nahlížejí 
+odlišně, a je proto nezbytné tento rozdíl zohlednit. 
+
+
+--- page 14 ---
+Principy členění a federace informačních kontejnerů 
+Strategie federace (nebo taky sdružování) a struktura členění
+informačních kontejnerů
+• nástroje pro plánování a organizaci informačního modelu stavby
+• definují způsob rozdělení a propojení informačních kontejnerů tak, aby
+jednotlivé úkolové týmy mohly vytvářet a spravovat informace v souladu s
+požadavky.
+
+--- page 15 ---
+Principy členění a federace informačních kontejnerů 
+Federace informačních kontejnerů odpovídá na otázku: 
+„Jak budou jednotlivé části IMS spojovány?“
+Dělení IMS například podle: 
+• smluvních vztahů, 
+• odborných oblastí, 
+• bezpečnostních klasifikací,
+• prostorového uspořádání.
+
+--- page 16 ---
+Principy členění a federace informačních kontejnerů 
+Členění informačních kontejnerů
+• strukturovaně předem definovaný, detailní způsob rozdělení informačního modelu na
+zvládnutelné jednotky.
+Pečlivě navržená struktura členění umožňuje:
+• efektivní a bezpečnou souběžnou práci více týmů v oddělených kontejnerech,
+• zamezení duplicitního vytváření informací,
+• jasné vymezení odpovědností v souladu s bezpečnostními požadavky,
+
+--- page 17 ---
+Příklad členění a federace informačních kontejnerů 
+
+
+--- page 18 ---
+Identifikace informačních kontejnerů
+Konvence pojmenování stanovuje jednotný formát identifikace (názvu)
+informačních kontejnerů.
+Konvence může určovat, jak se některé informace o obsahu daného
+kontejneru objeví přímo v názvu tohoto informačního kontejneru.
+Využití k ukládání, vyhledávání, sdílení i správě informací napříč celým
+projektem a všemi zapojenými organizacemi.
+Takovýto postup snižuje riziko ztráty základních informací o daném
+souboru při přenosu mezi různými nástroji:
+• Název souboru / informačního kontejneru podporují zpravidla všechny nástroje.
+
+--- page 19 ---
+Příklad identifikace informačních kontejnerů
+Následující konvence představuje příklad, jak lze pojmenování
+informačních kontejnerů nastavit.
+V praxi se může lišit podle konkrétního projektu a požadavků na
+informace.
+Pro Povinné osoby by měla být stěžejná konvence pojmenování uvedena
+ve Vyhlášce (po oficiálním schválení).
+Projekt Stupeň PD Část díla Profese Typ soub. Č. soub. Popis 
+PPPP XXXX XXXX XXXX XXXX 0000 Strucny-popis 
+PROJ_DPS _SO01_ASR_ VD_ D-1-1-3-01_Pudorys-1NP 
+ 
+
+--- page 20 ---
+Metadata informačních kontejnerů
+Metadata jsou strukturovaná data, která poskytují informace o jiných
+datech. Lze je charakterizovat jako „data o datech“.
+Slouží ke klasifikaci a popisu obsahu a umožňují identifikovat a
+spravovat informační kontejnery, aniž by bylo nutné nahlížet do jejich
+vnitřního obsahu.
+Rozhodnutí, které informace vést v rámci konvence pojmenování a které v rámci
+metadat záleží od typu projektu, nástroje, nastavených procesů a dalších faktorů.
+
+--- page 21 ---
+Metadata informačních kontejnerů
+V rámci souboru norem ČSN EN ISO 19650 je pojem metadata zaveden jako
+prostředek pro podporu výměny informací.
+Výměna informací zahrnuje dvě složky:
+• vlastní informace uložené v informačním kontejneru, které jsou předmětem předání,
+• proces výměny těchto informací mezi účastníky.
+
+
+--- page 22 ---
+Funkční prvky CDE pracovních postupů (workflow)
+CDE workflow je standardně opřeno o metadata, která u každého
+informačního kontejneru zachycují zejména jeho:
+• Stav,
+• Revizi,
+• Status.
+Tyto metadata se aktualizují na základě posunu jednotlivých informačních
+kontejnerů v rámci workflow.
+
+--- page 23 ---
+Stavy informačních kontejnerů 
+Vývoj stavů: rozpracováno → sdíleno → publikováno, přičemž dále
+nerozvíjené informační kontejnery zakonzervované ve stavu archivováno.
+Přechody mezi stavy jsou řízené a procházejí dle potřeby sledem kontrol,
+přezkoumání, schválení a užívání se zapojením relevantních účastníků
+projektu.
+
+
+--- page 24 ---
+Stavy 
+ve WF
+
+
+--- page 25 ---
+Stav: Rozpracováno
+Stav rozpracováno se používá pro informace, které jsou ve fázi tvorby
+příslušným úkolovým týmem.
+V tomto stavu slouží kontejner pouze autorovi či autorovu týmu a nemá být
+viditelný ani přístupný jiným úkolovým týmům.
+Záměr práce s informacemi:
+• Použití a rozvoj informací výhradně autorem.
+Cílový příjemce (cílové místo):
+• Prostor v CDE řešení dostupný pouze autorskému týmu informace, případně interní
+pracovní prostor organizace autorského týmu.
+Míra zralosti informací:
+• Interní pracovní verze bez garantované spolehlivosti.
+
+--- page 26 ---
+Přechod kontrolou/přezkoumáním/schválením
+Přechod mezi stavy je podmíněn procesem.
+Například kontrolou/přezkoumáním/schválením informačních kontejnerů
+Informační kontejner se porovnává s:
+• plánem pro předávání informací,
+• dohodnutými standardy, metodami a postupy pro tvorbu informací.
+Za zajištění přechodu odpovídá vytvářející úkolový tým.
+Tento krok zaručuje, že se do dalších fází dostávají jen konzistentní a
+požadavkům odpovídající informace.
+
+--- page 27 ---
+Stav: Sdíleno
+Stav sdíleno umožňuje kolaborativní vytváření informačního modelu stavby
+se zpětnovazebními mechanismy v rámci realizačního týmu.
+Záměr:
+• Dočasný stav, určený k výměně s ostatními týmy, např. pro koordinaci disciplín,
+detekci kolizí nebo připomínky.
+Cílový příjemce:
+• Vybrané projektové strany, koordinátoři informací, ostatní týmy.
+Míra zralosti:
+• Pracovní verze zpřístupněná k dalším změnám. Informační kontejnery ve stavu
+sdíleno mají být viditelné a přístupné všem pověřeným stranám, bez možnosti úprav.
+• Nutné změny se zaznamenávají v připomínkách a komentářích a jsou zapracovány
+autorem informací (IK zpět do stavu rozpracováno).
+• Informační kontejner po úpravách je autorem znovu předložen do stavu sdíleno
+k opětovnému posouzení.
+
+--- page 28 ---
+Přechod přezkoumáním/autorizováním
+Při přechodu přezkoumáním/autorizováním jsou kontejnery hodnoceny z
+hlediska:
+• koordinace,
+• úplnosti,
+• přesnosti.
+Pokud kontejner vyhovuje požadavkům, informační kontejner je schválen
+(autorizován) a jeho stav se mění na publikováno.
+Nevyhovující kontejnery se vrací zpět do stavu rozpracováno pro úpravy.
+Autorizací se oddělují spolehlivé a závazné informace (stav publikováno),
+podle kterých lze činit rozhodnutí o stavbě, od informací, které jsou stále ve
+vývoji, nejsou plnohodnotně verifikovány a validovány a za jejich správnost
+zatím nikdo nepřevzal odpovědnost (stavy rozpracováno a sdíleno).
+
+--- page 29 ---
+Stav: Publikováno (Schváleno)
+Stav publikováno znamená, že informace byly schváleny k použití – např. pro
+výstavbu u nového projektu, nebo pro provoz existujícího aktiva.
+Záměr:
+• Autorizovaný stav, spolehlivý základ pro další disciplíny, pouze výjimečné změny
+(nastává proces řízení změn).
+Cílový příjemce:
+• Projektoví partneři, koordinátoři, ostatní týmy jako základ pro další práci.
+Míra zralosti:
+• Spolehlivé, právně závazné informace. Informace byly verifikovány a validovány pro
+použití dle zamýšleného účelu.
+Na konci projektu se informační model ve stavu publikováno (PIM) předává
+do modelu AIM pro potřeby správy a provozu.
+
+--- page 30 ---
+Přechod mezi PIM a AIM
+Dle principů ČSN EN ISO 19650-1 by se publikované informace, které jsou
+relevantní v rámci provozu, managementu a správy aktiva, měly přesunout
+z PIM do AIM.
+Informace, které nejsou potřebné v rámci AIM jsou archivovány.
+
+
+--- page 31 ---
+Stav: Archivováno (Uchováno)
+Stav archivováno slouží k uchovávání všech informačních kontejnerů, které
+byly v průběhu projektu sdíleny nebo publikovány, včetně postupného vývoje.
+Záměr:
+• Konečné uchování výsledků projektové fáze, dokumentace o tom, co bylo v určitém
+okamžiku platné.
+Cílový příjemce:
+• Vybrané projektové strany s přístupem jen pro čtení.
+Míra zralosti:
+• „Zmražené“ informace – nemohou být dále měněny a slouží jako právní důkaz.
+Archivace poskytuje auditní záznam o průběhu tvorby jednotlivých verzí
+informačních kontejnerů, jejich schvalování a výměny informací.
+Uchovávání kontejnerů v tomto stavu je nutné řešit v požadavcích (například
+EIR), kde se stanoví časový rámec pro jejich uložení.
+
+--- page 32 ---
+Revize 
+ve WF
+
+
+--- page 33 ---
+Kódy revizí
+Při vývoji informačních kontejnerů je zásadní sledovat změny mezi
+jednotlivými verzemi a revizemi.
+Norma ČSN EN ISO 19650-1 doporučuje, aby systém revizí informačních
+kontejnerů vycházel z předem dohodnutého standardu, který určuje konvence
+značení a postupy pro správu revizí.
+Cílem je, aby každý informační kontejner měl jednoznačně identifikovatelnou
+historii změn, která umožňuje:
+• sledovat posloupnost úprav v čase,
+• rozlišovat mezi pracovními verzemi a autorizovanými revizemi,
+• dohledat, které revize byly zpřístupněny jednotlivým stranám,
+• poskytnout auditní stopu pro kontrolu kvality a pro případné spory.
+
+--- page 34 ---
+Britská konvence kódů revizí
+P (Preliminary) – předběžné revize
+• Slouží k interní práci týmu nebo ke sdílení pro koordinaci s ostatními úkolovými týmy.
+• Nejsou závazné, nejsou určeny k oficiálnímu použití pro rozhodování ani pro smluvní
+účely.
+C (Contractual) – publikované revize
+• Informace, které byly autorizovány a schváleny
+• Jsou závazné, lze se na ně spolehnout a používají se pro smluvní účely.
+
+
+--- page 35 ---
+Britský příklad konvence kódů revizí
+
+
+--- page 36 ---
+Status 
+ve WF
+
+
+--- page 37 ---
+Statusové kódy (Britský příklad)
+Série norem ISO 19650 stanovuje,
+že každý informační kontejner má
+mít přiřazen statusový kód jako
+metadata.
+Tento kód jasně ukazuje, k jakému
+účelu je možné kontejner použít, a
+současně, k čemu použit být nesmí.
+Důvody pro používání statusových
+kódů:
+• Jasné vymezení momentálního účelu
+použití.
+• Vymezení polohy v rámci CDE
+workflow.
+Status Popis 
+Přípravné práce 
+WIP Počáteční stav nebo koncept 
+Sdíleno (mimo smluvní) 
+S1 Vhodné pro koordinaci 
+Soubor je k dispozici ke „sdílení“ a použití jinými disciplínami jako podklad 
+pro jejich informace. 
+S2 Vhodné pro informování 
+S3 Vhodné pro interní kontrolu a komentáře 
+S4 Vhodné ke schválení stupně PD 
+Publikováno (smluvní) 
+A1, An Schváleno a podepsáno  
+B1, Bn Částečně podepsáno: 
+S drobnými připomínkami objednatele. Všechny méně významné 
+připomínky by měly být označeny komentářem. Výkresy s  komentářem 
+musí být vyřešeny, a poté by měly být znovu předloženy k plné autorizaci. 
+AB Dokumentace skutečného provedení (PDF, nativní modely atd.) 
+ 
+
+--- page 38 ---
+Klasifikace informačních kontejnerů (Britský příklad)
+Přiřazování metadat informačním kontejnerům prostřednictvím
+klasifikačního systému umožňují jednoznačné a konzistentní třídění
+informací napříč celým projektem i životním cyklem stavby.
+Díky klasifikaci lze kontejnery snadno vyhledávat, filtrovat a seskupovat
+podle typu, účelu nebo disciplíny, což zvyšuje jejich dohledatelnost a
+opakovanou využitelnost.
+Normy ČSN EN ISO 19650-2 (čl. 5.1.7) a ČSN EN ISO 19650-3 (čl. 5.1.9)
+stanovují, že informační kontejnery musí být opatřeny klasifikačními
+metadaty v souladu s normou ISO 12006-2.
+Možné využívání Uniclass ke klasifikování informačních kontejnerů:
+• „PM_40_40 Design drawings” pro informační kontejnery výkresů, nebo
+• „PM_55_55_50 Maintenance contract“ pro smlouvy údržby.
+
+--- page 39 ---
+Užívání společného datového prostředí
+
+--- page 40 ---
+Nástroje společného datového prostředí
+Hlavní smyl společného datového prostředí – řízenými procesy plnit funkci
+zdroje spolehlivých informací.
+
+
+--- page 41 ---
+Rozdíl mezi nástrojem CDE a jiným typem úložiště
+Nástroje CDE se často zaměňují například s nástroji a systémy pro hosting
+souborů nebo správy dokumentů (DMS/eDMS).
+V některých charakteristikách jsou tyto nástroje shodné – obvykle fungují v
+rámci cloudu či na síťových úložištích, uchovávají dokumenty, výkresy a
+někdy i modely a umožňují řízený přístup uživatelů. V několika klíčových
+ohledech se však liší:
+• Hosting souborů = pouhé úložiště
+• DMS/eDMS = úložiště + proces
+• Nástroje CDE = úložiště + proces + auditní stopa (transakční záznamy) + specifické
+funkce pro stavebnictví
+Společné datové prostředí musí podporovat širší okruh účastníků a
+organizací, a proto je robustní proces, auditní stopa a zajištění vhodnosti k
+použití zásadní.
+
+--- page 42 ---
+Očekávané benefity od nástrojů CDE
+Hlavní benefity:
+• Menší roztříštěnost dat 
+• Transparentnost pomocí řízených workflow
+• Auditní stopa a dohledatelnost vývoje 
+• Kvalita a dohledatelnost informací 
+• Automatizace a standardizace 
+• Propojitelnost výstupů a činností 
+• Podpora celého životního cyklu 
+• Transparentní spolupráce a přehled nad projektem.
+
+--- page 43 ---
+Správa informačního modelu stavby ve fázi projektu
+Fáze projektu z pohledu správy informací v souvislosti s CDE začíná
+nasazením nástroje nebo souboru nástrojů CDE.
+V tomto kroku je potřeba zohlednit určitou individualitu jednotlivých
+výstavbových projektů a zároveň dbát na dodržování dopředu nastavených
+standardů.
+Aspekty nasazení nástroje CDE v rámci konkrétního projektu:
+• Připravené šablony projektu v nástroji CDE
+• Připravená ustanovení BIM protokolu včetně jeho příloh týkající se CDE
+• Vyškolená odpovědná osoba (Správce informací/BIM koordinátor pověřující strany)
+• Individuální adaptace šablony projektu a přílohy BIM protokolu
+• Školení a podpora externích partnerů
+• Monitorování používání projektových nástrojů CDE externími dodavateli
+• Průběžné monitorování efektivity užívání projektových nástrojů CDE
+• Konečné hodnocení využívání projektových nástrojů CDE externími dodavateli
+
+--- page 44 ---
+Zásady nastavení procesů ve fázi projektu
+Pro správné nastavení procesů (myšleno i CDE pracovních postupů nebo
+workflow) je zásadní nejprve promítnout reálné vztahy mezi účastníky a
+jejich spoluprací do zvoleného nástroje/nástrojů CDE – nikoli naopak.
+Digitální proces nesmí být v rozporu s procesem formálním ani skutečně
+vykonávanou praxí; pro zajištění intuitivní obsluhy je nutné hledat rozumný
+kompromis mezi jednoduchostí a věrností realitě.
+Zavádění nástroje CDE proto začíná přehodnocením stávajících postupů bez
+setrvačných stereotypů:
+• nejprve je potřebné si jasně odpovědět, proč danou činnost děláme,
+• jaký účel plní a
+• jaký výsledek očekáváme,
+a teprve poté volíme, jak nám nástroj pomůže cíle dosáhnout (automatizace,
+zjednodušení, kontrola kvality).
+
+--- page 45 ---
+Zásady předání informačních kontejnerů
+Nezbytnou podmínkou pro splnění principů CDE je, aby veškeré procesy
+předávání a aktualizace informačních kontejnerů byly prováděny v rámci
+CDE.
+To platí pro každý dokument, model nebo jiný typ souboru, se kterým pracují
+libovolní účastníci výstavbového projektu.
+Dodržení této zásady umožní prohlížení všech aktuálních informačních
+kontejnerů nebo pořízení jejich kopií každému oprávněnému účastníkovi
+kdykoli a z libovolného místa připojeného k internetu.
+
+--- page 46 ---
+Zásady předání informačních kontejnerů
+Stanovení pravidel předávání a publikování informačních kontejnerů;
+Stanovení jasné preference CDE ve smyslu závaznosti (dokument odeslaný 
+jiným způsobem a nevložený do nástroje CDE je tedy ze smluvního hlediska 
+považován za nepředaný);
+Nástroje CDE musí umožnit jednoznačné a nezměnitelné ověření:
+• osoby, která informační kontejner publikovala;
+• procesů s informačním kontejnerem spojených (schvalování, potvrzení převzetí k 
+realizaci apod.), a to opět s jasnou identifikací osob, které provedly ověření každého 
+dílčího procesního kroku;
+• revizi a případně verzi informačních kontejnerů včetně jejich zaznamenávání jejich 
+vývoje a přístupu k starším revizím případně verzím;
+• přesného data a času provedení u všech uvedených kroků.
+
+--- page 47 ---
+Zásady workflow schvalování informačních kontejnerů
+Schvalovací proces v rámci projektových nástrojů CDE by měl vést k
+jednoznačnému výsledku a řízenému přechodu mezi na projektu užitými
+stavy informačního kontejneru s přiřazením kódu vhodnosti použití (statusu)
+a revize.
+Průběžné připomínky je vhodné vést jako samostatné položky
+(úkoly/vady/komentáře) navázané na kontejner a workflow.
+Finální stav ve formě „schváleno s výhradami“ je dvojznačný a jeho užití není
+doporučované.
+Při volbě jednotlivých forem schvalování je však potřeba mít stále na paměti
+intuitivnost užívání.
+Čím více procesů se řeší stejnými postupy, tím větší 
+šance na efektivní využívání a menší odpor uživatelů.
+
+--- page 48 ---
+Jednoduchý „lineární“ pracovní postup (workflow)
+Schvalování informačního kontejneru podle procesního schématu může
+vypadat např. tak, že se pro konkrétní informační kontejner (nebo vícero
+informačních kontejnerů) v nástroji CDE vyvolá „požadavek na schválení“ a
+spustí se proces podle předem nastavených a pevně definovaných kroků,
+které mohou být uchovávány napříč projekty v nástroji CDE pomocí šablon.
+Tyto přednastavené postupy mohou určovat, co se
+s informačním kontejnerem stane po akcích uživatelů v rámci
+workflow.
+Například:
+• při schválení v procesu informační kontejner může nabýt stavu
+„publikováno“ z původního „sdíleno“ – nebo změnu jiných metadat
+(status vhodnosti k použití).
+• Kromě změn na úrovni metadat může být informační kontejner
+přesouván na základě kroků ve workflow do konkrétních složek dle
+potřeby
+
+--- page 49 ---
+Komplexní „větvený“ pracovní 
+postup (workflow) — Příklad
+Takovéto WF mohou nabývat vysoké
+komplexnosti, jak tomu naznačuje příklad
+pracovního postupu v případě na stavbě
+zjištěné nesrovnalosti nebo nedostatečné
+projektové dokumentace pro realizaci na
+následujících obrázku.
+Častým problémem může být zadání příliš
+složitých postupů prací (čemu se uvedený
+komplexní příklad jednoznačně podobá) s
+velkým množstvím účastníků a podmínek.
+
+--- page 50 ---
+Předání informačního modelu stavby mezi fázemi
+V rámci procesu předávání objektu do užívání na konci
+dodací fáze (handover proces) se zároveň předávají i
+odpovědnosti za převzaté části – odpovědná osoba
+dodavatele stavebního díla (nebo jeho části) převádí
+odpovědnost na budoucího provozovatele objektu,
+případně na jím pověřenou osobu.
+V rámci tohoto procesu dochází i k přebíraní
+projektové dokumentace, a tedy i informačního modelu
+stavby.
+Jedná o řízený proces předání informací PIM do AIM,
+včetně verifikování případně validování předávaných
+informací, v praxi totiž AIM často funguje v odlišném
+nástroji CDE (např. CAFM/CMMS), který může používat
+jiný model správy některých metadat.
+
+
+--- page 51 ---
+Správa informačního modelu stavby ve fázi provozu
+I v tomto případě správa informací začíná od účelů užití a nastavení
+požadavků.
+Je potřebné v první řade specifikovat:
+• které aktiva je potřebné spravovat pomocí s využíváním informačního modelu
+stavby a
+• v jakém rozsahu nebo podrobnosti.
+Podstatné též stanovit strategii užívání a integrace nástrojů CDE a jiných
+nástrojů včetně těch stávajících užívaných v provozu (GIS, CAFM, CMMS,
+ERP, …).
+Vždy je potřebné dbát na přiměřenost řešení vzhledem povaze a účelu
+aktiva.
+
+--- page 52 ---
+Spouštěcí události
+Zásadní veličinou při správě informací v čase provozu aktiva jsou
+charakteristické spouštěcí události, které vyvolají potřebu vytvořit nebo
+aktualizovat informace o aktivu.
+Spouštěcí události je možné rozdělit na:
+• Předvídatelné (plánovatelné): lze na ně předem připravit zakázku/kapacity (např.
+každoroční údržba, strategické přezkumy portfolia, rámcové opravy).
+• Nepředvídatelné nebo tak zřídkavé, že se nevyplatí předem mobilizovat: výběr a
+pověření probíhá až po události (např. havárie zařízení, nehody, živelní pohromy).
+Samostatnou situací ještě může být nabytí aktiva (akvizice), kdy probíhá
+výměna informací jako součást transakce.
+
+--- page 53 ---
+Spouštěcí události
+Spouštěcí události je potřeba v předstihu identifikovat a nastavit jim
+příslušný standard procesů. Pro přehled spouštěcí událostí vyvolávající
+potřebu vytvořit nebo aktualizovat informace o aktivu můžou být například:
+Provoz a údržba
+• Revize
+o BOZP
+o Požární bezpečnost
+o Energetická výkonnost
+• Průzkumy a měření
+o Geodetické zaměření
+o Laserové skenování
+o Průzkum technických 
+zařízení budov
+o Průzkum inženýrských sítí 
+o Využití prostoru 
+Obnova
+• Modernizace, změna 
+dispozice
+• Zásadní opravy a 
+výměny
+• Rekonstrukce
+• Změna účelu užívání
+Konec životního cyklu
+• Likvidace 
+• Vyřazení z provozu 
+• Demontáž
+• Demolice
+• Provoz
+o Úklid
+o Energie a sítě 
+o Odpadové hospodářství
+o Helpdesk
+o Ostraha
+• Údržba
+o Plánovaná
+o Reaktivní
+o Proaktivní
+
+--- page 54 ---
+Spouštěcí události
+Je potřebné si uvědomit, že při správě informací v provozu mají provozní
+CDE nástroje některé charakteristiky vzhledem k řízení informací jiné než
+projektové CDE nástroje.
+I z tohoto hlediska (mimo jiné) je potřebné posoudit, kdy už by byl zásah do
+informačního modelu tak závažný, že by bylo potřebné pro pořízení nových
+informací ve formě informačních kontejnerů použít projektových CDE
+nástroj.
+
+
+--- page 55 ---
+Užití provozních CDE nástrojů v čase provozu
+Hlavním rozdílem mezi projektovými a provozními nástroji CDE je, že
+provozní nástroje nemusí disponovat funkcí verzování (zaznamenávání
+starších revizí případně verzí při aktualizaci informačního kontejneru).
+Důvod k tomuto rozdílu je že v čase provozu nedochází obvykle při
+pořizování informací do IMS k četným iteracím, připomínkám a revizím.
+U událostí, které nevyvolávají změnu návrhu stavby (např. periodické revize,
+výměna komponenty kus za kus, administrativní změny), je cílem bezpečně
+zachytit výsledek, provázat ho s aktivem a schválit jeho použití.
+Na takové záznamy obvykle není potřeba plnohodnotné projektové CDE
+workflow: stačí, aby odpovědná osoba výstup přezkoumala a buď jej
+autorizovala, nebo vrátila k doplnění. Důležité musí zůstat zachováno:
+datum a rozsah zásahu, vazba na konkrétní prvek v DiMS, případná
+aktualizace jeho vlastností.
+
+--- page 56 ---
+Nutnost použití projektového CDE nástroje 
+Jakmile spouštěcí událost znamená změnu stavby nebo její funkce
+(modernizace, rekonstrukce, změna dispozic, výměna systému s jinými
+parametry, větší zásah po havárii), je na zvážení předání do projektového
+režimu.
+V těchto případech se začíná jednat o živý návrh, který prochází různými
+iteracemi, vyvíjí se v čase, a vyžaduje charakteristiky poskytované
+projektovými CDE nástroji jako například řízení stavů, kolaborace napříč
+profesemi, verzování informačních kontejnerů apod.
+
+--- page 57 ---
+Funkce nástrojů CDE
+
+--- page 58 ---
+Funkce projektového CDE nástroje 
+Řízení přístupových oprávnění podle rolí a odpovědností
+• Detailní řízení oprávnění podle rolí a odpovědností uživatelů.
+• Součástí by měla být i správa uživatelských skupin, nastavení oprávnění pro čtení,
+zápis, schválení nebo mazání a možnost delegovat správu přístupů na oprávněné
+osoby v rámci projektu.
+Zakládání, sdílení, schvalování a uchovávání informačních kontejnerů
+• Nástroj musí podporovat celý životní cyklus informačního kontejneru – od jeho
+založení, přes sdílení a schvalování, až po dlouhodobé uchování (archivaci).
+• Tento proces musí být řízen (schvalován) formálním pracovním postupem
+(workflow).
+Řízení procesů a pracovních
+• Nástroj umožňuje řízení procesů sdílení, připomínkování, schvalování a archivace.
+• Workflow má být přehledné, intuitivní a auditovatelné. Každý krok procesu musí být
+dohledatelný, včetně osoby, která úkon provedla.
+• Nástroj má podporovat i paralelní připomínkování a víceúrovňová schválení.
+
+--- page 59 ---
+Funkce projektového CDE nástroje 
+Vyhledávání a třídění podle metadat nebo obsahu
+• To zahrnuje i fulltextové vyhledávání v běžných formátech (PDF, DOCX, XLSX).
+• Nástroj musí umožnit export výsledků vyhledávání pro další analýzy.
+Pravidelné zálohování a obnova informací
+• Nástroj musí zajistit automatizované zálohování dat v přiměřených intervalech a mít
+definovaný proces obnovy.
+Vedení a zpřístupnění transakčních
+• Nástroj musí vést transakční protokol (audit log), který zaznamenává veškeré úkony
+nad informačními kontejnery – kdo, kdy a jakou operaci provedl.
+• Tento protokol musí být neměnný, dohledatelný a přístupný pouze oprávněným
+osobám.
+
+--- page 60 ---
+Funkce projektového CDE nástroje 
+Řízení stavů
+• Projektový nástroj musí umožnit sledování stavů informačních kontejnerů –
+rozpracováno, sdíleno, schváleno, uchováno – a jejich verzování.
+Verzování
+• Každá nová revize případně verze musí být uložena tak, aby všechny předchozí verze
+revizí zůstali dostupné pro audit i kontrolu změn.
+Prohlížení a práce s DiMS
+• Zobrazení IFC a vybraných nativních formátů (dle BEP)
+• Sdružování více dílčích modelů (koordinovaný model), zapínání/vypínání dle profesí
+• Výběr/skrývání/izolace, filtry podle klasifikace a vlastností; sdílené sady filtrů
+• Zobrazení metadat, klasifikace a vazeb; propojení na dokumenty/úkoly
+• Měření vzdáleností, ploch, objemů; souřadnice
+• Řezy a pohledy, ukládání/sdílení/export
+• Porovnání verzí modelu (přidané/upravené/odebrané prvky)
+• Základní detekce kolizí; práce s BCF
+• Integrace 2D a 3D výstupů
+
+--- page 61 ---
+Funkce projektového CDE nástroje 
+Prohlížení a práce s dokumenty
+• Náhledy PDF a vybraných nativních formátů (DOCX, XLSX, DWG, DGN…)
+• Správa ve složkové struktuře s klasifikací a metadaty
+• Komentáře a připomínky s historií
+• Měření v náhledu dle měřítka
+• Porovnání verzí dokumentů
+Rozšířené možnosti CDE workflow
+• Komplexní šablony
+• Řízení termínů vč. automatických uzavírek
+• Poznámky a vazby na kontejnery/aktivity
+Elektronické podpisy
+• Hromadné podepisování v rámci workflow
+
+--- page 62 ---
+Funkce projektového CDE nástroje 
+Prohlížení a práce s dokumenty
+• Náhledy PDF a vybraných nativních formátů (DOCX, XLSX, DWG, DGN…)
+• Správa ve složkové struktuře s klasifikací a metadaty
+• Komentáře a připomínky s historií
+• Měření v náhledu dle měřítka
+• Porovnání verzí dokumentů
+Rozšířené možnosti CDE workflow
+• Komplexní šablony
+• Řízení termínů vč. automatických uzavírek
+• Poznámky a vazby na kontejnery/aktivity
+Elektronické podpisy
+• Hromadné podepisování v rámci workflow
+Reference/hypertextové vazby mezi kontejnery a DiMS
+• Trvalé odkazy kontejner 
+ prvek DiMS
+• Trvalé odkazy kontejner 
+ kontejner (např. „ŘEZ A-A“)
+
+--- page 63 ---
+Funkce projektového CDE nástroje 
+Podpora rozpočtů (XML, např. XC4)
+• Zobrazení a práce s rozpočty; porovnání verzí
+• Přiřazení položek k prvkům v DiMS
+Podpora harmonogramů (XML)
+• Zobrazení a práce s harmonogramy; porovnání verzí
+• Vazby na prvky v DiMS; sledování průběhu
+Podpora Elektronického stavebního deníku
+• Modul ESD dle legislativy; záznam prací, fotodokumentace, přepis hlasu
+Automatizované verifikování DiMS vůči požadavkům na alfanumerické 
+informace (IDS)
+• Ověření naplnění EIR/DSS dle IDS (XML)
+• Reporty (PDF, XLSX, BCF) a tvorba úkolů pro nápravu
+
+--- page 64 ---
+DOTAZY
+
+--- page 65 ---
+info@controlis.cz
+Pro více informací nás 
+neváhejte kontaktovat
+ControlisSolutions, s.r.o. 
+Pujmanové1753/10a 
+140 00 Praha 4 –Nusle 
+info@controlis.cz
+controlis.cz
+BranchOfficeBratislava 
+Mlynské luhy 17394/64 
+821 05 Bratislava
+www.liftrock.eu
+info@liftrock.eu
+www.liftrock.eu
+info@liftrock.eu
++420 488 055 515
+BranchOfficeLiberec
+OCForumLiberec 
+Soukennénáměstí 669/2a 
+460 01 Liberec 1
+BranchOfficeBrno
+Cyrilská 508/7
+602 00 Brno –Trnitá
+Člen skupiny
+Kontakty
+
+--- page 66 ---
+Stavímenalidecha datech
+
+--- page 67 ---
+Zdroje
+[1] BOIKO, Artem. Data Driven Construction. 2. Karlsruhe, 2025. ISBN 978-3-9827303-0-1.
+[2] Scan to BIM. Online. Dostupné z: https://alterpex.com/blog/what-is-scan-to-bim. [cit. 2026-01-21].
+[3] Maria-Cristina Florian. "BIG Reveals Updated Design for Vltava Philharmonic Hall in Prague" 29 Jan 2024.
+ArchDaily. Accessed 21 Jan 2026. https://www.archdaily.com/1012706/big-reveals-updated-design-for-vltava-
+philharmonic-hall-in-prague ISSN 0719-8884
+[4] FORMLABS. Guide to 3D Printing Architectural Models. Online. Dostupné z: https://formlabs.com/blog/3d-
+printing-architectural-models/?srsltid=AfmBOooF_wecT4Lq97hsTmjMM6xmX4_I3ayli5lraGHohq1dWf7ADhsn. [cit.
+2026-01-21].
+[5] YAMAN, Muammer. APPLICATION OF ACOUSTIC ANALYSIS WITH BIM AND PREDICTION OF REVERBERATION
+TIME. The Silesian University of Technology, 2025.
+[6] SOLIBRI INC., A NEMETSCHEK COMPANY. What’s new in Solibri Office – December 2025. Online. 2025.
+Dostupné z: https://www.solibri.com/articles/release-highlights-release-25-12-0. [cit. 2026-01-22].
+[7] AUTODESK, INC. Energy Analysis with Revit Insight and Green Building Studio. Online. Dostupné z:
+https://www.autodesk.com/autodesk-university/fr/article/Energy-Analysis-Revit-Insight-and-Green-Building-Studio.
+[cit. 2026-01-22].
+[8] AUTODESK, INC. Measure light accurately for an optimized building design Autodesk Support. Online. Dostupné
+z: https://www.autodesk.com/support/technical/article/caas/tsarticles/ts/VGL6FKmGzI5sLuiEYGc7P.html. [cit.
+2026-01-22].
+[9] AUGUSTÍN, Samuel. Office centrum Brno. Diplomová práce. Milan OSTRÝ (vedoucí práce). Brno: Vysoké učení
+technické v Brně, Fakulta stavební, 2025.
+[10] AUGUSTÍN, Samuel. Katalog cílů metody BIM: Pro zavedení metody BIM do organizace a pro účely užití BIM
+během výstavbových projektů: Metodika v rámci aktualizované Koncepce BIM pro naplnění cíle SC5. 2. Česká
+agentura pro standardizaci, 2025. Dostupné také z: https://koncepcebim.gov.cz/dokumenty/5-6-aktualizace-
+souboru-stavajicich-metodik-5-6-1/.

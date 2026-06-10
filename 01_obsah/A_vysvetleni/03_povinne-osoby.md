@@ -69,11 +69,11 @@ Tento modul nemá nahrazovat právní stanovisko. Má účastníkům pomoci poch
 
 - Investiční útvar musí vědět, zda připravuje projekty v režimu, kde je organizace [[Zákon o správě informací o stavbě a vystavěném prostředí a o změně některých dalších zákonů#§ 3 Povinné osoby|povinnou osobou]].
 - Právní / zadávací tým potřebuje základní orientaci v § 3 pro posouzení dopadu na zakázky.
-- Je nutné rozlišit otázku „jsme povinná osoba“ a otázku „kterých konkrétních staveb se povinnost týká“ — druhou řeší navazující modul [[04_dotcene-stavby-vyjimky-prechodna-ustanoveni|dotčené stavby]].
+- Je nutné rozlišit otázku „jsme povinná osoba" a otázku „kterých konkrétních staveb se povinnost týká" — druhou řeší navazující modul [[04_dotcene-stavby-vyjimky-prechodna-ustanoveni|dotčené stavby]].
 
 ## 7. Častá nedorozumění
 
-- „Povinná osoba“ se zaměňuje s „každý veřejný zadavatel bez rozdílu“ — zákon vymezuje konkrétní kategorie v § 3.
+- „Povinná osoba" se zaměňuje s „každý veřejný zadavatel bez rozdílu" — zákon vymezuje konkrétní kategorie v § 3.
 - Posouzení povinné osoby se míchá s posouzením konkrétní stavby, výjimky nebo přechodného režimu.
 - Povinnost pořizovat IMS se chápe jako univerzální pro všechny stavby povinné osoby — ve skutečnosti závisí na podmínkách § 4 odst. 1.
 
@@ -95,10 +95,46 @@ Navázat na [[02_zakladni-pojmy-ims-dims-dss-cde-kontejner|předchozí modul]]: 
 
 Organizační dopady (kdo posouzení dělá, jak se eviduje) neřešit zde — na to je diagnostika v [[08_evidence-dotcenych-staveb-a-projektu|evidenci dotčených staveb a projektů]].
 
-## 11. Slide verze
+## 11. Snímky prezentace
 
-- Teď víme, co zákon požaduje — další otázka: jsme povinná osoba?
-- Zákon vymezuje konkrétní kategorie subjektů (§ 3) — u krajů typicky VÚSC a příspěvkové organizace.
-- „Povinná osoba“ a „dotčená stavba“ jsou dvě různé otázky — druhou řešíme hned poté.
+### Snímek 1 – Teď víme co — teď zjišťujeme: týká se nás to?
+- Zákon ukládá pořizovat IMS ve CDE — ale jen [[Zákon o správě informací o stavbě a vystavěném prostředí a o změně některých dalších zákonů#§ 3 Povinné osoby|povinné osobě]] a jen pro [[Zákon o správě informací o stavbě a vystavěném prostředí a o změně některých dalších zákonů#§ 4 Povinné pořizování a udržování informačního modelu stavby|konkrétní stavby za splnění podmínek]]
+- Dvě otázky k zodpovězení:
+  1. Jsme **povinná osoba** podle [[Zákon o správě informací o stavbě a vystavěném prostředí a o změně některých dalších zákonů#§ 3 Povinné osoby|§ 3]]?
+  2. Týká se povinnost **které konkrétní stavby**? → modul [[04_dotcene-stavby-vyjimky-prechodna-ustanoveni|dotčené stavby]]
+
+#### Poznámky
+
+- Navázat na předchozí modul: víme, co zákon vyžaduje — teď řešíme, zda se to týká naší organizace.
+- Zdůraznit, že jde o dvě oddělené otázky. Mnoho organizací chybuje v tom, že rovnou přechází k otázce staveb bez posouzení, zda jsou vůbec povinnou osobou — nebo naopak předpokládají, že jako kraj jsou povinni ze všech svých staveb automaticky.
+- Zeptat se: „Víte, zda vaše organizace nebo vámi zřizované organizace splňují definici povinné osoby? Kdo to u vás posoudil nebo posoudí?"
+- *Čas: ~2 min | Povinný*
+
+### Snímek 2 – Kdo je povinná osoba (§ 3)
+- Zákon vymezuje konkrétní kategorie — ne „každý veřejný zadavatel"
+- Pro kraje a jejich organizace typicky relevantní:
+  - [[Zákon o správě informací o stavbě a vystavěném prostředí a o změně některých dalších zákonů#e) vyšší územní samosprávný celek, pokud není stavba svěřena k hospodaření jiné osobě,|písm. e)]] — vyšší územní samosprávný celek
+  - [[Zákon o správě informací o stavbě a vystavěném prostředí a o změně některých dalších zákonů#f) příspěvková organizace zřízená vyšším územním samosprávným celkem,|písm. f)]] — příspěvkové organizace zřízené VÚSC
+- Zákon pamatuje i na [[Zákon o správě informací o stavbě a vystavěném prostředí a o změně některých dalších zákonů#g) jiná právnická osoba podle § 4 odst. 1 písm. e) zákona o zadávání veřejných zakázek s výjimkou|jiné právnické osoby]] (písm. g) — konkrétní závěr vždy vyžaduje právní posouzení
+
+#### Poznámky
+
+- Zákon v § 3 vymezuje sedm kategorií povinných osob (a–g). Záměrně nečteme celý seznam — pro kraj jsou zpravidla relevantní písm. e) a f).
+- Modelová situace pro kraj: kraj sám (VÚSC, písm. e), příspěvkové organizace kraje — nemocnice, školy, správy silnic apod. (písm. f). U obchodních společností s majetkovou účastí kraje zvážit písm. g).
+- Zdůraznit: posouzení musí provést právní útvar; toto vysvětlení je orientační, ne závazné právní stanovisko.
+- *Čas: ~3 min | Povinný*
+
+### Snímek 3 – Povinná osoba ≠ povinnost pro všechny stavby
+- I povinná osoba musí pořizovat IMS jen tehdy, když jsou splněny podmínky [[Zákon o správě informací o stavbě a vystavěném prostředí a o změně některých dalších zákonů#§ 4 Povinné pořizování a udržování informačního modelu stavby|§ 4 odst. 1]]
+- Zákon stanoví výjimky ([[Zákon o správě informací o stavbě a vystavěném prostředí a o změně některých dalších zákonů#§ 5 Výjimky z povinného pořizování a udržování informačního modelu stavby|§ 5]]) i přechodný režim ([[Zákon o správě informací o stavbě a vystavěném prostředí a o změně některých dalších zákonů#§ 18 Přechodné ustanovení|§ 18]])
+- Které konkrétní stavby → řešíme hned v navazujícím modulu
+
+#### Poznámky
+
+- Klíčová zpráva: být povinnou osobou nestačí k tomu, aby se povinnost automaticky týkala každé stavby. Zákon v § 4 odst. 1 stanoví podmínky (evidence v katastru, nadlimitní zakázka, vznik povinnosti dle § 7). K tomu přistupují výjimky (§ 5) a přechodný režim (§ 18 pro rozpracované projekty).
+- Proto: investiční portfolio musí být systematicky projito. Nemůžeme předpokládat ani 100 % rozsah, ani 0 %.
+- Zeptat se: „Máte přehled o tom, které vaše projekty mohou být v režimu tohoto zákona?"
+- Navázat: „Podmínky, výjimky a přechodný režim teď projdeme podrobněji v navazujícím modulu."
+- *Čas: ~3 min | Povinný*
 
 ## 12. Detail pro web

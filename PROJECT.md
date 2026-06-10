@@ -31,12 +31,126 @@ Při další práci má být tento soubor čten jako první spolu s `PROJECT.md`
 
 ## 4. Work log
 
+### 2026-06-10 - Sprint 12: snímky prezentace ve všech modulech
+
+**Vytvořeno nebo aktualizováno**
+
+- `A_vysvetleni/02_zakladni-pojmy-ims-dims-dss-cde-kontejner.md` — `## 11. Snímky prezentace`, 6 snímků (Co zákon požaduje, IMS, CDE, DSS, kontejner, souhrn pojmů); přejmenováno ze `Slide verze`.
+- `A_vysvetleni/03_povinne-osoby.md` — `## 11. Snímky prezentace`, 3 snímky (dvě otázky, kdo je povinná osoba, podmínky § 4); přejmenováno.
+- `A_vysvetleni/04_dotcene-stavby-vyjimky-prechodna-ustanoveni.md` — doplněn `## 3. Jednoduché vysvětlení` (§ 4 odst. 1, § 5, § 18) a `## 10. Poznámky pro řečníka`; `## 11. Snímky prezentace`, 4 snímky (podmínky, přechodný režim, tři skupiny, souhrn); přejmenováno.
+- `A_vysvetleni/05_zivotni-cyklus-a-informacni-milniky.md` — `## 11. Snímky prezentace`, 4 snímky (průběžné informace, 5 milníků, milník b + zadávání, přechodný režim a termíny); přejmenováno.
+- `B_diagnostika/07_pripravenost-organizace-uvod.md` — `## 11. Snímky prezentace`, 2 snímky (přechod z výkladu, metodika 8 oblastí); doplněno z prázdné sekce.
+- `B_diagnostika/08` až `B_diagnostika/15` — `## 12. Snímky prezentace`, 2 snímky na oblast (Snímek 1: úvod oblasti, kontrolní otázka; Snímek 2: příklad z praxe ze §4); přejmenováno ze `Slide verze`.
+- `B_diagnostika/16_shrnuti-diagnostiky.md` — `## 11. Snímky prezentace`, 3 snímky (profil semaforem, priority + vlastník, profil není audit); doplněno z prázdné sekce.
+- `C_akce_a_zaver/17_roadmapa-do-roku-2027.md` — `## 8. Snímky prezentace`, 3 snímky (6 fází roadmapy, priority z diagnostiky, volitelný snímek podpora); přejmenováno.
+- `C_akce_a_zaver/18_zaver-a-navazujici-kroky.md` — `## 8. Snímky prezentace`, 2 snímky (co jsme prošli + termíny, 3 kroky do 90 dnů); přejmenováno.
+- `02_slides/workshop-obecny-kraje.md` — plná tabulka dramaturgie snímků pro bloky 0–7 (pořadí, titulek, zdroj, čas, povinný/volitelný); aktualizovány stavy bloků.
+
+**Nezměněno**
+
+- Složka `Podklady/`.
+- Obsah `## 1`–`## 10` (nebo `## 11`) modulů části A a B (výjimka: modul 04 — doplněn §3 a §10 jako opravné riziko).
+- `00_ZADANI_A_STRUKTURA_WORKSHOPU.md`.
+- Šablony a `01_obsah/INDEX.md`.
+- Finální PPTX, webové texty, checklist (beze změn).
+
+**Předpoklady**
+
+- Snímky jsou odvozeny z existujícího obsahu modulů (§1, §3, §6, §9); žádné nové právní povinnosti nevymyšleny.
+- Modul 04 §3: obsah doplněn jako pracovní výklad § 4 odst. 1, § 5, § 18 zákona; označen jako interpretace tam, kde je to vhodné.
+- Diagnostické snímky neobsahují semafor na slidu — semafor zůstává v §10 modulu a v diskusi.
+- Celkový počet snímků: 47 (verze 3 h) nebo cca 38 (verze 2 h bez volitelných).
+
+**Otevřené otázky**
+
+- Právní revize obsahu §3 v modulu 04 (doplněno jako interpretace, doporučena lidská kontrola).
+- §13 Detail pro web u diagnostických modulů 08–15 stále TODO.
+- Příklady Controlis v §4 modulů 08–15 stále TODO.
+- Finální PPTX export; grafický design (04_assets/).
+
+**Doporučený další sprint**
+
+- Obsahová revize modulu 04 — ověřit přesnost výkladu § 4 odst. 1 a § 5 oproti zákonovému MD.
+- Doplnit §13 Detail pro web u modulů 08–15.
+- Doplnit příklady Controlis do §4.
+- Po grafické přípravě: export do PPTX (06_export/).
+
+### 2026-06-09 - Sprint 11: příklady z praxe v diagnostických modulech
+
+**Vytvořeno nebo aktualizováno**
+
+- `templates/template_modul_diagnosticky.md` — nová `## 4. Příklad z praxe`, přečíslování §5–§13.
+- `AGENTS.md` — pravidla pro příklady z praxe v modulech `08`–`15`.
+- `B_diagnostika/08`–`15` — doplněna §4 (typická situace, lepší stav, otázka, zdroj + TODO Controlis), přečíslování sekcí, §12 Slide verze s textem příkladu.
+- `B_diagnostika/07_pripravenost-organizace-uvod.md` — odkaz na §4 v modulech `08`–`15`.
+- `01_obsah/INDEX.md` — poznámka k §4 a §12 u diagnostiky.
+- `04_assets/exports/pdf_katalog_bim_mapovani.md` — mapování na všechny moduly `08`–`15`.
+- `04_assets/exports/pdf_zaklady_spravy_informaci_extract.txt`, `pdf_cde_principy_extract.txt`, `pdf_smluvni_prilohy_extract.txt` — extrakce z PDF podkladů.
+- `03_checklist/checklist-pripravenosti.md` — příklady důkazů připravenosti v poznámkách.
+- `02_slides/workshop-obecny-kraje.md` — odkaz na §12 slide příkladu.
+
+**Nezměněno**
+
+- Složka `Podklady/`.
+- Moduly části A, `16_shrnuti-diagnostiky`, `17`–`18`.
+- `00_ZADANI_A_STRUKTURA_WORKSHOPU.md`.
+- Finální PPTX, web §13 Detail pro web, interní příklady Controlis (zůstávají jako TODO v §4).
+
+**Předpoklady**
+
+- Příklady jsou interpretace / ilustrace z podkladů, ne právní povinnost.
+- Univerzální formulace pro veřejné zadavatele; bez reálných názvů klientů.
+- TODO Controlis v každém modulu `08`–`15` pro budoucí doplnění.
+
+**Otevřené otázky**
+
+- Doplnit interní příklady Controlis do §4 modulů.
+- §13 Detail pro web u diagnostických modulů.
+- Beze změny: revize modulu `04`, FIDIC, forma checklistu.
+
+**Doporučený další sprint**
+
+- Obsahová revize `A_vysvetleni/04_dotcene-stavby-vyjimky-prechodna-ustanoveni.md`.
+- Doplnit §13 Detail pro web u diagnostických modulů; doplnit příklady Controlis tam, kde budou k dispozici.
+- Synchronizovat finální slide outline bloku 5 (včetně příkladů) do exportu.
+
+### 2026-06-09 - Sprint 9: synchronizace podpůrné dokumentace
+
+**Vytvořeno nebo aktualizováno**
+
+- `README.md` — přepsán stav projektu (červen 2026), tabulka rozpracování, aktuální struktura repozitáře a priority.
+- `01_obsah/INDEX.md` — sjednoceny stavy modulů `02` a `03` na `draft`; opravena cesta k modulu 13 (`spravce-stavby` bez FIDIC v názvu souboru); doplněny poznámky o §10–§12 a PDF mapování.
+- `03_checklist/checklist-pripravenosti.md` — opravena cesta k modulu 13; upřesněn popis (pracovní draft, ne skeleton).
+- `AGENTS.md` — doplněny složky `04_assets/exports/` a `Podklady/`.
+- `02_slides/workshop-obecny-kraje.md` a `05_web/struktura-webu.md` — upřesněn stav rozpracování diagnostických modulů.
+
+**Nezměněno**
+
+- Obsah modulů v `01_obsah/`.
+- Složka `Podklady/`.
+- `00_ZADANI_A_STRUKTURA_WORKSHOPU.md` (závazné zadání beze změny).
+- Finální exporty a webové texty.
+
+**Předpoklady**
+
+- Autoritativní moduly jsou pouze v podsložkách `A_vysvetleni/`, `B_diagnostika/`, `C_akce_a_zaver/` a `reference/`.
+- Soubor modulu 13 se jmenuje `13_smlouvy-zadavani-spravce-stavby.md`; FIDIC je vynechán v základní verzi obsahu.
+
+**Otevřené otázky**
+
+- Beze změny oproti Sprintu 8.
+
+**Doporučený další sprint**
+
+- Obsahová revize `A_vysvetleni/04_dotcene-stavby-vyjimky-prechodna-ustanoveni.md`.
+- Doplnit §10–§12 u modulů `B_diagnostika/07`–`16` a synchronizovat slides.
+
 ### 2026-06-09 - Sprint 8: doplnění diagnostických modulů 09–15
 
 **Vytvořeno nebo aktualizováno**
 
 - `B_diagnostika/09_role-a-odpovednosti.md` až `15_kapacity-vzdelavani-a-rizeni-implementace.md` — doplněno jádro §3–§10 podle vzoru modulu 08, s právní oporou, semaforem a poznámkami pro řečníka.
-- `B_diagnostika/13_smlouvy-zadavani-fidic-spravce-stavby.md` — title změněn na „Smlouvy a zadávací dokumentace“; FIDIC vynechán (rozšíření v další verzi).
+- `B_diagnostika/13_smlouvy-zadavani-spravce-stavby.md` — title změněn na „Smlouvy a zadávací dokumentace“; FIDIC vynechán (rozšíření v další verzi).
 - `B_diagnostika/16_shrnuti-diagnostiky.md` — pracovní tabulka profilu v §9.
 - `04_assets/exports/pdf_katalog_bim_extract.txt` a `pdf_katalog_bim_mapovani.md` — extrakce a mapování PDF katalogu BIM pro moduly 10, 12, 13.
 - `03_checklist/checklist-pripravenosti.md` — semaforová kritéria ze modulů 09–15.
@@ -352,8 +466,10 @@ Otevřené body převzaté ze zadání:
 
 ## 6. Next recommended actions
 
-Doporučený Sprint 9:
+Doporučený Sprint 12:
 
 - Obsahová revize modulu `A_vysvetleni/04_dotcene-stavby-vyjimky-prechodna-ustanoveni.md`.
-- Doplnit §11–§12 u modulů `B_diagnostika/07`–`16` a synchronizovat `02_slides/workshop-obecny-kraje.md`.
+- Doplnit §13 Detail pro web u modulů `B_diagnostika/08`–`15` a příklady Controlis do §4 tam, kde budou k dispozici.
+- Synchronizovat finální slide outline bloku 5 včetně příkladů z §12.
+- Lidská revize právních odkazů v diagnostických modulech.
 - Zatím nepřipravovat finální PowerPoint ani finální webové texty.

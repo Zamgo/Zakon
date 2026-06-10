@@ -99,6 +99,45 @@ Po vyplnění: seřadit 3–5 priorit pro [[17_roadmapa-do-roku-2027|roadmapu]] 
 
 Neptat se znovu na detail každé oblasti — jen validovat shrnutí a priority. Navázat na [[17_roadmapa-do-roku-2027|roadmapu]] a [[18_zaver-a-navazujici-kroky|závěr]].
 
-## 11. Slide verze
+## 11. Snímky prezentace
+
+### Snímek 1 – Profil připravenosti: kde jsme zelení, oranžoví, červení?
+- Prošli jsme osm oblastí — pojďme sestavit profil
+- Tabulka: oblast | semafor | priorita (1–3)
+- Evidence · Role · Požadavky · Pravidla · CDE · Smlouvy · Provoz · Kapacity
+
+#### Poznámky
+
+- Tento snímek slouží jako pracovní plocha: facilitátor vyplňuje tabulku za přítomnosti skupiny.
+- Neptat se znovu na detaily každé oblasti — jen validovat, co se diskutovalo, a zapsat semafor.
+- Cíl: na konci mít 8 semaforů a 3–5 priorit.
+- Připomenout: zelená = funguje systematicky; oranžová = částečně nebo bez odpovědnosti; červená = chybí nebo nevíme.
+- Zeptat se: „Souhlasí všichni s tímto hodnocením? Kde bychom chtěli být za rok?"
+- *Čas: ~5 min | Povinný*
+
+### Snímek 2 – Priority a vlastník: co uděláme do 90 dnů
+- Ze shrnutí určíme 3–5 prioritních témat
+- Pro každou prioritu: kdo je vlastník a jaký je první krok
+- Výstup workshopu: orientace v zákoně + základní profil připravenosti
+
+#### Poznámky
+
+- Toto je finální akcní krok diagnostické části. Neprojít bez toho, aby bylo pojmenováno 3–5 priorit.
+- Důraz na realismus: lepší 3 akce, které se udělají, než 10, které zůstanou na papíře.
+- Propojit s roadmapou v navazující části: generická roadmapa ukáže, jak priority zapadají do časového rámce do 2027.
+- Zeptat se: „Kdo z vás vezme první prioritu — a co uděláte první?"
+- *Čas: ~5 min | Povinný*
+
+### Snímek 3 – Profil není audit — je to základ pro postup
+- Výsledky platí pro vaši organizaci k dnešnímu dni
+- Mění se spolu s přípravou — pravidelná revize každých 6–12 měsíců
+- Pro hlubší analýzu nebo implementaci: checklist a navazující kroky v závěru
+
+#### Poznámky
+
+- Uklidnit skupinu: profil není veřejné hodnocení ani audit. Je to nástroj pro interní rozhodnutí.
+- Zdůraznit: i „červená" oblast neznamená selhání — znamená, že je jasné, kde začít.
+- Odkázat na checklist a materiály pro účastníky.
+- *Čas: ~2 min | Volitelný*
 
 ## 12. Detail pro web
